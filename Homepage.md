@@ -18,8 +18,6 @@ Class Slack: [https://intermediatedevspr20.slack.com/](https://intermediatedevsp
 ### Software Resources
 [Unity 2019.3 Personal](https://unity3d.com/get-unity/download)  Install using UNITY HUB.  **Include WEBGL functionality in your installation.**<br>
 [Blender 2.8](https://builder.blender.org/download/)  Get Blender 2.8, either online or through Steam.<br>
-[Visual Studio Community](https://visualstudio.microsoft.com/vs/community/).  Code editor that just works.  Can also be installed alongside Unity via Unity Hub.<br>
-or<br>
 [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) Code editor of choice - just install it and it works, no fuss.  <br>
 
 [Krita](https://krita.org/en/)  Free Painting Tool<br>
