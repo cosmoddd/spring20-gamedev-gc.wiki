@@ -1,6 +1,6 @@
 
 ![](https://i.imgur.com/aKIilZd.jpg)
-## TUESDAY - THURSDAY -  8T FLOOR MAGNET.  10AM-12:45PM Room 802
+## TUESDAY - THURSDAY -  2 METROTECH 8TH FLOOR.  10AM-12:45PM Room 802
 [Course Syllabus](https://docs.google.com/document/d/152qDLlhN_DnNgUVv6kj7we-DZFqnJXSUnOPGY62z9WQ/edit?usp=sharing)<br>
 Class Slack: [https://intermediatedevspr20.slack.com/](https://intermediatedevspr20.slack.com/)
 
