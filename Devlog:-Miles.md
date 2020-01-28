@@ -1,1 +1,1 @@
-Hey Gamers :rat:
+:rat: You've Reached Miles' Devlog Page. Please whisper all requests to the rats :rat:
