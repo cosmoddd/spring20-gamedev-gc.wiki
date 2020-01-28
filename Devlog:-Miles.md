@@ -1,1 +1,1 @@
-:rat: You've Reached Miles' Devlog Page. Please whisper all requests to the rats :rat:
+:rat: You've Reached Miles' Devlog Page. Please whisper all requests to The Rats. :rat:
