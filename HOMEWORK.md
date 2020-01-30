@@ -11,10 +11,10 @@
 - place at least ~150 objects (cubes, cylinders, spheres, etc.) AND/OR spend at least 2-3 hours on building the scene (hint: remember to use Ctrl+D / Cmd+D to Duplicate objects!)
 - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
 - make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
-- add custom music (school-appropriate) [video tutorial HERE](https://www.youtube.com/watch?v=OvM5kW8PdGo)
+- add custom music [video tutorial HERE](https://www.youtube.com/watch?v=OvM5kW8PdGo)
 - import a custom font (www.dafont.com) (http://docs.unity3d.com/Manual/class-Font.html)
 - add a text label (what is this place?) using 3D Text / "Text Mesh"
-- to reiterate **static camera ONLY! no player controllers or input allowed!**
+- to reiterate **static camera ONLY! no player controllers or input for now!**
 - build out to WebGL, upload to itch.io
 - examples: https://je1067.itch.io/apartment-exercise / https://beckett-m.itch.io/nyc-location
 - **[BONUS:  How to Set Up Post-Processing Stack (AKA COOL CAMERA FX)](https://www.youtube.com/watch?v=QgSteDwgqfA)**
