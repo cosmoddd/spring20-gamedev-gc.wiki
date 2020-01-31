@@ -1,1 +1,6 @@
--_*
+# Devlog Week 1 (The Door Problem):
+### Question: 
+* Which industry role(s) sound the best and/or worst to you?
+* Which role(s) was surprising, boring, easy, hard, cheap, expensive, superfluous, essential ____?
+
+
