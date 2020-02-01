@@ -1,4 +1,4 @@
-:rat: You've reached Miles' devlog Page. Please whisper all requests to The Rats. :rat:
+:rat: You've reached Miles' devlog page. Please whisper all requests to The Rats. :rat:
 ***
 ### Devlog #1: The Door Problem <br>
 
