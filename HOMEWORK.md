@@ -20,6 +20,6 @@
 - **[BONUS:  How to Set Up Post-Processing Stack (AKA COOL CAMERA FX)](https://www.youtube.com/watch?v=QgSteDwgqfA)**
  ***
 ### Itch.io Links:
-**Andrew:** https://blankslate.itch.io/mott-street-2<br>
+**Andrew:** https://blankslate.itch.io/mott-street2<br>
 **Miles:** https://miles-logan.itch.io/sunset-room<br>
 **Claire:** https://hybridvm.itch.io/late-night-r-train<br>
