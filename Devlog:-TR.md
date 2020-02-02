@@ -11,21 +11,19 @@ I remember reading this last year and I really liked it then, too. I really appr
 * Player: I'm just putting this here to appreciate how great this punchline was.
 
 Here are the roles I have some mild amount of interest in:
-* Legal:
-* Network Programmer:
-* QA Tester:
-* UX/Usability Researcher:
+* Legal: I am actually pretty interested in video game law, but that kind of requires me to be on a very different track than I'm on now.
+* Network Programmer: I like programming, but network programming is probably the least interesting to me out of the bunch.
+* QA Tester & UX/Usability Researcher: I like testing games in a bunch of ways and making sure everything works the way it should, but I really wouldn't like it if that's all I'm expected to do.
+* Customer Support: Same as above, I wouldn't mind this job but it's really not what I want to be spending most of my time doing.
 
 Roles that I think I would really like to take on:
-* Creative Director:
-* Designer:
-* Writer:
-* Gameplay Programmer:
-* AI Programmer:
-* Core Engine Programmer:
-* Tools Programmer:
-* Level Designer:
-* UI Designer:
-* PR:
-* Community Manager
-* Customer Support
+* Creative Director: I recognize this role's huge responsibilities, but it's still the most appealing position to me. I really like the idea of asking the big questions and making sure that every part of the game fits together cohesively.
+* Designer: I love game design and the ideas/philosophy/logic behind games.
+* Writer: I come from a writing background, so this is right up my alley!
+* Gameplay/AI/Core Engine/Tools Programmer: I like programming a lot, and while each of these roles are different, I think I'd really enjoy any of them! 
+* Level Designer: Pretty self explanatory, I like designing levels, no matter the game.
+* UI Designer: I think UI is extremely important and it's slowly become one of my favorite parts of designing games.
+* PR: I absolutely love advertising, I don't know why, but any time I have to market my games I get really excited and passionate about it!
+* Community Manager: Sure, why not? I like people!
+
+As for roles I found noteworthy, I didn't actually know that a "tools programmer" was a thing until I read this article for the first time, but it totally makes sense to have someone dedicated to that! Developing simple communal tools is now something I try to do in all my group projects!
