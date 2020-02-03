@@ -1,4 +1,4 @@
-DevLog01 Feb1
+# **DevLog01 Feb1**
 
 I don’t consider any job as the best, each one has its pros and cons. But I do have a choice for the worst. Personally, I consider the project manager as the job that sounds “worst” to me. I really admire people who can organize a team while allowing both people above him/her and people below him/her happy. I guess there is a huge chance that a project manager is the one that everybody hates in a team. And I guess the majority of the time they are going to feel like a college student in a group project who have to ask the professor for an extension because their teammates didn’t finish their parts and don’t care. Since I’m terrible at that, I think it’s the worst job for me. 
 
