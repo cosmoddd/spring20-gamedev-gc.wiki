@@ -1,1 +1,2 @@
-Devlog 1
+**Devlog 1: "The Door Problem"**
+
