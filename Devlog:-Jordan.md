@@ -1,1 +1,1 @@
-Jordan Resin's thingamadoo.
+Devlog 1
