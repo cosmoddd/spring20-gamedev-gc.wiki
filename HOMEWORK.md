@@ -25,3 +25,4 @@
 **Claire:** https://hybridvm.itch.io/late-night-r-train<br>
 **TR:** https://get-down-goblin.itch.io/ratopia<br>
 **Nate:** https://nwlsmith.itch.io/new-york<br>
+**Isabella:** https://isabellachen.itch.io/shake-shack<br>
