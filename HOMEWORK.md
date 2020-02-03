@@ -23,5 +23,5 @@
 **Andrew:** https://blankslate.itch.io/mott-street2<br>
 **Miles:** https://miles-logan.itch.io/sunset-room<br>
 **Claire:** https://hybridvm.itch.io/late-night-r-train<br>
-**TR** https://get-down-goblin.itch.io/ratopia<br>
-**Nate** https://nwlsmith.itch.io/new-york<br>
+**TR:** https://get-down-goblin.itch.io/ratopia<br>
+**Nate:** https://nwlsmith.itch.io/new-york<br>
