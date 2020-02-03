@@ -32,3 +32,4 @@
 **Robert:** https://robertchen.itch.io/new-york-and-door<br>
 **Mike:** https://goblinrags.itch.io/myroom<br>
 **Jordan:** https://chrono-kid.itch.io/a-bridge
+**Euris:** https://adinosaur.itch.io/starducks
