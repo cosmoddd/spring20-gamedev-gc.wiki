@@ -28,5 +28,5 @@
 **Isabella:** https://isabellachen.itch.io/shake-shack<br>
 **Finn:** https://finnjc.itch.io/a-park<br>
 **Raymond:** https://kyouma589.itch.io/raymonds-room<br>
-**Luna:** https://lunawoolf.itch.io/nycscene
+**Luna:** https://lunawoolf.itch.io/nycscene<br>
 **Robert:** https://robertchen.itch.io/new-york-and-door
