@@ -33,3 +33,4 @@
 **Mike:** https://goblinrags.itch.io/myroom<br>
 **Jordan:** https://chrono-kid.itch.io/a-bridge<br>
 **Euris:** https://adinosaur.itch.io/starducks
+**So Yeon** https://soyeonkim.itch.io/week1hwsyk
