@@ -48,4 +48,4 @@ _This is good, because a lot of people can't stand it.  You'd stick out from the
 
 As for roles I found noteworthy, I didn't actually know that a "tools programmer" was a thing until I read this article for the first time, but it totally makes sense to have someone dedicated to that! Developing simple communal tools is now something I try to do in all my group projects!
 
-_Tools Programmer + Community Manager / Tech Support = Vibrant Mod Scene.  Possible side-effect: money._
+_Tools Programmer + Community Manager / Tech Support = Vibrant Mod Scene.   Possible side-effect: money._
