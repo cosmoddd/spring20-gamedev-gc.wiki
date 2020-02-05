@@ -4,6 +4,7 @@
 
 - Code basic keyboard movement, with text clues appearing when near landmarks (have at least 4 clues)
 - Prototype functionality with gray cubes / sphere before art-passing in Blender
+- You can use your last project as the setting, more make a new one.
 - Spend 1-2+ hours making stuff in Blender / 3d Modeler:
      - Model a [**donut??**](https://www.youtube.com/watch?v=RaT-uG5wgUw&list=PLjEaoINr3zgEq0u2MzVgAaHEBt--xLB6U&index=3) in Blender (if you can make something else without a tutorial, then do that, or use the donut as a starting point and take the donut to another level).  **The linked video helps reinforce the ins and outs of Blender and also covers some stuff that I'm gonna get into next week.**
      - Model at least 4 more objects in Blender: 3 landmarks and 1 treasure object
