@@ -8,4 +8,4 @@ _hmmm..._
 
 , Lighter, Level / Combat Designer and of course Creative Director / Designer, (even in spite of the pressure). Some of the worst would be project manager and release engineer due to the sheer scheduling nightmare that must come down to, though I will again say that they are certainly essential to the process, especially on AAA scale. 
 
-_You'll get a taste of being a 'project manager' of your own 'auto-bio' mid-term game.  Just holding yourself to the deadline there will be important._
+_You'll get a taste of being a 'project manager' of your own 'auto-bio' mid-term game.  Just holding yourself to the deadline there will give you a taste of what that whole process entails._
