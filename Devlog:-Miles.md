@@ -12,7 +12,7 @@ _I'm sorry to hear that you worked in an escape room, which in turn became an es
 
 I love the way that the author phrased the role of the CEO. So funny and true, although missing the part where they make all the money. I also am intrigued at the idea of being a QA tester. While I know that it isn’t just “playing games is your job!” stuff that old advertisements made it out to be ([“tighten up the graphics on level 3” still makes me laugh](https://www.youtube.com/watch?v=BRWvfMLl4ho)), I think it may be interesting to try and work out every single “wrong” way to approach a situation to see if things break. I also am interested in PR, as while I hope to work for a larger company and take up a designer-esque role, I still think it is interesting to understand how to create and engage a fanbase for a new product. <br>
 
-_Conventions are a good place to go see where fandom runs rampant.  Cosplayers, autograph signings, that sort of thing.  Pax EAST in Boston and MAGFest in DC are good opportunities to see how companies, creators and fans engage with one another, beyond the anonymity of Subreddits, Twitter, Discords, forums, etc._
+_Conventions are a good place to go see where fandom reigns.  Cosplayers, autograph signings, that sort of thing.  Pax EAST in Boston and MAGFest in DC are good opportunities to see how companies, creators and fans engage with one another in person, beyond the anonymity of Subreddits, Twitter, Discords, forums, etc._
 
 Overall, I’m still pretty sure where I want to fit within the industry, however it was really great to see all of the roles broken down to their very simplified forms.
 
