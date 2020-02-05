@@ -11,6 +11,8 @@ The worst industry role is monetization designers. Normal games do not need a mo
 
 _While I generally don't like monetization 'schemes', I'd like to point out a way that this role can be used for the benefit of the job market.  At one point about ten years ago, Valve hired a professional economist to advise them on how they could approach monetization.  Soon after, Team Fortress 2 started selling hats.  An entire industry sprang up around the sale of those hats, and many modders were able to build careers out of TF2's hat economy.  If a monetization designer is there to nickel-and-dime players and compromise the design of the game, it will probably fail in the long run.  But smart monetization can make players feel good about supporting developers and independent content creators._
 
+_I'll also mention that a company like Valve was uniquely capable of hiring an economist from another country to serve as their advisor on monetization._
+
 Which role(s) was surprising, boring, easy, hard, cheap, expensive, superfluous, essential ____?
 
 Monetization designers are superfluous, I totally understand the reason for their existence, I just believe the world will be better without them.
