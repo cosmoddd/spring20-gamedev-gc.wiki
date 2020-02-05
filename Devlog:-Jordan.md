@@ -14,7 +14,7 @@ _I'd say a majority of players agree with this sentiment.  We never asked for lo
 
 Come to think of it, maybe I should be a monetization director just to prevent the implementation of exploitative practices in the production of games I’m involved with.
 
-_Monetization and exploitation don't necessarily need to go hand in hand.  Someone's smart branding is another's nickel-and-diming.  Are you 'charging too much' or simply 'standing up for what you think you're worth.'?  The answer may not be clear-cut, but having some data points never hurts in informing how you decide to value yourself.  Ask me again on this topic when we see each other next._
+_Monetization and exploitation don't necessarily need to go hand in hand.  Someone's smart branding is another's nickel-and-diming.  Are you 'charging too much' or simply 'standing up for what you think you're worth.'?  The answer may not be clear-cut, but having some data points never hurts in informing how you decide to value yourself.  Ask me again on this topic sometime down the road._
 
 Regardless, there are roles I know I'm not cut out to tackle. I don't think I could act as a producer or CEO or audio designer or programmer, not because I'm necessarily incapable of that kind of work, but that I simply don't see myself being happy dealing with paperwork or code without some additional creative input (though in the case of music, I just lack the confidence and experience to take that role).
 
