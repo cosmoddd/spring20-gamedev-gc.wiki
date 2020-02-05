@@ -12,4 +12,4 @@ I want to be a game designer who can perform all the roles.
 
 (*Yup, I said that above, but (for now only) I find myself enjoying the art more than programming.)
 
-_In my experience, enjoyment of programming comes from actively discovering how it can explicitly serve your vision, and how you can take an active part in that discovery._ 
+_In my experience, enjoyment of programming comes from actively discovering how it can serve your vision, and how you can take an active part in that discovery._ 
