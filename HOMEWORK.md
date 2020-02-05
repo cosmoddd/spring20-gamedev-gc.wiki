@@ -1,3 +1,18 @@
+# WEEK 2 HOMEWORK, due Monday February 10th, 12pm NOON
+
+## develop: a small 2-3 minute "treasure hunt" game prototype
+
+- Code basic keyboard movement, with text clues appearing when near landmarks (have at least 4 clues)
+- Prototype functionality with gray cubes / sphere before art-passing in Blender
+- Spend 1-2+ hours making stuff in Blender / 3d Modeler:
+     - Model a [**donut??**](https://www.youtube.com/watch?v=RaT-uG5wgUw&list=PLjEaoINr3zgEq0u2MzVgAaHEBt--xLB6U&index=3) in Blender (if you can make something else without a tutorial, then do that, or use the donut as a starting point and take the donut to another level).  **The linked video helps reinforce the ins and outs of Blender and also covers some stuff that I'm gonna get into next week.**
+     - Model at least 4 more objects in Blender: 3 landmarks and 1 treasure object
+- camera perspective can be 2.5D "top down" / or a "third person" mode, up to you?
+     - if you know how, you can write camera code... OR you can just parent the camera to your player object, that's easier
+- examples from previous semesters: 
+[Mid-Life Crisis](https://mguimaraes42.itch.io/treasure-hunt?secret=dN2RrBArpjNjIxgNv2qdaI6gUA) | [Martian Treasure Hunt](https://katesmith.itch.io/martian-treasure-hunt)
+
+
 ***
 # WEEK 1 HOMEWORK, due Monday February 3rd, 12pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and, if you don't have a Code Editor, VS COmmunity before Monday... 
