@@ -1,5 +1,10 @@
 # WEEK 2 HOMEWORK, due Monday February 10th, 12pm NOON
 
+## devlog - [The Making of SUPERHOT](https://www.pressreader.com/australia/edge/20170622/282956745152576)
+- Did anything about the development of SUPERHOT surprise you?  Or did the story of this game's development affirm views you already held?
+- What's the hardest thing you've had to cut from a game you worked on?  (jam / assignment / whatever).  How do you feel about the way the SUPERHOT team handled content cutting? 
+- Scenario - It's 2014 - SUPERHOT is still assembling their team and they want YOU.  They corner you at some bar in Poland and ask how you want to contribute.  Thinking about The Door Problem from last week, what sort of 'role' would you pitch to them?  What ideas might you be inclined to bring to the table for designing the game?  Sky's the limit.
+
 ## develop: a small 2-3 minute "treasure hunt" game prototype
 
 - Code basic keyboard movement, with text clues appearing when near landmarks (have at least 4 clues)
