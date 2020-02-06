@@ -13,6 +13,21 @@
 - examples from previous semesters: 
 [Mid-Life Crisis](https://mguimaraes42.itch.io/treasure-hunt?secret=dN2RrBArpjNjIxgNv2qdaI6gUA) | [Martian Treasure Hunt](https://katesmith.itch.io/martian-treasure-hunt)
 
+**CODE GUIDE FOR DETECTING DISTANCE**
+`    public GameObject destinationObject;
+    public float distanceToObject;
+
+    // DO THIS IN UPDATE, SINCE WE'RE CHECKING DISTANCE EVERY FRAME
+    void Update()
+    {
+        // VECTOR3.DISTANCE IS HOW YOU MEASURE DISTANCE BETWEEN TWO OBJECTS
+        distanceToObject = Vector3.Distance(this.transform.position, destinationObject.transform.position);
+        
+        // write code that shows that if the distance is close enough between you and the landmark, show text clue for next object
+        // you will probably need to declare public text object(s) in your script so you can control when it shows the clue
+        // you may need to declare more than one destinationObject (aka 'landmark') in your script so you know which one to set as your next destination
+    }`
+
 
 ***
 # WEEK 1 HOMEWORK, due Monday February 3rd, 12pm
