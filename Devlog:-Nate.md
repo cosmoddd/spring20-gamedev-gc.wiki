@@ -1,3 +1,20 @@
+# Devlog Week 2 (The Making of SUPERHOT):
+### Question: 
+* Did anything about the development of SUPERHOT surprise you? Or did the story of this game's development affirm views you already held?
+
+I remembered when SUPERHOT came out as a browser game but I didn't know that the main developer was a flash game dev and that the game was inspired by flash games. Classes like Games 101 don't tend to mention many modern games but I think that is because that class has a blindspot for flash games.
+
+* What's the hardest thing you've had to cut from a game you worked on? (jam / assignment / whatever). How do you feel about the way the SUPERHOT team handled content cutting?
+
+The hardest thing I've had to cut from a game was the sermon minigame from my game "Spicy Boiz". Spicy Boiz was a two player coop puzzle game where the players act as 1 half of a two demon team trying to impersonate a priest so they can send the congregation to hell. There was supposed to be a minigame wherein the players would read an incomplete sermon and each player would then fill in the blanks "madlibs" style. I had written up several branching sermons, each sentence with 5 choices which each lead to a different direction for the speech. Our artist had made complex animations and models, but we didn't have enough time to implement this.
+
+Optimizing can be really helpful for streamlining, but hard cuts need to be made sometimes and it's best to just move on.
+
+* Scenario - It's 2014 - SUPERHOT is still assembling their team and they want YOU. They corner you at some bar in Poland and ask how you want to contribute. Thinking about The Door Problem from last week, what sort of 'role' would you pitch to them? What ideas might you be inclined to bring to the table for designing the game? Sky's the limit.
+
+I would pitch myself as a programmer, because I can program. I have worked on projects that deal with time dilation in a similar way to SUPERHOT, because they were inspired by SUPERHOT, this game you are making that hasn't come out yet. That's right, I am from the future. That's cool right? Hire me please. I need to buy a new flux capacitor for my time machine, so I could really use the money.
+
+
 # Devlog Week 1 (The Door Problem):
 ### Question: 
 * Which industry role(s) sound the best and/or worst to you?
