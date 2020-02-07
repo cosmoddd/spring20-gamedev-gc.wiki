@@ -12,7 +12,7 @@ Optimizing can be really helpful for streamlining, but hard cuts need to be made
 
 * Scenario - It's 2014 - SUPERHOT is still assembling their team and they want YOU. They corner you at some bar in Poland and ask how you want to contribute. Thinking about The Door Problem from last week, what sort of 'role' would you pitch to them? What ideas might you be inclined to bring to the table for designing the game? Sky's the limit.
 
-I would pitch myself as a programmer, because I can program. I have worked on projects that deal with time dilation in a similar way to SUPERHOT, because they were inspired by SUPERHOT, this game you are making that hasn't come out yet. That's right, I am from the future. That's cool right? Hire me please. I need to buy a new flux capacitor for my time machine, so I could really use the money.
+I would pitch myself as a programmer, because I can program. I have worked on projects that deal with time dilation in a similar way to SUPERHOT, because they were inspired by SUPERHOT, this game you are making that hasn't come out yet. That's right, I am from the future. That's cool right? Hire me please. I need to buy a new flux capacitor for my time machine, so I could really use the money. I came back because all major browsers stopped supporting Flash content, and have I ever told you that flash games were incredibly influential and should be given more respect?
 
 
 # Devlog Week 1 (The Door Problem):
