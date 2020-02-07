@@ -18,3 +18,32 @@ Which role(s) was surprising, boring, easy, hard, cheap, expensive, superfluous,
 Monetization designers are superfluous, I totally understand the reason for their existence, I just believe the world will be better without them.
 Core engine programmers are hard, they define what is the possibilities for the game, as the design needs to be within the scope of the engine. I believe they often need to figure out new ways to optimize and improve the game engine, as designers want a larger world, more realistic physics, and better graphics. 
 
+# Devlog 2
+
+Did anything about the development of SUPERHOT surprise you? Or did the story of this game's development affirm views you already held?
+
+Surprises:
+The first surprise is that they have the main mechanic and art style determined in the very early stage of the development. The majority of their development time is spent on making the game instead of redesigning their game which is rare for game development. 
+Even for a game like super hot which only has low poly meshes, they still need to cut or optimize a lot of visual elements to keep the game run at a consistent frame rate. 
+Affirm views:
+The Unity physics system is really bad. “objects would start registering a single collision many times over - instead of dying properly, enemies would go flying miles backward.”
+Game development involves a lot of last-minute changes.
+
+What's the hardest thing you've had to cut from a game you worked on? (jam / assignment / whatever). How do you feel about the way the SUPERHOT team handled content cutting?
+
+From a technical perspective, I never cut anything from a game that would break the game. I believe if cutting something from a game means more work than making it, I would just make it.
+
+From an emotional perspective, cutting from games no longer feels hard for me after the first semester in the Game Center. I have a better understanding of dealing with cutting content now. First, I know whatever game I am making will not be the last game that I make. Second, 3 complete projects are much better for my GPA than 1 perfect project and 2 incomplete projects. 
+
+The most recent cut is my group cut a 3 chapter story into a 1 longer chapter story during the intro to narrative design final. There is nothing hard about it. 
+
+I believe they make the right choices cutting a lot of trivial visual elements to keep the frame rate consistent. 
+
+Scenario - It's 2014 - SUPERHOT is still assembling their team and they want YOU. They corner you at some bar in Poland and ask how you want to contribute. Thinking about The Door Problem from last week, what sort of 'role' would you pitch to them? What ideas might you be inclined to bring to the table for designing the game? Sky's the limit.
+
+I would pitch them as a core engine programmer to help them deal with the physics system and optimize the game performance. 
+
+Here are some ideas I would pitch to them:
+Level editor: They had the level editor as a stretch goal of their Kickstarter, but the crowdfunding did not reach it. However, I will still persuade them to add it since the game is a huge success, adding a level editor can extend the lifetime of an action-puzzle game. 
+Collaboration marketing with other films or games: For example, when film John Wick releases in theatres, we can add a new weapon of a pencil and design several levels around it. 
+
