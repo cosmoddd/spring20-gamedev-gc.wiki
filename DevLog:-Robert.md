@@ -23,11 +23,12 @@ Core engine programmers are hard, they define what is the possibilities for the 
 Did anything about the development of SUPERHOT surprise you? Or did the story of this game's development affirm views you already held?
 
 Surprises:
-The first surprise is that they have the main mechanic and art style determined in the very early stage of the development. The majority of their development time is spent on making the game instead of redesigning their game which is rare for game development. 
-Even for a game like super hot which only has low poly meshes, they still need to cut or optimize a lot of visual elements to keep the game run at a consistent frame rate. 
+1. The first surprise is that they have the main mechanic and art style determined in the very early stage of the development. The majority of their development time is spent on making the game instead of redesigning their game which is rare for game development. 
+2. Even for a game like super hot which only has low poly meshes, they still need to cut or optimize a lot of visual elements to keep the game run at a consistent frame rate. 
+
 Affirm views:
-The Unity physics system is really bad. “objects would start registering a single collision many times over - instead of dying properly, enemies would go flying miles backward.”
-Game development involves a lot of last-minute changes.
+1. The Unity physics system is really bad. “objects would start registering a single collision many times over - instead of dying properly, enemies would go flying miles backward.”
+2. Game development involves a lot of last-minute changes.
 
 What's the hardest thing you've had to cut from a game you worked on? (jam / assignment / whatever). How do you feel about the way the SUPERHOT team handled content cutting?
 
@@ -44,6 +45,6 @@ Scenario - It's 2014 - SUPERHOT is still assembling their team and they want YOU
 I would pitch them as a core engine programmer to help them deal with the physics system and optimize the game performance. 
 
 Here are some ideas I would pitch to them:
-Level editor: They had the level editor as a stretch goal of their Kickstarter, but the crowdfunding did not reach it. However, I will still persuade them to add it since the game is a huge success, adding a level editor can extend the lifetime of an action-puzzle game. 
-Collaboration marketing with other films or games: For example, when film John Wick releases in theatres, we can add a new weapon of a pencil and design several levels around it. 
+1. Level editor: They had the level editor as a stretch goal of their Kickstarter, but the crowdfunding did not reach it. However, I will still persuade them to add it since the game is a huge success, adding a level editor can extend the lifetime of an action-puzzle game. 
+2. Collaboration marketing with other films or games: For example, when film John Wick releases in theatres, we can add a new weapon of a pencil and design several levels around it. 
 
