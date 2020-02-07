@@ -1,6 +1,6 @@
 # Devlog 1
 
-Which industry role(s) sound the best and/or worst to you?
+**Which industry role(s) sound the best and/or worst to you?**
 
 I am not considering all the roles which are not related to actual game development, for example, legal, CEO, pr, etc.
 The best industry role that sounds best to me is not on the list. It is the director of the game. Some studios may not have that role since they divided this role into multiple roles. Hideo Kojima is credited as the director of death stranding. As a director of the game, you can pitch the original concept then develop it into a project while monitoring every detail aspects of the game. You can make the game as the game in your mind. 
@@ -13,14 +13,14 @@ _While I generally don't like monetization 'schemes', I'd like to point out a wa
 
 _I'll also mention that a company like Valve was uniquely capable of hiring an economist from another country to serve as their advisor on monetization._
 
-Which role(s) was surprising, boring, easy, hard, cheap, expensive, superfluous, essential ____?
+**Which role(s) was surprising, boring, easy, hard, cheap, expensive, superfluous, essential ____?**
 
 Monetization designers are superfluous, I totally understand the reason for their existence, I just believe the world will be better without them.
 Core engine programmers are hard, they define what is the possibilities for the game, as the design needs to be within the scope of the engine. I believe they often need to figure out new ways to optimize and improve the game engine, as designers want a larger world, more realistic physics, and better graphics. 
 
 # Devlog 2
 
-Did anything about the development of SUPERHOT surprise you? Or did the story of this game's development affirm views you already held?
+**Did anything about the development of SUPERHOT surprise you? Or did the story of this game's development affirm views you already held?**
 
 Surprises:
 1. The first surprise is that they have the main mechanic and art style determined in the very early stage of the development. The majority of their development time is spent on making the game instead of redesigning their game which is rare for game development. 
@@ -30,7 +30,7 @@ Affirm views:
 1. The Unity physics system is really bad. “objects would start registering a single collision many times over - instead of dying properly, enemies would go flying miles backward.”
 2. Game development involves a lot of last-minute changes.
 
-What's the hardest thing you've had to cut from a game you worked on? (jam / assignment / whatever). How do you feel about the way the SUPERHOT team handled content cutting?
+**What's the hardest thing you've had to cut from a game you worked on? (jam / assignment / whatever). How do you feel about the way the SUPERHOT team handled content cutting?**
 
 From a technical perspective, I never cut anything from a game that would break the game. I believe if cutting something from a game means more work than making it, I would just make it.
 
@@ -40,7 +40,7 @@ The most recent cut is my group cut a 3 chapter story into a 1 longer chapter st
 
 I believe they make the right choices cutting a lot of trivial visual elements to keep the frame rate consistent. 
 
-Scenario - It's 2014 - SUPERHOT is still assembling their team and they want YOU. They corner you at some bar in Poland and ask how you want to contribute. Thinking about The Door Problem from last week, what sort of 'role' would you pitch to them? What ideas might you be inclined to bring to the table for designing the game? Sky's the limit.
+**Scenario - It's 2014 - SUPERHOT is still assembling their team and they want YOU. They corner you at some bar in Poland and ask how you want to contribute. Thinking about The Door Problem from last week, what sort of 'role' would you pitch to them? What ideas might you be inclined to bring to the table for designing the game? Sky's the limit.**
 
 I would pitch them as a core engine programmer to help them deal with the physics system and optimize the game performance. 
 
