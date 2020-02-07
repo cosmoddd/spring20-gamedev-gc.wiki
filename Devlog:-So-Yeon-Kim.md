@@ -13,3 +13,17 @@ I want to be a game designer who can perform all the roles.
 (*Yup, I said that above, but (for now only) I find myself enjoying the art more than programming.)
 
 _In my experience, enjoyment of programming comes from actively discovering how it can serve your vision, and how you can take an active part in that discovery._ 
+
+
+
+----
+
+Week 2: SUPERHOT
+
+
+One strong part of the game is that ‘literally’ everything is possible inside the game. And in my opinion, SUPERHOT is a game that shows this idea.
+
+I’ve actually heard of this game before. When I first saw it, I was surprised by both its theme and design. The sharp contradiction of colors between red and white impactfully appealed to me (this is the reason why I want to join the team as the graphic designer if possible -- to be honest, not to contribute, but to learn their artistic sense). Also, the clear cause-and-result between players and then enemies made me focus on the game right away.
+
+However, I did not know the details of this game’s creation. As a person who also frequently have difficulty cutting off the extra parts, it was great to know that this game also underwent the hardships I am experiencing now, and became the great game.
+
