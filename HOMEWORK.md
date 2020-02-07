@@ -33,6 +33,8 @@
         // you may need to declare more than one destinationObject (aka 'landmark') in your script so you know which one to set as your next destination
     }`
 
+### Itch.io Links:
+**Nate:** https://nwlsmith.itch.io/hw2-scavengerhunt<br>
 
 ***
 # WEEK 1 HOMEWORK, due Monday February 3rd, 12pm
