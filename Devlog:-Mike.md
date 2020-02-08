@@ -9,3 +9,17 @@ However, it does feel a bit superfluous for small companies. The worst but maybe
 _Doom, Quake and Duke3d actually did this back in the 90s - they gave away the first 'episode' of their levels, and if you wanted to play more, you paid to unlock the 'portals' or 'doors' to get access to those later episodes.  It wasn't 99c, but it still worked._
 
 Overall, the article was entertaining in its examples that accurately painted the roles of game development and made me consider where I fit into the game development pipeline.
+
+Devlog 2: SUPERHOT
+
+Did anything about the development of SUPERHOT surprise you? Or did the story of this game's development affirm views you already held?
+
+I was surprised by the article. While I was aware of the game and played it for a short while once, I was surprised by how long it took to make this game. From a quick glance, for a shooter that was minimalistic in art and single player, taking two years to optimize the game was unexpected. It felt that some of the features they added were extraneous, such as the replay system. 
+
+What's the hardest thing you've had to cut from a game you worked on? (jam / assignment / whatever). How do you feel about the way the SUPERHOT team handled content cutting?
+
+It’s been a while since I felt the sheer pain of having to cut something as after a while of feeling the sheer pain of cutting elements of a game, I have sadly accepted that any game I make there will be incomplete things and that it is better to cut to make the game better at the deadline. For the recent 48-hr global game jam, I had to cut the boss level and instead create a sandbox level to demonstrate the mechanic. I felt that the SUPERHOT team handled content cutting poorly because I felt the things they cut (the bodies remaining) were honestly not that big of a deal. They would also then not cut the replay system which took 3 months to complete.
+
+Scenario - It's 2014 - SUPERHOT is still assembling their team and they want YOU. They corner you at some bar in Poland and ask how you want to contribute. Thinking about The Door Problem from last week, what sort of 'role' would you pitch to them? What ideas might you be inclined to bring to the table for designing the game? Sky's the limit.
+
+It is a bit challenging given that I know the successful result of their work and that I feel that the team has covered all the bases of the roles to develop this sort of game. If I had to pick a role where I could contribute in a meaningful way that the team did not already have, I would pitch them “project manager”. Given that I feel the game too longer than necessary to create, most ideas I would bring would involve emphasizing the core of the gameplay and questioning whether time could be better spent improving/implementing another element of the game.
