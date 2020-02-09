@@ -1,3 +1,12 @@
+# **DevLog02 Feb9**
+
+I will say that about 70 percent of the development process in this article didn’t surprise me. I really like what Rriska says that “the game is easy to make, then we spent two years optimizing ”. That’s the workflow of game development I imagine: quickly gets a playable rough prototype and then keeps making it better. And it’s common to have a big vision at first then cut some of them off during the development.
+
+One thing that surprises me is that they “went back and completely changed the plot” ten hours before the game shipped. And that’s just sound like really bad project management for me. It’s not just because the plot needs to be changed in the last hour, but the fact that nobody in that team thinks it’s not okay to do that in the last hours. I’m not sure how many deadlines they had to break for this huge change. I guess maybe as a small team they probably don’t care that much about their business credit in aspects of deadlines. 
+
+I’m not sure am I going to join the team if the scenario happens cause I’m so not a FPS player. Besides that, after reading the article I think what the team needs most is a project manager and a tool programmer for the physical engine. And I don’t think I’m interested in any one of these. Besides, one thing which is interesting is that Surma saids that “there was never any crunching” at first, then he claims that “if there was, it was all internal.” This statement just sounds really dangerous for me cause I can’t help to think it as a way for the company to avoid comp. So I probably don’t want to work in a team like this.   
+
+
 # **DevLog01 Feb1**
 
 I don’t consider any job as the best, each one has its pros and cons. But I do have a choice for the worst. Personally, I consider the project manager as the job that sounds “worst” to me. I really admire people who can organize a team while allowing both people above him/her and people below him/her happy. I guess there is a huge chance that a project manager is the one that everybody hates in a team. And I guess the majority of the time they are going to feel like a college student in a group project who have to ask the professor for an extension because their teammates didn’t finish their parts and don’t care. Since I’m terrible at that, I think it’s the worst job for me. 
