@@ -36,6 +36,7 @@
 ### Itch.io Links:
 **Nate:** https://nwlsmith.itch.io/hw2-scavengerhunt<br>
 **Mike:** https://goblinrags.itch.io/the-heist<br>
+**Soyeon:** https://soyeonkim.itch.io/hwweek2 <br>
 ***
 # WEEK 1 HOMEWORK, due Monday February 3rd, 12pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and, if you don't have a Code Editor, VS COmmunity before Monday... 
