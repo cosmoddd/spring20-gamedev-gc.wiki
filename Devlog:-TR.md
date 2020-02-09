@@ -1,4 +1,4 @@
-# The Door Problem (WIP; Week 1 Homework Write-Up)
+# The Door Problem
 
 I remember reading this last year and I really liked it then, too. I really appreciate the use of such a mundane example because it helps illuminate the process of game development in a way that isn't at all romanticized. It's kind of hard for me to figure out which role I'd most like to fill, so let's first look at which roles I definitely would **not** like to fill.
 * Concept Artist/Art Director/Environmental Artist/Animator/Character Artist: I'm not good at art or animation, and I would not feel comfortable having a team rely on me for art assets.
@@ -49,3 +49,5 @@ _This is good, because a lot of people can't stand it.  You'd stick out from the
 As for roles I found noteworthy, I didn't actually know that a "tools programmer" was a thing until I read this article for the first time, but it totally makes sense to have someone dedicated to that! Developing simple communal tools is now something I try to do in all my group projects!
 
 _Tools Programmer + Community Manager / Tech Support = Vibrant Mod Scene.   Possible side-effect: money._
+
+# The Making of SUPERHOT (WIP)
