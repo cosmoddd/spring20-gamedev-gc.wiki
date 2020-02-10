@@ -42,6 +42,7 @@
 **Isabella:** https://isabellachen.itch.io/treasure-hunt <br>
 **Finn:** https://finnjc.itch.io/park-treasure-hunt <br>
 **Raymond:** https://kyouma589.itch.io/item-search <br>
+**Andrew:** https://blankslate.itch.io/treasure-hunt <br>
 
 ***
 # WEEK 1 HOMEWORK, due Monday February 3rd, 12pm
