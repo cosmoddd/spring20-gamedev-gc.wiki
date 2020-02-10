@@ -1,3 +1,10 @@
+# The Making of SUPERHOT (WIP)
+
+The development of SUPERHOT was really nice to read about because it wasn't a development story about any sort of crunch crisis. I had assumed that that experience was universal in game design, even in the more independent circles, so it was a pleasant surprise to hear a story in which the time-based incentives were internal and stemmed from passion to release a great product.
+I cut huge chunks from my games all the time, so it doesn't really bother me anymore. For games that I work on on my own time, I'll make entire systems that seem like they might be bad ideas just so I can see how they play out. For example, I wanted to make a match-3 puzzle game that limited the player's moves, so they'd have to be creative with how to get matches. Originally, I actually made it a deck-building game that proved to be really interesting, but I wanted to get the game done soon so I scrapped that idea and made a little mana/energy system instead. The biggest system I ever cut was in my witch-themed deck-building game Coven Clash, which was originally developed as a local multiplayer game with open information so that I wouldn't have to worry about any kind of network play. Having open information was extremely interesting and I built the game around it as well as I could, but it gave the players too much to look at and often led to them being paralyzed by indecision. I'm reworking that game now and it's currently in paper prototype.
+I like the way that the SUPERHOT dev team went about cutting content because they never lost sight of the core mechanic that made their game special. They knew that the time-manipulation mechanic required a completely flawless frame rate, so all cuts were in service to that.
+The final scenario prompt is actually really difficult for me, not because of being uncomfortable with the idea of pitching myself to a dev team, as an actor I have a lot of experience with trying to make myself seem like the perfect fit in a team or ensemble. Instead it's difficult because SUPERHOT is such a tight, tight project, I almost feel like too much more content would detract from the game. This makes me lean towards the marketing side of things, which could be really fun, and the simplistic-yet-exhilarating tagline of "Time Only Moves When You Do" gives me a lot to work with and sets the groundwork for a really captivating marketing campaign.
+
 # The Door Problem
 
 I remember reading this last year and I really liked it then, too. I really appreciate the use of such a mundane example because it helps illuminate the process of game development in a way that isn't at all romanticized. It's kind of hard for me to figure out which role I'd most like to fill, so let's first look at which roles I definitely would **not** like to fill.
@@ -49,5 +56,3 @@ _This is good, because a lot of people can't stand it.  You'd stick out from the
 As for roles I found noteworthy, I didn't actually know that a "tools programmer" was a thing until I read this article for the first time, but it totally makes sense to have someone dedicated to that! Developing simple communal tools is now something I try to do in all my group projects!
 
 _Tools Programmer + Community Manager / Tech Support = Vibrant Mod Scene.   Possible side-effect: money._
-
-# The Making of SUPERHOT (WIP)
