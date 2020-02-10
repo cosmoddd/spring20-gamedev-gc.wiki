@@ -40,7 +40,8 @@
 **Claire:** https://hybridvm.itch.io/r-train-treasure-hunt <br>
 **TR:** https://get-down-goblin.itch.io/quest-through-ratopia <br>
 **Isabella:** https://isabellachen.itch.io/treasure-hunt <br>
-**Finn:** https://finnjc.itch.io/park-treasure-hunt
+**Finn:** https://finnjc.itch.io/park-treasure-hunt <br>
+**Raymond:** https://kyouma589.itch.io/item-search <br>
 
 ***
 # WEEK 1 HOMEWORK, due Monday February 3rd, 12pm
