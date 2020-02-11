@@ -24,20 +24,29 @@ Core engine programmers are hard, they define what is the possibilities for the 
 
 Surprises:
 1. The first surprise is that they have the main mechanic and art style determined in the very early stage of the development. The majority of their development time is spent on making the game instead of redesigning their game which is rare for game development. 
+_I think the team hit on gold early in their dig, so to speak._
 2. Even for a game like super hot which only has low poly meshes, they still need to cut or optimize a lot of visual elements to keep the game run at a consistent frame rate. 
 
 Affirm views:
-1. The Unity physics system is really bad. “objects would start registering a single collision many times over - instead of dying properly, enemies would go flying miles backward.”
+1. The Unity physics system is really bad. 
+
+_Depends what you're doing with it._
+
+“objects would start registering a single collision many times over - instead of dying properly, enemies would go flying miles backward.”
 2. Game development involves a lot of last-minute changes.
 
 **What's the hardest thing you've had to cut from a game you worked on? (jam / assignment / whatever). How do you feel about the way the SUPERHOT team handled content cutting?**
 
 From a technical perspective, I never cut anything from a game that would break the game. I believe if cutting something from a game means more work than making it, I would just make it.
-
+_An astute perspective.  Sometimes cutting does inadvertently take more work._
 From an emotional perspective, cutting from games no longer feels hard for me after the first semester in the Game Center. I have a better understanding of dealing with cutting content now. First, I know whatever game I am making will not be the last game that I make. Second, 3 complete projects are much better for my GPA than 1 perfect project and 2 incomplete projects. 
-
+<br>
+_100% agree._
+<br>
 The most recent cut is my group cut a 3 chapter story into a 1 longer chapter story during the intro to narrative design final. There is nothing hard about it. 
-
+<br>
+_Difficulty of cutting can more emotional than technical.  Hence the phrase 'kill your darlings.'_
+<br>
 I believe they make the right choices cutting a lot of trivial visual elements to keep the frame rate consistent. 
 
 **Scenario - It's 2014 - SUPERHOT is still assembling their team and they want YOU. They corner you at some bar in Poland and ask how you want to contribute. Thinking about The Door Problem from last week, what sort of 'role' would you pitch to them? What ideas might you be inclined to bring to the table for designing the game? Sky's the limit.**
@@ -47,4 +56,4 @@ I would pitch them as a core engine programmer to help them deal with the physic
 Here are some ideas I would pitch to them:
 1. Level editor: They had the level editor as a stretch goal of their Kickstarter, but the crowdfunding did not reach it. However, I will still persuade them to add it since the game is a huge success, adding a level editor can extend the lifetime of an action-puzzle game. 
 2. Collaboration marketing with other films or games: For example, when film John Wick releases in theatres, we can add a new weapon of a pencil and design several levels around it. 
-
+_transmedia.  I like it!_
