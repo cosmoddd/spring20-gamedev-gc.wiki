@@ -1,3 +1,4 @@
 # **[HOMEWORK](https://github.com/cosmoddd/spring20-gamedev-gc/wiki/HOMEWORK)**
 
 ## [BLENDER HOTKEYS](https://docs.google.com/drawings/d/1eHoUwAroHEuFxVJshDREuJ-Mj0umfinuaPF_1TU4IhU/edit?usp=sharing)
+## [UNITY HOTKEYS](https://docs.google.com/drawings/d/1mhCfutIW01Zh4fA2qorp5QkTPMgsOvDanFoFCFk_Pco/edit?usp=sharing)
