@@ -4,7 +4,11 @@ I will say that about 70 percent of the development process in this article didn
 
 One thing that surprises me is that they “went back and completely changed the plot” ten hours before the game shipped. And that’s just sound like really bad project management for me. It’s not just because the plot needs to be changed in the last hour, but the fact that nobody in that team thinks it’s not okay to do that in the last hours. I’m not sure how many deadlines they had to break for this huge change. I guess maybe as a small team they probably don’t care that much about their business credit in aspects of deadlines. 
 
+_Sounds like what surprised you was how seemingly irresponsible they got with certain aspects of development very late into the process.  Thief: The Dark Project, released in 1998, was similarly turbulent in its final weeks of creation.  The fact that they stuck the landing on that game was miraculous, but also spoke to their talent.  Maybe these developers also thought they were that good.  I'm also imagining that for this game it was less about having much of a plot at all- and more that the framing the levels evolved in such a way that they could easy pivot on that aspect of their experience._
+
 I’m not sure am I going to join the team if the scenario happens cause I’m so not a FPS player. Besides that, after reading the article I think what the team needs most is a project manager and a tool programmer for the physical engine. And I don’t think I’m interested in any one of these. Besides, one thing which is interesting is that Surma saids that “there was never any crunching” at first, then he claims that “if there was, it was all internal.” This statement just sounds really dangerous for me cause I can’t help to think it as a way for the company to avoid comp. So I probably don’t want to work in a team like this.   
+
+_I agree this statement could come off as controversial, depending on how it's framed.  I think if 'crunch' were defined in a more standard way (what is "internal crunch" anyway?), the boundaries for what constitutes as 'on-the-clock', 'paid overtime' and 'off-the-clock' wouldn't be so ambiguous._
 
 
 # **DevLog01 Feb1**
