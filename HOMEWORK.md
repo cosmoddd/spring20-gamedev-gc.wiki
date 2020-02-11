@@ -47,6 +47,7 @@
 **Luna:** https://lunawoolf.itch.io/igd-treasurehunt <br>
 **Euris:** https://adinosaur.itch.io/starducks-requiem <br>
 **Miles:** https://miles-logan.itch.io/a-rats-journey <br>
+**Mark** https://mtimcenko.itch.io/explore-4c <br>
 ***
 # WEEK 1 HOMEWORK, due Monday February 3rd, 12pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and, if you don't have a Code Editor, VS COmmunity before Monday... 
