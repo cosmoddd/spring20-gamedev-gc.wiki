@@ -22,3 +22,5 @@ Cutting stuff from projects is never easy, one story I thought of immediately wa
 I think the SuperHot team made the most out of what they could, cuts included. I think it adds a lot more to the game’s overall feel. Having defeated enemies shatter is a lot cooler than just having a body lying on the floor, it fits with the style of the game, that you’re plugged into this addictive program and you’re losing a sense of identity and what’s real or not.
 
 Easy, first thing I’d suggest, as a mechanical engineer, DUAL WIELDING! I’m talking Borderlands 2 style Gunzerking. Pistols, shotguns, katanas, fists! It’d give that extra bit of action movie like vibe, and it would look awesome! I’d also suggest maybe a viral marketing campaign or an ARG to really get people interested and talking about, throwing little clues to the story of SuperHot. I think indie games especially benefit from having that kind of pre-release buzz going around.
+
+_You don't hesitate to come up with an new concept for Superhot.  Clearly you were into this and see its potential!_
