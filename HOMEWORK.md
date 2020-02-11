@@ -49,6 +49,7 @@
 **Miles:** https://miles-logan.itch.io/a-rats-journey <br>
 **Mark** https://mtimcenko.itch.io/explore-4c <br>
 **Zehua**https://baooone.itch.io/midnight-diner-2<br>
+**Jordan:** https://chrono-kid.itch.io/lil-spiff
 ***
 # WEEK 1 HOMEWORK, due Monday February 3rd, 12pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and, if you don't have a Code Editor, VS COmmunity before Monday... 
@@ -87,4 +88,3 @@
 **So Yeon** https://soyeonkim.itch.io/week1hwsyk<br>
 **Zehua**https://baooone.itch.io/hw1-midnight-cafe<br>
 **Mark:** https://mtimcenko.itch.io/intermediate-game-development-hw1<br> 
-**Jordan:** https://chrono-kid.itch.io/lil-spiff
