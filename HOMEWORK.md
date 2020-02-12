@@ -1,3 +1,18 @@
+# WEEK 3 HOMEWORK, due Monday February 17th, 12pm NOON
+
+## develop: a Rube Goldberg machine with 7 phases / stages
+- follow the instructions here: https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/LAB:-Rube-Goldberg-Machine
+- it should begin when we press [SPACE]
+- you must have at least 3 camera changes, using physics triggers
+- model at least four (4) 3D objects in Blender, and at least 2 of those objects must use Mesh Colliders
+- there should be some kind of finale, activated by a physics trigger
+- add music.  Rube Goldberg machines need soundtracks.
+
+***
+add links to Rube Goldberg WebGL players below here.  If WebGL doesn't work, post a Windows standalone build.
+
+***
+
 # WEEK 2 HOMEWORK, due Monday February 10th, 12pm NOON
 
 ## devlog - [The Making of SUPERHOT](https://www.pressreader.com/australia/edge/20170622/282956745152576)
