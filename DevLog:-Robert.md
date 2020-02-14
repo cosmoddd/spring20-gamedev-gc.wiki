@@ -59,7 +59,8 @@ Here are some ideas I would pitch to them:
 _transmedia.  I like it!_
 
 
-#Devlog 3
+#  Devlog 3
+
 **What's your take on the office that DOOM was created in and its general ambience?**
 
 **At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?**
