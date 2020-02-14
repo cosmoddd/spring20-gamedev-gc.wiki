@@ -1,5 +1,11 @@
 # WEEK 3 HOMEWORK, due Monday February 17th, 12pm NOON
 
+## VIEWING  A visit to ID SOFTWARE 1993  https://www.youtube.com/watch?v=Q65xJfVkiaI
+- What's your take on the office that DOOM was created in and its general ambience?
+- At 9:36 we get the reveal - Doom in development!  What do you notice about John Romero's playthrough/  what he talks about, what he points out, how people react?  
+- Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?
+- What would be your _ideal_ work space and development environment? 
+
 ## develop: a Rube Goldberg machine with 7 phases / stages
 - follow the instructions here: https://github.com/cosmoddd/spring20-gamedev-gc/wiki/LAB:--RUBE-GOLDBERG-MACHINE
 - it should begin when we press [SPACE]
