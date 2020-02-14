@@ -57,3 +57,13 @@ Here are some ideas I would pitch to them:
 1. Level editor: They had the level editor as a stretch goal of their Kickstarter, but the crowdfunding did not reach it. However, I will still persuade them to add it since the game is a huge success, adding a level editor can extend the lifetime of an action-puzzle game. 
 2. Collaboration marketing with other films or games: For example, when film John Wick releases in theatres, we can add a new weapon of a pencil and design several levels around it. 
 _transmedia.  I like it!_
+
+
+#Devlog 3
+**What's your take on the office that DOOM was created in and its general ambience?**
+
+**At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?**
+
+**Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?**
+
+**What would be your ideal work space and development environment?**
