@@ -68,6 +68,22 @@ It’s a very friendly environment. Seems like everyone knew each other. Also, i
 
 **At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?**
 
+Demon kill each other - exciting
+Light strobing in the background - looks excellent
+Beautiful 3D graphic with Windows - how cool!
+Demon falling from stairs - haha!
+Hidden area - unbelievable!
+Missiles! - hahaha hahaha! That was great!
+Chainsaw - geez! Unbelievable!
+
+
 **Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?**
 
+Relatable thing: crushing ceiling bug, placeholder sounds, trash talks.
+They experienced loading time and a low frame rate when entering a new room. That is unrelatable, as I have not yet experienced loading time or frame rate issues during my development experience. 
+
+
 **What would be your ideal work space and development environment?**
+
+My ideal workspace is my room with my desktop computer. The game I am working on must be games I want to work on. The people I am working with need to have a clear understanding of what we are doing. Last, I prefer to work at night. 
+
