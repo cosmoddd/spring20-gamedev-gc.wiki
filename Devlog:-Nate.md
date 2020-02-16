@@ -1,3 +1,21 @@
+# Devlog Week 3 (A Visit to id Software):
+### Question: 
+* What's your take on the office that DOOM was created in and its general ambience?
+
+It looks me of a combination of Office Space and Wayne's World. Nowadays the most visible people in game development are all tattooed, bright-haired hipsters on MacBooks, and I love the contrast between that and the nerdy-looking mullet-having texans with their CRT monitors. The contrast is very interesting.
+
+* At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?
+
+In the beginning someone says "that's real 3d," and later tells Romero to point out the enemies fighting each other, which he says is "SO COOL". These are pretty minor gameplay elements these days, but back then it was completely groundbreaking to have graphics and AI like that.
+
+* Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?
+
+I don't think I can ever relate to how crazy it would have been to see doom's graphics for the first time since I was born after Doom's release. Constantly seeing bugs that no one else notices during a playtest is pretty universal to game development.
+
+* What would be your ideal work space and development environment?
+
+Given that I haven't coded in a professional context yet, it is hard to say. I don't like working where I live because I need the separation of space to get me into a head-space where I can work effectively. I would want an office so I can have a dedicated place to work.I think I would like to have an office that isn't a super-cramped cubicle setup so I can move around if I want to. I hate doing the same task in the same place all the time so an office where I can work in multiple places with or without coworkers is ideal. And ideally, there would be at least 1 1990's mullet to every 3 programmers.
+
 # Devlog Week 2 (The Making of SUPERHOT):
 ### Question: 
 * Did anything about the development of SUPERHOT surprise you? Or did the story of this game's development affirm views you already held?
