@@ -63,6 +63,9 @@ _transmedia.  I like it!_
 
 **What's your take on the office that DOOM was created in and its general ambience?**
 
+It’s a very friendly environment. Seems like everyone knew each other. Also, it is in 1993. There was no YouTube, so this video with doom playthrough is less a demo video for promotional purposes and more just a recording of the reactions of their work finally came together. 
+
+
 **At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?**
 
 **Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?**
