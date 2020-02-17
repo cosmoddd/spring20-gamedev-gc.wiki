@@ -18,7 +18,9 @@
 add links to Rube Goldberg WebGL players below here.  If WebGL doesn't work, post a Windows standalone build.
 
 **Nate:** https://nwlsmith.itch.io/hw3-rubebaderginsberg<br>
+**Finn:** https://finnjc.itch.io/park-rupe-goldberg-machine<br>
 ***
+
 
 # WEEK 2 HOMEWORK, due Monday February 10th, 12pm NOON
 
