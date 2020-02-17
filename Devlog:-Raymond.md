@@ -26,6 +26,7 @@ Easy, first thing I’d suggest, as a mechanical engineer, DUAL WIELDING! I’m 
 _You don't hesitate to come up with an new concept for Superhot.  Clearly you were into this and see its potential!_
 
 **Devlog #3: A Visit to ID Software**
+
 Right off the bat, I noticed how relaxed the vibe of id studio seemed. It was cool to see an environment where the workers were sitting around playing Aladdin on Genesis and even where the families could come by and visit. It looked like they weren't really worrying about crunch or trying to meet deadlines but more like a group of people having fun with the job and the industry that they're part of.
 
 Regarding the DOOM gameplay, I love how off the bat they mentioned that the sound effects in the build were from Wolfenstien 3D and how one of the people watching laughed at how the chainsaw was making gun sounds. It's a nice little moment of just having fun with aspects of building a project. I did notice how Romero talked about enemy behavior, how one person asked if the enemies can ever get back up after being downed and he says no, that one they are down, that's it. I think just from a design standpoint that's good because it lets players not have to second guess their actions, which in turn halts progression. Another point I noticed was how in the 3rd level he placed the health pack in the pit on the outside, and he mentions how it's there just in case someone falls in.
