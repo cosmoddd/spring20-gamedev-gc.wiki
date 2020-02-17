@@ -22,6 +22,7 @@ add links to Rube Goldberg WebGL players below here.  If WebGL doesn't work, pos
 **Claire:** https://hybridvm.itch.io/r-train-is-late<br>
 **Miles** https://miles-logan.itch.io/what-time-is-it<br>
 **Raymond** https://kyouma589.itch.io/rube-goldberg-machine<br>
+**Isabella:** https://isabellachen.itch.io/factory<br>
 ***
 
 
