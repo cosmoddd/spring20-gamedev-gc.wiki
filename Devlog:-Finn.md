@@ -1,6 +1,6 @@
 Devlog 3 - Inside id Softwareid
 
-What's your take on the office that DOOM was created in and its general ambience?
+<i>What's your take on the office that DOOM was created in and its general ambience?<i/>
 
    To begin with, it’s honestly nicer than I expected. DOOM by modern standards feels like the game a small indie team could make without any official space, and I had assumed John Carmack and John Romero were essentially that small team. So, seeing a relatively large, nice office with multiple employees working on various projects makes me appreciate id software as a team of people rather than just the two who got most fame of the project. John Romero’s office blaring rock music with trash piling on the desk is also a reminder of how unformalized the business was currently. And the fact that the entire video appears to be set after dark and that there is a brief shot of a child sitting on the floor indicates that perhaps things needed to a little more controlled if anything. It may not be someone’s basement, but it still feels a little like one.
 
