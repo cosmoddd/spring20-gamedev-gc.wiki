@@ -1,3 +1,11 @@
+# **DevLog03 Feb17**
+
+In the video, I think people working there are really relax and comfortable with this environment. I was imagining a much smaller and cleaner space, but it feels cozy and big enough for everyone to have their own space. In the video I saw pictures of families on the wall, I saw a kid who is probably one of the developer’s children. It feels like a comfortable working place. During the playthrough, even there are a lot of bugs, John was really comfortable with them. He is not hiding the bug and the unperfect part about this game away from the camera. It gives me a feeling that those bugs are under his control. I think it’s a health for a development team to view bugs and the debugging process as part of the regular developing routine that is acceptable, which is something that I still need to work on emotionally. T
+
+heir workspace seems pretty good. My ideal working place is somewhere bright and tidy. I can’t really focus if the place is dark and messy (and looking at a bright screen in a dark place is really bad for your eyes). So I won’t say John’s office suits me. But I do like the overall atmosphere of this working place.
+
+
+
 # **DevLog02 Feb9**
 
 I will say that about 70 percent of the development process in this article didn’t surprise me. I really like what Rriska says that “the game is easy to make, then we spent two years optimizing ”. That’s the workflow of game development I imagine: quickly gets a playable rough prototype and then keeps making it better. And it’s common to have a big vision at first then cut some of them off during the development.
