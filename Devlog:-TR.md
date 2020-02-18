@@ -1,3 +1,13 @@
+# A Visit to id Software (1993)
+
+I absolutely loved the atmosphere of the id office. Everyone seemed so genuinely excited to be working on what they were working on, and they all appeared to be really, sincerely interested in what their coworkers were working on. I know a couple people might disagree with me on this, but I do think that it's important to have gameplay and game creation very close together, literally. They were playing games in their office and I think that's great, I think that game developers can't really afford to have the mood of their office skew too far away from the feeling of engaging in play. <br>
+<br>
+The way Romero walked his coworkers (and the viewer) through DOOM was mesmerizing, and a little adorable. He was so excited to show off every little secret the game had to offer, and the conversation often drifted toward how things would feel once the game was complete, with all the necessary sound effects and other components. There's always an element of anxiety when I'm showing off my games, even if I'm just playing through them with other people on my team, but it seemed like Romero didn't have any of that. The people watching are just as excited as he is to see all this stuff, and that was incredible to see too. Maybe it's just because DOOM is an exceptional game, but I think that this enthusiasm can really help a game through development. I was lucky enough last semester to have a great team for my final in Narrative Design, and there were times when it definitely felt like this, though, like all of our pieces of the work were coming together perfectly, and it was exhilarating to see the latest build. <br>
+ <br>
+The id offices were pretty close to my ideal working environment. They were pretty open for the most part, and they had some little recreational spaces set up and of course a place to play games. When I'm working for long stretches of time I like to wander and take little half-breaks by playing just enough of a game to inspire me. There were still traditional offices in the space, which is important to me. I like to have one room that's closed off that I can consider all my own, so I can relax and destress.
+
+<br>
+
 # The Making of SUPERHOT
 
 The development of SUPERHOT was really nice to read about because it wasn't a development story about any sort of crunch crisis. I had assumed that that experience was universal in game design, even in the more independent circles, so it was a pleasant surprise to hear a story in which the time-based incentives were internal and stemmed from passion to release a great product. <br>
