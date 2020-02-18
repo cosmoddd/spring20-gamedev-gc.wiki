@@ -17,7 +17,11 @@ _Interesting you bring up monetization designer.  The company DOTS, which makes 
 
 # Devlog Week 3 (A Visit to ID Software):
 
-*What's your take on the office that DOOM was created in and its general ambience?
-*At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?
-*Anything you can relate to what's happening throughout this video with your own development experiences so far? *Conversely, what's completely un-relatable?
-*What would be your ideal work space and development environment?
+* **What's your take on the office that DOOM was created in and its general ambience?**<br>
+It almost feels like how silicon valley start ups are portrayed in movies.  you have a smaller team, very casual and the video does a good job selling the idea that they are all friends.  The ambience of the office and the casual nature is actually a bit weird in context, when considering the extreme nature of the game and the media's portrayal of the developers at the time.
+* **At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?**<br>
+My favorite part of watching this is seeing John Romero, and people involved in developing features for the game, get excited when he has two enemies fight each other, or when he shoots one and it falls down the stairs, or shooting a barrel to kill a far off group of enemies.  I think that creating small details like this is really exciting during the game development process, even though they seem secondary.
+* **Anything you can relate to what's happening throughout this video with your own development experiences so far?Conversely, what's completely un-relatable?**<br>
+I like how they show, in the beginning half of the video, people not working on doom, but playing contemporary games and discussing previous work.  I'm not sure if this was the intent, but what that said to me is they care just as much about learning new ideas, and building off of them than they do about developing new ones.  That kind of 'shoulders of giants' mentality is one I relate to.
+* **What would be your ideal work space and development environment?**<br>
+I think that most people in their head think of the environment in the video as a pretty ideal work space.  you are with a small team of friends doing what you love and making something interesting.  When looking at the big open space and people walking around, it actually reminded me quite a bit of the game center, I wonder if there's any correlation.
