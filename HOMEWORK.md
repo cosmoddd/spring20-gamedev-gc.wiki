@@ -26,6 +26,7 @@ add links to Rube Goldberg WebGL players below here.  If WebGL doesn't work, pos
 **Luna:** https://lunawoolf.itch.io/rube-goldberg-machine<br>
 **Mike:** https://goblinrags.itch.io/easiest-heist<br>
 **Euris:** https://adinosaur.itch.io/minigolf <br> 
+**TR:** https://get-down-goblin.itch.io/funny-little-antics <br>
 
 ***
 
