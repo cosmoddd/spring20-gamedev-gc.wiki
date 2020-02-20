@@ -1,3 +1,14 @@
+# WEEK 4 HOMEWORK, due Monday February 24th, 12pm NOON
+
+## PROTOTYPE player movement, camera, and mechanic (with basic test level)
+- you have learned how to make third person and first person games; choose one
+- build a simple test level, it's OK if it's just gray boxes
+- **AVOID WORKING IN BLENDER**, don't do your artpass yet, **focus on prototyping your game functionality**
+- from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/cosmoddd/spring20-gamedev-gc/wiki/TUTORIAL:-Version-Control,-Git-and-Sourcetree)<br>
+**Be prepared to have a partner play-test your prototype in class on Monday.**
+
+***
+
 # WEEK 3 HOMEWORK, due Monday February 17th, 12pm NOON
 
 ## DEVLOG 3: A visit to ID SOFTWARE 1993  https://www.youtube.com/watch?v=Q65xJfVkiaI
