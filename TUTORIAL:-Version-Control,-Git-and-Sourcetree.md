@@ -76,7 +76,7 @@ To upload your files to GitHub, you need to "push" your commits
 # NICE... BUT WHAT NOW?
 - work on your game as usual
 - every now and then, you should **commit** and **push** to **save your progress**
-- you already setup everything, so now you just need to repeat step 3 and 6
+- you already setup everything, so now you just need to repeat step 4 and 7
 ***
 **TYPICAL GIT WORKFLOW**
 ![](https://cosmodmusic.com/pub/test%20project%20for%20git4%20.gif)
