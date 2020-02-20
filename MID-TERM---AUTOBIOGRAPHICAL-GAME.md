@@ -37,11 +37,10 @@ Criteria:
 **As always... *SCOPE RESPONSIBLY***
 ***
 Example Finished Projects (these all took ~a month to make)<br>
+https://lukebrockmann.itch.io/airport-anarchy<br>
 https://isaacwirth.itch.io/tics<br>
 https://rp2971.itch.io/pigeongame<br>
 https://ronojoymitra.itch.io/businessasusual<br>
-https://lukebrockmann.itch.io/airport-anarchy<br>
-https://dataecto.itch.io/mind-cleaning<br>
 https://annamariakoshy.itch.io/midterm-game<br>
 https://azhcreates.itch.io/mental-checklist<br>
 
