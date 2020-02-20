@@ -1,4 +1,3 @@
-## MIDTERM PROJECT: autobiographical game (solo project)
 ## SUBMIT MIDTERM HERE (SOON) 
 ## Midterm due date:  TBD
 ***
