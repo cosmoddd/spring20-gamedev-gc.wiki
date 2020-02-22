@@ -1,5 +1,21 @@
 # WEEK 4 HOMEWORK, due Monday February 24th, 12pm NOON
 
+## Reading & DEVLOG:  https://www.gamasutra.com/view/news/337238/Road_to_the_IGF_Arbitrary_Metrics_Paratopic.php
+
+Road to the IGF: Arbitrary Metric's  Paratopic
+
+Some context:  Paratopic came out of nowhere in 2018 and gained a ton of traction (and made a nice chunk of $$) for its 3-person team.  The game is about 45 minutes and took four months to make.  On top of that, it won the Excellence in Audio award at the Independent Game Fest last year and basically got its three teammates some nice momentum in their careers.  Keep in mind, this was a first-time project.  And it only took about four months to make.
+
+So as you ease into your solo project, I want you to read this article and reflect:
+<br>
+<br>
+**1.  What are some techniques the designers used in Paratopic that you might consider using for your own game?**
+<br>
+**2.  What are some techniques you would avoid?  Maybe all of them (you're not making this type of game!... or  are you??)** 
+<br>
+<br>
+Particularly pay attention to the way the designers talk about narrative framing, cinematic techniques, music and art direction.  But also consider the broader concept - "Walking simulators for people who hate walking simulators."  Indeed!
+
 ## PROTOTYPE player movement, camera, and mechanic (with basic test level)
 - you have learned how to make third person and first person games; choose one
 - build a simple test level, it's OK if it's just gray boxes
