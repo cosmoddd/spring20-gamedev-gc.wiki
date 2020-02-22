@@ -11,7 +11,7 @@ So as you ease into your solo project, I want you to read this article and refle
 <br>
 **1.  What are some techniques the designers used in Paratopic that you might consider using for your own game?**
 <br>
-**2.  What are some techniques you would avoid?  Maybe all of them (you're not making this type of game!... or  are you??)** 
+**2.  What are some techniques you would avoid?** 
 <br>
 <br>
 Particularly pay attention to the way the designers talk about narrative framing, cinematic techniques, music and art direction.  But also consider the broader concept - "Walking simulators for people who hate walking simulators."  Indeed!
