@@ -4,7 +4,7 @@
 
 Road to the IGF: Arbitrary Metric's  Paratopic
 
-Some context:  Paratopic came out of nowhere in 2018 and gained a ton of traction (and made a nice chunk of $$) for its 3-person team.  The game is about 45 minutes and took four months to make.  On top of that, it won the Excellence in Audio award at the Independent Game Fest last year and basically got its three teammates some nice momentum in their careers.  Keep in mind, this was a first-time project.  And it only took about four months to make.
+Some context:  Paratopic came out of nowhere in 2018 and gained a ton of traction (and made a nice chunk of $$) for its 3-person team.  The game is about 45 minutes and took four months to make.  On top of that, it won the Excellence in Audio award at the Independent Game Fest last year and basically got its three teammates some nice momentum in their careers.  Keep in mind, this was a first-time project. 
 
 So as you ease into your solo project, I want you to read this article and reflect:
 <br>
