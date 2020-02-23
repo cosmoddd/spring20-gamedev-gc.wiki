@@ -1,3 +1,12 @@
+# **DevLog04 Feb23**
+
+I like their idea of making a walking sim for people who hated walking sims. But compared to that I like more about he said that he wanted to “polish up his sill in 3d modeling and mapping.” I feel like most time I’m avoiding to practice things that I’m not good at in a real project. So think this is what I should learn from him.
+ 
+It’s interesting that Doc mentions that he has a film school background. Cause, in my opinion, the experience of playing a walking simulation has a lot of similarities with watching a film. And I think the part where Doc mentions that he considers whether to use the long shot in this game is interesting because I feel like it’s a compromise between art and functionality, which is so common yet so frustrating.
+
+I really like their technique of creating the narrative alone the timeline. But I think it’s going to be really hard especially for fragmented narrative, cause it’s so easy to lose the track. But I would like to try that sometimes (maybe in the midterm project?).
+
+
 # **DevLog03 Feb17**
 
 In the video, I think people working there are really relax and comfortable with this environment. I was imagining a much smaller and cleaner space, but it feels cozy and big enough for everyone to have their own space. In the video I saw pictures of families on the wall, I saw a kid who is probably one of the developer’s children. It feels like a comfortable working place. During the playthrough, even there are a lot of bugs, John was really comfortable with them. He is not hiding the bug and the unperfect part about this game away from the camera. It gives me a feeling that those bugs are under his control. I think it’s a health for a development team to view bugs and the debugging process as part of the regular developing routine that is acceptable, which is something that I still need to work on emotionally. 
