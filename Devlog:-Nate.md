@@ -1,3 +1,15 @@
+# Devlog Week 4 (Paratopic):
+### Question: 
+1. What are some techniques the designers used in Paratopic that you might consider using for your own game?
+
+Doc mentioned that in the beginning of the design process, the team came up with a list of verbs. I think this is a great way to figure out what you want your games to be, both in general and for specific mechanics. I was told to do this in previous design classes as well. By their nature as interactive experiences, video games need verbs that the player can perform. As game designers, we need to delineate the realm of possibilities that we want the player to be able to experience. 
+
+Paratopic’s photography uses familiar FPS verbs and the driving is super intuitive, so we establish a baseline and sense of understanding. Then we start introducing elements that get uncanny.
+
+2. What are some techniques you would avoid?
+
+Brown mentions how he would "feel out" the work he needed to perform as he went through. While I am certainly guilty of working with no concrete plan or strict direction, in general it is a good idea to map out and plan as much as possible, setting goals and deadlines, even if they are vague and low stakes. We saw in the development of SUPERHOT that improvising can lead to scrapping ideas, massive rewrites, and wasted time.
+
 # Devlog Week 3 (A Visit to id Software):
 ### Question: 
 * What's your take on the office that DOOM was created in and its general ambience?
