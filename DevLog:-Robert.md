@@ -87,3 +87,11 @@ They experienced loading time and a low frame rate when entering a new room. Tha
 
 My ideal workspace is my room with my desktop computer. The game I am working on must be games I want to work on. The people I am working with need to have a clear understanding of what we are doing. Last, I prefer to work at night. 
 
+# Devlog 4
+
+1.  What are some design techniques the team used in Paratopic that you might consider using for your own game?
+
+The technique of taking the player on an emotional journey. I think for a short 2 mins game, it is going to be hard to setup a plot. It is more possible to create a sense of emotion through careful game design. 
+I am also very inspired by how they create a fearful atmosphere, how they use familiarity but also wrong to create the fearful uncanny atmosphere of the game. 
+2. What are techniques you would avoid?
+I would avoid all other techniques they used. Some of the techniques such as creating sound and music to help set up the atmospheres are simply out of my technique reach. Some of the techniques such as shifting storytellers and fragmented narrative are out of the scope for this project. Other techniques such as simulating old techs are not my preference of design for my midterm project. 
