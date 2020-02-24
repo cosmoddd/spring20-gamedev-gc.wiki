@@ -26,6 +26,7 @@ Particularly pay attention to the way the designers talk about narrative framing
 **Nate:** https://github.com/NwlSmith/IntermGameDev-Midterm<br>
 **Finn:** https://github.com/FinnJCarney/Dead_Hardware<br>
 **Miles:** https://github.com/mileslogan/afraid<br>
+**Isabella:** https://github.com/isablleachen/MidTermProject<br>
 
 ***
 
