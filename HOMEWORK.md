@@ -23,6 +23,8 @@ Particularly pay attention to the way the designers talk about narrative framing
 - from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/cosmoddd/spring20-gamedev-gc/wiki/TUTORIAL:-Version-Control,-Git-and-Sourcetree)<br>
 **Be prepared to have a partner play-test your prototype in class on Monday.**
 
+**Nate:** https://github.com/NwlSmith/IntermGameDev-Midterm<br>
+
 ***
 
 # WEEK 3 HOMEWORK, due Monday February 17th, 12pm NOON
