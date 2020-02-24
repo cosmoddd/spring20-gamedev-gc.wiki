@@ -1,5 +1,22 @@
 :rat: You've reached Miles' devlog page. Please whisper all requests to The Rats. :rat:
 ***
+### Devlog #4: Paratopic: Walkin' through the 90's <br>
+
+Reading about Paratopic and its concept of being a "walking sim for people who hate walking sims" sounds so funny to me because to me it gives the complete opposite vibe, seeming like the peak walking sim that appeals to those (like me) who already love walking sims. Doing "mundane" tasks and exploring a world driven by visuals and audio sounds right up my alley as someone who not only likes walking sims but wants to make them as well.
+
+Moving on to techniques, I love the idea of starting with several vignettes and piecing them together to create a holistic experience. This is generally my default way of creating stories, as I start with strong story beats and connect them to each other, however, sometimes I struggle too much forming the connections and need to write more linearly. This project is using this method, as while the core of the project is very simple (talking to NPCs that tell you their fears), I have been very fascinated by the locations in which this would take place and the emotions they would provoke. Some of the locations that have been on my mind recently have been:
+* a forrest dense with trees that is dark and claustrophobic<br>
+* a lake which is peaceful and incites reflection<br>
+* the outskirts of a city that gives slight separation anxiety and FOMO<br>
+* the bustling center of a city that feels busy and lonely<br>
+* a dreamscape filled with clouds that feels mystical and light <br>
+
+While I can't explore all of these within the scope of this project, I still would like to build these evocative environments one day.
+
+I also love the idea of blending music and sound design together to create music and sound beats that match the action/current position of the player, but I'm not skilled enough both in the way of technical and design expertise when it comes to making music like that. So for this project, thats a no go (although I still hope to create at least one track for the game).
+
+One big thing that I am avoiding with this project that the devs of Paratopic leaned hard into is what I discussed at the beginning. The concept of making a game for people who hate that genre of game. For me, I want this game to appeal to it's niche as I feel the experience I would like people to get out of it can only be created by making choices that many people will find strange and unappealing. For example, I don't like the idea of making dialogue mandatory, as I feel that takes away from the personal journey of talking to the NPCs, getting enthralled in their fears, and contemplating one's own. If the player is mandated to talk to each NPC before they can progress, the NPCs become stops on a tour as opposed to little discoveries. I honestly don't care if many people find this game boring as long as one person finds it appealing and intriguing. While this won't be my approach to all projects, it certainly is for this one.
+***
 ### Devlog #3: Doom: iMovie Magic <br>
 
 Looking at the Doom Office, it's so open and scattered that it kind of freaks me out. There are just large open spaces with no computers or desks, and then small rooms off to the side that house different people's main offices. While there are some desks up against a wall next to each other, it just feels like the space was not filled up/utilized properly. The ambiance is just so chaotic, at least for me in 2020 it is.
