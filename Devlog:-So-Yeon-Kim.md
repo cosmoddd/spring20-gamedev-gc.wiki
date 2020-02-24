@@ -1,3 +1,11 @@
+Week 4
+1. What are some techniques the designers used in Paratopic that you might consider using for your own game?
+As I read through the article, I was interested in the point that they tried to take their player on an emotional journey. In my opinion, games should cause some kind of emotional change to their players (I am not merely talking about dramatic emotions but also minor feelings). I think that shooting games that bring out the player's excitement would be regarded as more exciting games than the shooting games that don't.
+ 
+2. What are some techniques you would avoid?
+I highly regard their effort to the music, but I would not put all my time refining the music. It is not only because I am not close to the music, but just the fact that I want to contribute my time equally to every building feature of the game. 
+
+------
 Week 1: The Door Problem
 
 I also experienced some tricky situations whenever people asked me what game design(er) exactly is. For me, game design has always been everything. We start from the blank, create the story for it, decorate it with various designs, input selections, animate objects, and give life to our imagination ...we just create the entire world.
