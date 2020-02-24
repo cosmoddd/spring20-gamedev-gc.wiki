@@ -1,6 +1,6 @@
 :rat: You've reached Miles' devlog page. Please whisper all requests to The Rats. :rat:
 ***
-### Devlog #4: Paratopic: Walkin' through the 90's <br>
+### Devlog #4: Paratopic: Walkin' in the 90's <br>
 
 Reading about Paratopic and its concept of being a "walking sim for people who hate walking sims" sounds so funny to me because to me it gives the complete opposite vibe, seeming like the peak walking sim that appeals to those (like me) who already love walking sims. Doing "mundane" tasks and exploring a world driven by visuals and audio sounds right up my alley as someone who not only likes walking sims but wants to make them as well.
 
