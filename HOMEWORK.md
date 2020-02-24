@@ -24,6 +24,7 @@ Particularly pay attention to the way the designers talk about narrative framing
 **Be prepared to have a partner play-test your prototype in class on Monday.**
 
 **Nate:** https://github.com/NwlSmith/IntermGameDev-Midterm<br>
+**Finn:** https://github.com/FinnJCarney/Dead_Hardware<br>
 
 ***
 
