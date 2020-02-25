@@ -96,4 +96,6 @@ I am also very inspired by how they create a fearful atmosphere, how they use fa
 
 **What are techniques you would avoid?**
 
-I would avoid all other techniques they used. Some of the techniques such as creating sound and music to help set up the atmospheres are simply out of my technique reach. Some of the techniques such as shifting storytellers and fragmented narrative are out of the scope for this project. Other techniques such as simulating old techs are not my preference of design for my midterm project. 
+I would avoid all other techniques they used. Some of the techniques such as creating sound and music to help set up the atmospheres are simply out of my technique reach. Some of the techniques such as shifting storytellers and fragmented narrative are out of the scope for this project. Other techniques such as simulating old techs are not my preference of design for my midterm project.
+
+_articulate and self-aware.  lean into your strengths for this!_
