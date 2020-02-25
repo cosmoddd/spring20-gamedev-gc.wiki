@@ -25,3 +25,10 @@ My favorite part of watching this is seeing John Romero, and people involved in 
 I like how they show, in the beginning half of the video, people not working on doom, but playing contemporary games and discussing previous work.  I'm not sure if this was the intent, but what that said to me is they care just as much about learning new ideas, and building off of them than they do about developing new ones.  That kind of 'shoulders of giants' mentality is one I relate to.
 * **What would be your ideal work space and development environment?**<br>
 I think that most people in their head think of the environment in the video as a pretty ideal work space.  you are with a small team of friends doing what you love and making something interesting.  When looking at the big open space and people walking around, it actually reminded me quite a bit of the game center, I wonder if there's any correlation.
+
+# Devlog Week 4
+
+* **What are some techniques the designers used in Paratopic that you might consider using for your own game?**
+I think that the philosophy here that resonated with me the most is the intentionality of every design choice made.  Specifically when Doc talks about adding whats absolutely necessary to the game.  I oftentimes fall into the trap of including things in a game because they feel like they're supposed to be there, only to add it and realize I just wasted my time including something I didn't need. I feel like I could avoid a lot of both development and design work if i adhered to this philosophy more ,and made more intentional choices. On the other hand, it is kind of fun to just throuw things in a game and see what sticks.
+ * **What are some techniques you would avoid?**
+It's hard to answer this question. The team did so much right and its obvious that their process worked for them in the end.  Personally, I don't really work on that many narrative-heavy games, and so a lot of the specific design techniques seem irrelevant to my own process, but the thought behind them all seems reasonable.
