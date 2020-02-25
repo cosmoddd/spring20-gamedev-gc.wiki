@@ -2,6 +2,8 @@
 I really love what they say about taking players on an emotional journey by lengthening the time players need to spend in order to complete certain actions that are usually reduced or even cut in common first person games. I understand walking sims as games that simulate real life, including real life time passage. But it is also important to decide what kind of time players need to literally feel, and what kind they need not. You would want players to experience meaningful gameplay / a meaningful time that would have impacts on players / the game system. My game is also a walking sim that simulates how I get to school and struggle with train everyday. And I’ve already set up my mind to work on a long street that represents how I usually walk to the train station. But except for that, getting dressed, checking phone, making the bed, etc, are instant action (or I will add some narrative if I have time). 
 I would avoid spending too much time on sounds and music. I know they are important but first I’m not good at sound design; second I think there’s already a lot of 3d modeling work for me; third I think three or four ambient soundtracks are good enough for this small-scale game? 
 
+_sure - focus on the main gameplay first!_
+
 ## DEVLOG 03 
 Their office is super chill. So do their people. In the beginning they were even playing Aladdin. And people are all friends and kinda form in a small lovely community. They talk and they listen, which make them more passionate about their own contribution to this game. And they are not afraid of sharing their own ideas or comments (in contrast to those big companies where you have to write serious documents and reports). 
 
