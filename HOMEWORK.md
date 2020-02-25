@@ -32,6 +32,7 @@ Particularly pay attention to the way the designers talk about narrative framing
 **Luna:** https://github.com/LunaWoolf/IGDMidterm<br>
 **Andrew:** https://github.com/18adivitto/GameDevMidterm<br>
 **TR:** https://get-down-goblin.itch.io/test (password is Ratopia)<br>
+**Mike:** https://github.com/GoblinRags/Heist<br>
 
 # WEEK 3 HOMEWORK, due Monday February 17th, 12pm NOON
 
