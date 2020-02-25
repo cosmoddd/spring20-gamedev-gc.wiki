@@ -29,7 +29,7 @@ Particularly pay attention to the way the designers talk about narrative framing
 **Isabella:** https://github.com/isablleachen/MidTermProject<br>
 **Robert:** https://github.com/RobertChenYF/Midterm-Game-dev<br>
 **Jordan:** https://chrono-kid.itch.io/controller-test
-***
+**Luna:** https://github.com/LunaWoolf/IGDMidterm
 
 # WEEK 3 HOMEWORK, due Monday February 17th, 12pm NOON
 
