@@ -27,3 +27,15 @@ It is a bit challenging given that I know the successful result of their work an
 Devlog 3: Doom
 
 Doom's office seemed to be a cool place to hang out. A place of fun and personality, Doom's office has a general ambiance that seems to bring about the right mood to create something that is also supposed to bring about a similar fun and excitement. Similarly, as John Romero's plays through Doom, the people around him react excitedly and in awe as they point out cool elements they notice. It's funny because John points out lots of bugs and things that need to be worked on. This is often how I feel during my development experiences where I feel the pain of noticing bugs that need to be fixed. What is un-relatable is experiencing the sort of environment of Doom's office. Often times, I'm either at home working by myself or working in a public space and not a dedicated space when working with a group. My ideal work space for group projects would be everyone in one place but each having their own private personal work space free of distraction.
+
+Devlog 4: Paratopic
+
+I incorporated writing verbs during brainstorm as I would write many different interesting verbs that fit into a heist theme and settled on the core verb of shooting money and other forms of currency. This helped a lot to structure my game. From there, it was easier for me to brainstorm the narrative and wrap my story around this core verb.
+
+I was fascinated by their use of narrative framing and hope to incorporate some forms of narrative framing to make my story punch harder. Their choice of reordering events and reasoning behind it was notable and made me consider whether to do a simple reorder of having the ending happen first and then bringing it back to the beginning.
+
+Avoiding:
+Diegetic blending: probably not for my game as Paratopic had an emphasis on evoking a dreamlike effect. My game is less dreamlike and so will have a distinction between the music and sfx with a heist music and realistic sfx.
+
+Atmosphere: The choice of restriction to create tension through the use of a limited amount of ammo was intriguing. My goal is to create a mood of exploration and experimentation by giving the player unlimited ammo in order to give them the freedom to experiment without feeling pressured. However, their discussion of atmosphere made me realize that in future design choices that atmosphere is a key factor.
+
