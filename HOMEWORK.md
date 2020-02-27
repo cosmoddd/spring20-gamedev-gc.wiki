@@ -1,4 +1,4 @@
-## WEEK 5 - MIDTERM MILESTONE 2, due Monday March 2nd, 12pm
+# WEEK 5 - MIDTERM MILESTONE 2, due Monday March 2nd, 12pm
 
 Devlog 5, go to http://polycount.com/categories/3d-art-showcase-critiques and read a thread
 
