@@ -15,11 +15,10 @@ Choose a thread with 10+ posts that interests you, and link to it, then write 10
 
 - finish your movement / input tuning; if you haven't prototyped all your mechanics, ASK FOR HELP ASAP
 - make a more complicated test level / game world now
-- start modeling the most important game-critical meshes in Blender now (we'll get to materials + texturing on Monday)
+- start modeling the most important game-critical meshes in Blender now (we'll get to materials + texturing on Tuesday)
 - don't forget to push / update your GitHub repo! 
-     - you just need to commit and push... see the [git guide](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/TUTORIAL:-Version-Control,-Git-and-Sourcetree) for help
-     - to **avoid losing credit on homework, you must push to your GitHub** anytime from before **Sunday Oct 6th 7pm**
-
+     - you just need to commit and push... see the git guide for help if you need it.
+     - to **avoid losing credit on homework, you must push to your GitHub** anytime from before **Monday March 2nd 12pm
 ***
 once again, add links to your GitHub repo** below here -v...
 ***
