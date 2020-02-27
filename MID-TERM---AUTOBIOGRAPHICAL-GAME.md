@@ -1,5 +1,5 @@
 ## SUBMIT MIDTERM HERE (SOON) 
-## Midterm due date:  TBD
+## Midterm due date:  SUNDAY MARCH 22ND AT 7PM
 ***
 - choose a memory, or moment, or real-world real-life aspect of your life / daily routine / identity
 - keep it **small** (you only have 3-4 weeks to do this), keep it **short (1-4 minutes long)**
