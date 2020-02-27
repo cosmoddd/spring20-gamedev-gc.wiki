@@ -1,3 +1,29 @@
+## WEEK 5 - MIDTERM MILESTONE 2, due Monday March 2nd, 12pm
+
+Devlog 5, go to http://polycount.com/categories/3d-art-showcase-critiques and read a thread
+
+Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:
+
+    What kind of 3D asset did they make? What techniques did they use to make it?
+    What kind of feedback are they getting? What was the most important feedback?
+- write a 100-150 word devlog entry about your midterm project
+     - what did you do last week?
+     - what are you going to do next? do you have any concerns?
+     - how do you feel about your progress so far?
+
+### iterate on your midterm prototype: start prototyping content / level / game world.  I want to play some semblance of this on Monday.
+
+- finish your movement / input tuning; if you haven't prototyped all your mechanics, ASK FOR HELP ASAP
+- make a more complicated test level / game world now
+- start modeling the most important game-critical meshes in Blender now (we'll get to materials + texturing on Monday)
+- don't forget to push / update your GitHub repo! 
+     - you just need to commit and push... see the [git guide](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/TUTORIAL:-Version-Control,-Git-and-Sourcetree) for help
+     - to **avoid losing credit on homework, you must push to your GitHub** anytime from before **Sunday Oct 6th 7pm**
+
+***
+once again, add links to your GitHub repo** below here -v...
+***
+
 # WEEK 4 HOMEWORK, due Monday February 24th, 12pm NOON
 
 ## Reading & DEVLOG:  https://www.gamasutra.com/view/news/337238/Road_to_the_IGF_Arbitrary_Metrics_Paratopic.php
