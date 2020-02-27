@@ -24,3 +24,13 @@ In this interview article, three developers of Paratopic talks a lot about their
 The technique I would avoid is these developers’ treatment on reordering events. It’s true that sometimes changing narrative framing can bring totally different emotional effects, but the issue is that reordering events in games could also be an arduous but fruitless task. I found most of the Paratopic’s negative comments on steam mentioned a same thing: these players felt they just viewed a sequence of loosely related scenes, but not a complete story. Such feeling made them unsatisfied. Too much consciousness stream just leaves everything "open to interpretation", and make players feeling puzzled. Back to my side, my game project will only last for 5 minutes, so I would definitely avoid reordering events, instead telling a short but complete story. 
 
 _a game as impactful as Paratopic can't please everybody.  Which is ok.  Some people are not interested in a jigsaw, seemingly incomplete narrative.  To each their own!_
+
+**2020/2/29**
+
+**Devlog 5: 3D Art Critique & Midterm Progression**
+
+https://polycount.com/discussion/202453/quiet-tuscan-street-wip
+
+The poster of this thread is trying to build a quiet Tuscan scene for his portfolio project, he posted very detailed steps of his progression. The overall work he did is modeling basic assets in Unreal, and creating tons of textures in Substance Painter. There's a guy continuously gives feedback during the process, some advices he gives on art direction really helped the poster of thread. The guy stated that the poster should find some reference photos from Internet, because Tuscan city scenes have some unique features (for example, streets are narrow), the poster need to pay attention in order for the authentic sense. Personally speaking, I also think finding reference photos and images before making 3D project is a very important step. 
+
+Midterm-Progression: 
