@@ -105,3 +105,10 @@ _articulate and self-aware.  lean into your strengths for this!_
 
 **What kind of feedback are they getting? What was the most important feedback?**
 
+**midterm reflection：**
+
+**what did you do last week?**
+
+**what are you going to do next? do you have any concerns?**
+
+**how do you feel about your progress so far?**
