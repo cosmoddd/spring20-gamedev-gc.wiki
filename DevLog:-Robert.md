@@ -99,3 +99,9 @@ I am also very inspired by how they create a fearful atmosphere, how they use fa
 I would avoid all other techniques they used. Some of the techniques such as creating sound and music to help set up the atmospheres are simply out of my technique reach. Some of the techniques such as shifting storytellers and fragmented narrative are out of the scope for this project. Other techniques such as simulating old techs are not my preference of design for my midterm project.
 
 _articulate and self-aware.  lean into your strengths for this!_
+
+# Devlog 5
+**What kind of 3D asset did they make? What techniques did they use to make it?**
+
+**What kind of feedback are they getting? What was the most important feedback?**
+
