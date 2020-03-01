@@ -20,9 +20,9 @@ Choose a thread with 10+ posts that interests you, and link to it, then write 10
      - you just need to commit and push... see the git guide for help if you need it.
      - to **avoid losing credit on homework, you must push to your GitHub** anytime from before **Monday March 2nd 12pm
 ***
-once again, add links to your GitHub repo** below here -v...
-**Mike:** https://github.com/GoblinRags/Heist<br>
+once again, add links to your GitHub repo** below here -v...<
 ***
+**Mike:** https://github.com/GoblinRags/Heist<br>
 
 # WEEK 4 HOMEWORK, due Monday February 24th, 12pm NOON
 
