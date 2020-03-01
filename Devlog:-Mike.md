@@ -39,3 +39,18 @@ Diegetic blending: probably not for my game as Paratopic had an emphasis on evok
 
 Atmosphere: The choice of restriction to create tension through the use of a limited amount of ammo was intriguing. My goal is to create a mood of exploration and experimentation by giving the player unlimited ammo in order to give them the freedom to experiment without feeling pressured. However, their discussion of atmosphere made me realize that in future design choices that atmosphere is a key factor.
 
+Devlog 5: Polycount
+
+https://polycount.com/discussion/217144/beat-up-ice-cream-van-looking-for-feedback
+
+The user danimal created a beat up ice cream van. Using maya, the big emphasis for technique was on edge loops and using UV shells. By cutting edges, then unfolding, each part could be cut and sown to the user's liking.
+
+The feedback given to danimal was particularly insightful. First the feedback was done well as it was critical and deliberate with pictures for areas of the 3D model that danimal could improve on. Using pictures of the specific areas, it showed and emphasized to be careful with using too many polygons for bevels. In other areas, to add more edges. Essentially, being smart about how many edges and bevels, depending on whether you want a smooth or more complicated surface. 
+
+Midterm project: Last week I improved the movement, added first person camera functionality using character controller, shooting money mechanic, added a health script for enemies dying when hit by money, and a script for a grounded platform falling down when enough bills land on it.
+
+Next, I'm going to improve the money gun shooting with zoom in and zoom out and add movable enemies that can be shot and destroyed by the money gun. No current concerns.
+
+Overall, I feel pretty happy about my progress. It's coming along!
+
+
