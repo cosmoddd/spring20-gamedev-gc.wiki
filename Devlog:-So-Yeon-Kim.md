@@ -1,11 +1,3 @@
-Week 4: Arbitrary Metric's Paratopic
-1. What are some techniques the designers used in Paratopic that you might consider using for your own game?
-   As I read through the article, I was interested in the point that they tried to take their player on an emotional journey. In my opinion, games should cause some kind of emotional change to their players (I am not merely talking about dramatic emotions but also minor feelings). I think that shooting games that bring out the player's excitement would be regarded as more exciting games than the shooting games that don't.
- 
-2. What are some techniques you would avoid?
-   I highly regard their effort to the music, but I would not put all my time refining the music. It is not only because I am not close to the music, but just the fact that I want to contribute my time equally to every building feature of the game. 
-
-------
 Week 1: The Door Problem
 
 I also experienced some tricky situations whenever people asked me what game design(er) exactly is. For me, game design has always been everything. We start from the blank, create the story for it, decorate it with various designs, input selections, animate objects, and give life to our imagination ...we just create the entire world.
@@ -42,3 +34,12 @@ Week 3: A visit to id Software (1993)
 The overall mood of the id Software’s workplace made me think the people there gathered to make what they like, rather than to work in the company. It was an inspiring moment for me since I never thought the company could not have an unrestricted mood.  Even among friends, that environment cannot be easily made. Especially thinking about the harsh working conditions at game companies in Korea (no offense, but I already saw some news about suicide due to excessive work in big game companies), the mood of the id Softbank was a pure shock to me. That is one of the ideal development spaces I admire -- where individuals can voice their idea.
 The revealing moment at 9:36 showed me the reason why. The way people reacted to the game convinced me that workers listen to and respect each other. It also reminded me of youtube streaming, since John Romero talked about while he was playing and interacting with people around him. As a player, he was enjoying the game.
 Unfortunately, I had a bare chance to experience a group project for a game, so I have only a few things to connect with them. However, I could relate myself to them playing their game, reacting with passion, and being proud of what they created.
+
+
+----------
+Week 4: Arbitrary Metric's Paratopic
+1. What are some techniques the designers used in Paratopic that you might consider using for your own game?
+   As I read through the article, I was interested in the point that they tried to take their player on an emotional journey. In my opinion, games should cause some kind of emotional change to their players (I am not merely talking about dramatic emotions but also minor feelings). I think that shooting games that bring out the player's excitement would be regarded as more exciting games than the shooting games that don't.
+ 
+2. What are some techniques you would avoid?
+   I highly regard their effort to the music, but I would not put all my time refining the music. It is not only because I am not close to the music, but just the fact that I want to contribute my time equally to every building feature of the game. 
