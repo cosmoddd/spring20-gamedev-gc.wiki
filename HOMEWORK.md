@@ -23,7 +23,7 @@ Choose a thread with 10+ posts that interests you, and link to it, then write 10
 once again, add links to your GitHub repo** below here -v...<
 ***
 **Mike:** https://github.com/GoblinRags/Heist<br>
-**So Yeon:**https://github.com/72Soyeon/2020IGDMidterm <br>
+**So Yeon:** https://github.com/72Soyeon/2020IGDMidterm <br>
 
 # WEEK 4 HOMEWORK, due Monday February 24th, 12pm NOON
 
