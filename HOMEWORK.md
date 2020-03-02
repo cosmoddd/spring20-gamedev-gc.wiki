@@ -24,6 +24,7 @@ once again, add links to your GitHub repo** below here -v...<
 ***
 **Mike:** https://github.com/GoblinRags/Heist<br>
 **So Yeon:** https://github.com/72Soyeon/2020IGDMidterm <br>
+**Nate:** https://github.com/NwlSmith/IntermGameDev-Midterm<br>
 
 # WEEK 4 HOMEWORK, due Monday February 24th, 12pm NOON
 
