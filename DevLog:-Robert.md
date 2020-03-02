@@ -101,6 +101,9 @@ I would avoid all other techniques they used. Some of the techniques such as cre
 _articulate and self-aware.  lean into your strengths for this!_
 
 # Devlog 5
+
+https://polycount.com/discussion/216291/wip-abandoned-train-wagon-yes-yet-another-abandoned-scene-ue4
+
 **What kind of 3D asset did they make? What techniques did they use to make it?**
 
 Tiodorr posted him making an abandoned train wagon in UE4. He referenced assets from the walking dead game as inspiration. Since he already made the wagon, he just needed to add elements of scrap parts that make the wagon a shelter. He also started to make a playable scene with the abandoned wagon with blockout of the wagon. He later applied texture to the wagon and added a broken bridge to the scene. 
