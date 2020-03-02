@@ -3,7 +3,6 @@ Week 5: ART
 https://polycount.com/discussion/217700/blood-temple-environment
 
 **What kind of 3D asset did they make? What techniques did they use to make it?**
-
 The writer of the thread created the ‘blood temple scene’ comprised of antique items and structures. The most impressive part of this process was how they used the baking and texturing techniques to keep the scene to be low-poly but have several details at the same time. The brick made with Fanny Vergne Method seemed realistic.
 
 **What kind of feedback are they getting? What was the most important feedback?**
