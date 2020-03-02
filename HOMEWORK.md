@@ -28,7 +28,7 @@ once again, add links to your GitHub repo** below here -v...<
 **Raymond:** https://github.com/kyouma589/Jubei_dev<br>
 **Finn:** https://github.com/FinnJCarney/Dead_Hardware/commits/master<br>
 **Luna:** https://github.com/LunaWoolf/IGDMidterm/commits/master<br>
-**Miles:** https://github.com/mileslogan/afraid
+**Miles:** https://github.com/mileslogan/afraid<br>
 **Jordan:** https://github.com/theChronoKid/FoolOnTheHill
 
 # WEEK 4 HOMEWORK, due Monday February 24th, 12pm NOON
