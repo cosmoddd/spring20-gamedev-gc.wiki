@@ -103,12 +103,31 @@ _articulate and self-aware.  lean into your strengths for this!_
 # Devlog 5
 **What kind of 3D asset did they make? What techniques did they use to make it?**
 
+Tiodorr posted him making an abandoned train wagon in UE4. He referenced assets from the walking dead game as inspiration. Since he already made the wagon, he just needed to add elements of scrap parts that make the wagon a shelter. He also started to make a playable scene with the abandoned wagon with blockout of the wagon. He later applied texture to the wagon and added a broken bridge to the scene. 
+
 **What kind of feedback are they getting? What was the most important feedback?**
+
+He got feedback such as the metal texture looks dull and uniform. Even if the metals are rusty, variance should appear on the texture of it as there should be some dull parts and some shiny parts of metal. 
+
 
 **midterm reflection：**
 
 **what did you do last week?**
 
+I added the first functioning light switch(animation, sound, can be interacted, controls something in the scene) to the scene.
+I had the whole first person ray cast system ready(player can now interact with object in the scene).
+I added more 3D assets to the game.
+The default room is built with correct scale, basic light, furniture and decoration.
+I had a better and more concrete vision for the main mechanics(flip the light switch)for the game.
+
 **what are you going to do next? do you have any concerns?**
 
+1. Continues to add 3D assets to the room. 
+2. Starts to build the first level with the default room.
+3. 
+
+My concerns are whether I will need to design couple sequences with the main mechanics of flipping switch and the very similar environment. The interactions and environments in each consequences need to feel like part of a simple narrative story. I worry about whether  these sequences can successfully reach the effects I want to achieve.
+
 **how do you feel about your progress so far?**
+
+I feel ok. A lot have been done, but there are a lot more left to be finished. 
