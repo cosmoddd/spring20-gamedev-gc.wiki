@@ -47,9 +47,11 @@ The user danimal created a beat up ice cream van. Using maya, the big emphasis f
 
 The feedback given to danimal was particularly insightful. First the feedback was done well as it was critical and deliberate with pictures for areas of the 3D model that danimal could improve on. Using pictures of the specific areas, it showed and emphasized to be careful with using too many polygons for bevels. In other areas, to add more edges. Essentially, being smart about how many edges and bevels, depending on whether you want a smooth or more complicated surface. 
 
+The biggest takeaway was seeing the real value of asking for feedback by seeing how valuable the feedback was to danimal. A stranger gave critical and helpful feedback that really helped out danimal and improved his 3D model as well as taught danimal more about 3d modeling.
+
 Midterm project: Last week I improved the movement, added first person camera functionality using character controller, shooting money mechanic, added a health script for enemies dying when hit by money, and a script for a grounded platform falling down when enough bills land on it.
 
-Next, I'm going to improve the money gun shooting with zoom in and zoom out and add movable enemies that can be shot and destroyed by the money gun. No current concerns.
+Next, I'm going to improve the money gun shooting with zoom in and zoom out and add movable enemies that can be shot and destroyed by the money gun. No current concerns, but in the future really want to polish and make the gun feel good to shoot and reload.
 
 Overall, I feel pretty happy about my progress. It's coming along!
 
