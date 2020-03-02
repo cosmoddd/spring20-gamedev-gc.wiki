@@ -124,7 +124,6 @@ I had a better and more concrete vision for the main mechanics(flip the light sw
 
 1. Continues to add 3D assets to the room. 
 2. Starts to build the first level with the default room.
-3. 
 
 My concerns are whether I will need to design couple sequences with the main mechanics of flipping switch and the very similar environment. The interactions and environments in each consequences need to feel like part of a simple narrative story. I worry about whether  these sequences can successfully reach the effects I want to achieve.
 
