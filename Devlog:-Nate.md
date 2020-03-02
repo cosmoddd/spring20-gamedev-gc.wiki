@@ -1,3 +1,38 @@
+# Devlog Week 5 (Polycount):
+### Question: 
+
+Thread: https://polycount.com/discussion/216716/ue4-ww1-environment<br>
+
+What kind of 3D asset did they make?
+
+* They made a WWI trench/fortress with an objective (a flag), detailed objects, lighting, and post-processing
+
+What techniques did they use to make it?
+
+* I don't know what tools exactly, other than UE4, but they used baked lighting and post-processing
+
+What kind of feedback are they getting?
+
+* mostly on the composition of the shots and post-processing. They commented about how to effectively place lights and objects in the scene to draw the eye in certain directions, and what the player should see when they get to that destination.
+
+What was the most important feedback?
+
+* The most helpful comments were based around how the designer should visualize their environment. Instead of critiquing the objects or lighting etc. these commenters suggested feelings like claustrophobia and despair. They suggested that the designer imagine they were physically in the scene and had just turned a corner - what would they immediately see, what was important, and how could the designer emphasize those things.
+
+Write a 100-150 word devlog entry about your midterm project
+
+what did you do last week?
+
+* Last week, I changed the orientation of the gun so that instead of only tattooing on a flat plane, the player now tattoos a round capsule shape. The player can transition between tattooing the capsule and moving on a flat plane. I refined the positioning of the LineRenderer so that it properly rotates with the circular body.
+
+what are you going to do next? do you have any concerns?
+
+* Next I will try to get the player to tattoo a tentacle, and add boundaries to the player's movement so they do not tattoo off of the view of the camera. I am concerned that I will have trouble getting the ink to properly display on the tentacle model because it is an uneven surface.
+
+how do you feel about your progress so far?
+
+* I'm very pleased with my progress and I'm excited to add this to my portfolio.
+
 # Devlog Week 4 (Paratopic):
 ### Question: 
 1. What are some techniques the designers used in Paratopic that you might consider using for your own game?
