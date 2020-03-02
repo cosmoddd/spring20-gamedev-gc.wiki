@@ -26,6 +26,7 @@ once again, add links to your GitHub repo** below here -v...<
 **So Yeon:** https://github.com/72Soyeon/2020IGDMidterm <br>
 **Nate:** https://github.com/NwlSmith/IntermGameDev-Midterm<br>
 **Raymond:** https://github.com/kyouma589/Jubei_dev<br>
+**Finn:** https://github.com/FinnJCarney/Dead_Hardware/commits/master<br>
 
 # WEEK 4 HOMEWORK, due Monday February 24th, 12pm NOON
 
