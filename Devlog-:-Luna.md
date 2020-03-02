@@ -1,3 +1,10 @@
+# **DevLog05 Mar1**
+
+I found this thread on polycount that  seems really cool. The link is here: https://polycount.com/discussion/210424/ue4-japanese-alley-wip
+
+It records the process of the author to try to model his first environment, which is a Japanese Alley. I choose this because I think his work process is really clear and worth learning. He starts by making mood boards and doing research about the culture(I think he did a pretty good job, not sure does he know any Japanese but all the texts and signs appear are correct and fit the environment perfectly ). Then he has the basic layout and basic lighting. Which I think is really clever cause I usually think about the lighting at the very end of a process. But seeing him work on the light before texturing makes me consider his way in a more efficient way since lighting really decided the mood of the scene. I like that he really spend time doing his research and keep polishing the scene after the first post. There are not a lot of reply from others, but he still keeps updating for 10 months, which is really impressive.
+
+
 # **DevLog04 Feb23**
 
 I like their idea of making a walking sim for people who hated walking sims. But compared to that I like more about he said that he wanted to “polish up his sill in 3d modeling and mapping.” I feel like most time I’m avoiding to practice things that I’m not good at in a real project. So think this is what I should learn from him.
