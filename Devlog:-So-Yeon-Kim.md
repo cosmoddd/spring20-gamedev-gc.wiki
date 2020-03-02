@@ -1,3 +1,21 @@
+Week 5: ART
+
+https://polycount.com/discussion/217700/blood-temple-environment
+
+**What kind of 3D asset did they make? What techniques did they use to make it? **
+The writer of the thread created the ‘blood temple scene’ comprised of antique items and structures. The most impressive part of this process was how they used the baking and texturing techniques to keep the scene to be low-poly but have several details at the same time. The brick made with Fanny Vergne Method seemed realistic.
+
+**What kind of feedback are they getting? What was the most important feedback?**
+Unfortunately, there was not much feedback going on in this thread. However, I felt the feedback on color (by icegodofhungray) was useful to the work, as I also could point out why they mentioned it. By tweaking the saturation or choosing different colors, the scene became more frightening and contained a mysterious aura.
+
+
+
+**Write a 100-150 word devlog entry about your midterm project**
+Since the interaction between two spaces and time is the main component of my game, I focused on creating two scenes (NYC and my house) last week. However, as I continued to work on my project, I felt the strong uncertainty about the whole system: Do I need two scenes? What is the interaction going to be?
+To be honest with myself, I am nervous now about this project and not sure if I can put a ‘playable’ vibe into it. I felt left behind but will try to have confidence in my work.
+Thus from now on, I will mainly work on utilizing the scene I created and refining the story of it. The Coding part will follow the story-telling process.
+
+---------
 Week 1: The Door Problem
 
 I also experienced some tricky situations whenever people asked me what game design(er) exactly is. For me, game design has always been everything. We start from the blank, create the story for it, decorate it with various designs, input selections, animate objects, and give life to our imagination ...we just create the entire world.
