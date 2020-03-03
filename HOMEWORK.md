@@ -31,6 +31,7 @@ once again, add links to your GitHub repo** below here -v...<
 **Miles:** https://github.com/mileslogan/afraid<br>
 **Jordan:** https://github.com/theChronoKid/FoolOnTheHill<br>
 **Isabella:** https://github.com/isablleachen/MidTermProject<br>
+**Claire:** https://github.com/hybridm02/121Midterm<br>
 
 # WEEK 4 HOMEWORK, due Monday February 24th, 12pm NOON
 
