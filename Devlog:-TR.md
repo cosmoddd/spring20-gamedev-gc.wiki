@@ -1,3 +1,16 @@
+# Unwelcome Update #1
+
+I definitely had a little bit of trouble with some strange bugs this week when I was refining my movement. When I copied over my movement test script to my new project, the camera wasn't working properly when I crouched. I ended up starting from scratch with my movement script, but the new version is much much better, so it ended up alright in the end. I also was able to develop a checkpoint and death system using DontDestroyOnLoad and various trigger hitboxes. <br>
+The next thing I want to do is model my level, or at least a basic version of it. I won't be texturing or lighting until I know the level is laid out exactly how I want it. I will also be modeling the basic human models and the basic monster models. I might distinguish them more later on but right now I'm fine with just being able to distinguish between them by resizing and recoloring.
+
+<br>
+
+# Art Showcase Thread Devlog
+
+I ended up choosing https://polycount.com/discussion/217700/blood-temple-environment because it got a fair amount of solid feedback, and in pretty much every other thread that met the specifications of this assignment the majority of the posts are either updates or people leaving little tiny pieces of praise. They made an environment asset of a big blood temple based on concept art by Marcin Basta. To make the asset, the artist built out the entire temple then slowly added details and textures to it, always mindful of the intended camera position. The artist also received feedback from someone who had looked through his artstation profile and noticed that he skews heavily towards using low poly counts in his work, and they said that he should try his best to beat that habit, because it didn’t look very good as a low poly environment. The artist then confirmed that this was in fact a stylistic crutch he had been relying on. Another commenter later gave the artist feedback on his use of color and saturation, which was very helpful.
+
+<br>
+
 # Road to the IGF: Arbitrary Metric's Paratropic
 
 The passage that stuck out to me most was when Doc talked about taking the player on an emotional journey. It lines up a lot with my practices when I'm writing stories. When I write, the majority of my time and energy is dedicated to the editing process, making sure that I only include what's best for the narrative itself. I've gotten very good at not getting attached to passages or scenes that I know might end up on the cutting room floor because they just don't quite fit the flow I'm going for. <br>
