@@ -34,7 +34,7 @@ The way they brainstorm also shows their tendency to cinematic storytelling. The
 https://polycount.com/discussion/217251/journey-to-a-character-artist-daily-update
 
 
-I this thread Annaberu posted her work on winter survivor and Michael Scott. They are both realistic human figure models. Annaberu already have her models with quite a lot of details, like the basic shapes are already down. She thinks she still has to work on the likeness, but she decided to add on the skin texture first because that makes the model looks better. Captainumbrella pointed out that Annaberu’ve started on tertiary details way too early. She believes Annaberu should work on basic forms more and get the likeness down first. She suggests Annaberu find more reference pictures of Michael Scott from more angels. Annaberu searched for more reference later to fix the face and said she didn’t expect to have that many flaws.
+In this thread Annaberu posted her work on winter survivor and Michael Scott. They are both realistic human figure models. Annaberu already have her models with quite a lot of details, like the basic shapes are already down. She thinks she still has to work on the likeness, but she decided to add on the skin texture first because that makes the model looks better. Captainumbrella pointed out that Annaberu’ve started on tertiary details way too early. She believes Annaberu should work on basic forms more and get the likeness down first. She suggests Annaberu find more reference pictures of Michael Scott from more angels. Annaberu searched for more reference later to fix the face and said she didn’t expect to have that many flaws.
 
 
 
