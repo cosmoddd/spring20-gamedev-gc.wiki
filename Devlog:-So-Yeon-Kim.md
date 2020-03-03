@@ -1,3 +1,5 @@
+_Note on devlog 5:  I think it's good to lead with your strength, but at a certain point you need to face your perceived uncertainties.  The coding of a system / playable verb needs to happen sooner rather than later.  We are available to help you in this regard, but I'd suggest deciding exactly when to switch gears and soon.  We'll be ready for you if and when you need assistnace._
+
 Week 5: ART
 
 https://polycount.com/discussion/217700/blood-temple-environment
