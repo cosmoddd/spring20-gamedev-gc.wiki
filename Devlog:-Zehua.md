@@ -26,7 +26,7 @@ After reading this article I went to play this game a little bit, and I liked it
 
 #  **Week 4 Paratopic**
 
- 	I really like the dynamic in the Paratopic design team, how the three of them are different kinds of people, have different ways of thinking, but all contribute to the game by their own means. I think the idea of a fragmented narrative interests me the most. The walking simulator is one of my favorite genres because I think walking sims usually narrate the story in a cinematic way. I always have an affection for cinema and narrative games.  I personally think perform the story through montage is the best way for the narrative games to balance the proportion of gameplay and story.
+I really like the dynamic in the Paratopic design team, how the three of them are different kinds of people, have different ways of thinking, but all contribute to the game by their own means. I think the idea of a fragmented narrative interests me the most. The walking simulator is one of my favorite genres because I think walking sims usually narrate the story in a cinematic way. I always have an affection for cinema and narrative games.  I personally think perform the story through montage is the best way for the narrative games to balance the proportion of gameplay and story.
 The way they brainstorm also shows their tendency to cinematic storytelling. They started with scenes that are interesting and able to narrate the story and then combine them with mechanics that make the scenes playable. I think this is an interesting and effective way of game development. 
 
 
