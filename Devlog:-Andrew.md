@@ -29,7 +29,14 @@ I think that most people in their head think of the environment in the video as 
 # Devlog Week 4
 
 * **What are some techniques the designers used in Paratopic that you might consider using for your own game?**
-I think that the philosophy here that resonated with me the most is the intentionality of every design choice made.  Specifically when Doc talks about adding whats absolutely necessary to the game.  I oftentimes fall into the trap of including things in a game because they feel like they're supposed to be there, only to add it and realize I just wasted my time including something I didn't need. I feel like I could avoid a lot of both development and design work if i adhered to this philosophy more ,and made more intentional choices. On the other hand, it is kind of fun to just throuw things in a game and see what sticks.
+I think that the philosophy here that resonated with me the most is the intentionality of every design choice made.  Specifically when Doc talks about adding whats absolutely necessary to the game.  I oftentimes fall into the trap of including things in a game because they feel like they're supposed to be there, only to add it and realize I just wasted my time including something I didn't need.
+
+_How do we avoid this before we even get into it?_
+
+I feel like I could avoid a lot of both development and design work if i adhered to this philosophy more ,and made more intentional choices. On the other hand, it is kind of fun to just throuw things in a game and see what sticks.
+
+_I feel like in the open-ended iterative stage, throwing things into the game can be fun, especially if implementation doesn't take very long.  But if it's a longer-term project and you're designing on a hunch that this longer-term idea will work out x weeks from now when it comes together, you either a) hope it's going to actually work or b), you're ready to let the idea go if it's not working._
+
  * **What are some techniques you would avoid?**
 It's hard to answer this question. The team did so much right and its obvious that their process worked for them in the end.  Personally, I don't really work on that many narrative-heavy games, and so a lot of the specific design techniques seem irrelevant to my own process, but the thought behind them all seems reasonable.
 
@@ -37,5 +44,10 @@ It's hard to answer this question. The team did so much right and its obvious th
 ## Polycount portion
 **Thread:** https://polycount.com/discussion/184529/the-forest-dwarf<br>
 I'm definitely interested in creating 3D assets, but I've never actually browsed many modelling forums past threads about troubleshooting program issues.  I definitely think I'll be browsing now, it was crazy informative to see someone else's process here, and to read through criticisms, specifically on how people deal with some of the re-topology issues that I often encounter.  One thing that stands out to me as something that I need to learn a lot more about in modelling is creating a process for getting efficient and organized UV maps, and finally getting around to learning how to make a normal map from a sculpt.  I've really been putting that off, and I'm not entirely certain why, seeing the difference it made in to go from the, lower-poly (relatively) retopp to one modeled with a normal map was CRAZY.
+
+_That dwarf looks amazing.  Retopology falls outside of the scope of this class, but it's definitely a key skill for the deeper dive into 3d modeling.  Personally I find retopo is like the mowing the lawn.  Necessary for getting a low poly mesh to have detail, but requiring a lot of repetitive tasks that still need supervision, along with constant cleaning up of details.  Some people consider mowing the lawn a zen-like experience, so what do I know._
+
 ## Midterm Portion
 So, I've spent my first two weeks trying to create a stable base system for the fighting game I want to make.  I'm pretty satisfied with the movement (although there's still plenty of jank when it comes to swapping positions in corners) as well as the hit detection system.  Both work consistently enough and are customizable enough so that I can really start to focus on bringing in sprites and models, probably the second most important thing in any fighting game IMO.  I already have the basic movement sprites for my character, and most of the important meshes for the one stage I have planned. I've really shot myself in the foot here with my decision to make 2D sprites, it takes FOREVER.  I plan on spending this whole week working on the way the game looks, and then the final week will be programming the AI.  To keep things simple, if by the end of this week I don't have all the character sprites drawn up, I'm just going to recolor the placeholder sprites I made and use that as the enemy.  Maybe size him up. Hopefully with one or two full days of working on sprites and textures I can bang this out.
+
+_Good strategy.  Let's see where you're at on Thursday._
