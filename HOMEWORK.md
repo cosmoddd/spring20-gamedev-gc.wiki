@@ -2,15 +2,15 @@
 
 your midterm should be "gameplay complete"
 
-## Reading and devlog:  "How Untitled Goose Game Adapted Debussy for its dynamic soundtrack"
+## Reading + Devlog:  "How Untitled Goose Game Adapted Debussy for its dynamic soundtrack"
 ## https://www.theverge.com/2019/9/23/20879792/untitled-goose-game-nintendo-switch-debussy
 
-- What is your favorite use of audio in games?  This can include music and / or sound design.
-- Do you have a favorite song from a game soundtrack?  If so, what it is and why does it work for you?
+- What is your favorite game audio experience of recent memory?  Why does it work for you?  Would the game be the same without it?
+- The devs for Goose Game were pressured into putting a dynamic soundtrack in their game from fans.  How would you react if fans saw a per-release trailer of your game and began pressuring you to put a feature in a game, whatever its importance?
 - Mid-term status:
      - Where do you feel you're at with your mid-term?
-     - What still needs to be done?  
      - What is the hardest thing you feel like is still on the horizon?
+     - Is the scope changing?  If so, can you articulate how at this moment?
 
 ### Mid-Term Progress
 
