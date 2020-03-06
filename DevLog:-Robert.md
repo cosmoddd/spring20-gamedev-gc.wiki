@@ -133,3 +133,21 @@ My concerns are whether I will need to design couple sequences with the main mec
 **how do you feel about your progress so far?**
 
 I feel ok. A lot have been done, but there are a lot more left to be finished. 
+
+# Devlog 6
+
+**What is your favorite game audio experience of recent memory?**
+
+**Why does it work for you?**
+
+**Would the game be the same without it?**
+
+**The devs for Goose Game were pressured into putting a dynamic soundtrack in their game from fans. How would you react if fans saw a pre-release trailer of your game and began pressuring you to put a feature in a game, whatever its importance.**
+
+**Mid-term status:**
+
+**- Where do you feel you're at with your mid-term?**
+
+**- What is the hardest thing you feel like is still on the horizon?**
+
+**- Is the scope changing?  If so, can you articulate how at this moment?**
