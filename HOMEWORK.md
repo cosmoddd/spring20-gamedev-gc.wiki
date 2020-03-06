@@ -1,3 +1,28 @@
+# WEEK 6 - MIDTERM MILESTONE 3, due Monday March 9th, 12pm
+
+your midterm should be "gameplay complete"
+
+## Reading and devlog:  "How Untitled Goose Game Adapted Debussy for its dynamic soundtrack"
+## https://www.theverge.com/2019/9/23/20879792/untitled-goose-game-nintendo-switch-debussy
+
+- What is your favorite use of audio in games?  This can include music and / or sound design.
+- Do you have a favorite song from a game soundtrack?  If so, what it is and why does it work for you?
+- Mid-term status:
+     - Where do you feel you're at with your mid-term?
+     - What still needs to be done?  
+     - What is the hardest thing you feel like is still on the horizon?
+
+## Mid-Term
+
+* implement some kind of ending; it should be possible to win / lose / complete your game
+* include a textured object in your game
+* don't forget to push / update your GitHub repo.
+
+***
+add links to prototype WebGL player and your GitHub repo below here... TRY TO MAKE YOUR GAME RUN IN WEBGL. IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.
+***
+
+
 # WEEK 5 - MIDTERM MILESTONE 2, due Monday March 2nd, 12pm
 
 Devlog 5, go to http://polycount.com/categories/3d-art-showcase-critiques and read a thread
