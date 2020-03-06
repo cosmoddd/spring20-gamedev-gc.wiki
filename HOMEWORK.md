@@ -12,7 +12,7 @@ your midterm should be "gameplay complete"
      - What still needs to be done?  
      - What is the hardest thing you feel like is still on the horizon?
 
-## Mid-Term
+### Mid-Term Progress
 
 * implement some kind of ending; it should be possible to win / lose / complete your game
 * include a textured object in your game
