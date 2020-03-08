@@ -1,3 +1,10 @@
+## DEVLOG 06 
+I had an extremely incredible and unforgettable experience with game audio in final fantasy 14. When I just began to play this game, the forest map was very complex for me and I got lost in the dense woodlands around midnight, in-game time. I was chasing a time-dynamic event (me alone with my chocobo) and stepped into a high level area. There were high level monsters patrolling around me, and I was standing in a dark corner panicking. I barely dare to move one step. Everything was very silent, there wasn’t any background soundtrack except for the steps of those monsters, very very horrible and intense. Then time passed and it was finally dawn, shadows faded. And then I remember very clearly when layers of environmental sounds and music rises. First it was the gurgling sound of the stream, then it was the sounds of different kinds of birds, then talking sounds from the NPCs and wood-burning sounds because of the campfire, and finally the melodious forest theme music. All these things were very calming and suddenly swept my panic away. This beautiful morning saved me. Now I think it should be the layering of sounds that’s the most impressive aspect of its audio design. 
+
+And if someone saw a trailer of my game and tell me to put a feature in the game, I would say it really depends. For untitled goose game, I think that commenter really gave a helpful advice and it really helped the game to be better. I think I would really evaluate any advice that came to me and would take any advice that would be helpful to the game. 
+
+For the project, I’m currently building the subway station scene. I’m still not sure about how the transition from entering the station to the end title would be. For now player presses E near the gate and then enters the black and white end screen. Besides this, deciding the color scheme is surprisingly difficult, since I want to do monochromatic color for each space.  
+
 ## DEVLOG 05
 https://polycount.com/discussion/209052/ue4-hallway-complex/p2
 
