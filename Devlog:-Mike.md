@@ -55,4 +55,11 @@ Next, I'm going to improve the money gun shooting with zoom in and zoom out and 
 
 Overall, I feel pretty happy about my progress. It's coming along!
 
+Devlog 6: Untitled Goose Game
 
+It's been a long time where I can recall a game's audio being memorable. Going way back, I remember the ambient music of Minecraft fitting perfectly to the exploration of the world. It works because it is diegetic and fits into the world. As a result, the game would not be the same because the ambience sets the mood of the game, contextualizes it into something more real.
+
+I would be extremely happy that they are pressuring me to put a feature in and would wholly consider their suggestion. However, I would be extremely cautious to work on the feature and consider the scope and constraints/timeline I am under. If it adds a lot to the core experience and low/medium scope, then pleasing the audience would be valuable to me. 
+
+Midterm: I feel at a good place in my mid-term, most of the main scripts and features have been implemented and
+ready to be polished. Then arranging a level and enemies is next. The hardest thing next is the texturing of the scene as that will probably take up the most time. The scope has shrunk a bit in which there will be probably be one main level (instead of multiple) and an ending cutscene.
