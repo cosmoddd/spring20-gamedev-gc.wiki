@@ -1,5 +1,16 @@
 :rat: You've reached Miles' devlog page. Please whisper all requests to The Rats. :rat:
 ***
+### Devlog #6: Music to my Ears <br>
+
+**Music** <br>
+My favorite audio experience of late may not necessarily be what this devlog is looking for, but it is the music of Pokemon Mystery Dungeon: Rescue Team DX. The reason why I love it so much is simply because of nostalgia. I played the original Blue Rescue Team on my DS when I was younger and it was one of my favorite games all around, and the new soundtrack is practically unchanged. The iconic town square theme creates a peaceful, lively atmosphere brings me back to when I was a wee lad, filled with wonder of what the world of pokemon held for me. If the game had different music, it could potentially be a bit better for new players, but to me (and I'm sure many others who played the original), it wouldn't be the same and would be worse off for it. Without music altogether, the game would feel empty. In the sequel to the originals, there were specific times when music was not played, which was used to create dramatic moments where things felt empty. That applied to the whole game would be awful. <br>
+
+**Goose Music**<br>
+If I saw fans growing attached to a part of a trailer that did not reflect something that was actually in my game, I would try to figure out what aspect of it is so appealing, how many of the fans believe it is critical to the experience, and how realistic is it to add it in on the release time frame. I think it depends on the game, commercial games live or die by the way the fans feel about the game, not the dev. I think on solo or small team projects, it is possible for the devs to push forward with their view of the game, as long as they know that it will likely affect sales (and they should try to clear the misconception that way nobody feels as though they were misled).<br>
+
+**Midterm**<br>
+I feel I am at an ok place with my midterm, albeit a little behind. I think I just need a bit more downtime in my life in order to get everything together, but it won't be a super difficult task once I have the time. Most, if not all of the complex parts of "making" are now completed, and it's now about putting together the environments in unity, writing dialogue, and making music. I really just need time, which I have been severely lacking over the past two weeks 😭. The hardest thing still on the horizon is definitely making the music, as that requires very fine balancing to get the right ambiance. This game is all about the way it feels to move through the space, and if the music does not fit the mood, it will just feel boring. I think the scope is staying the same, however it did downsize from the original idea for sure.
+***
 ### Devlog #5: M&M Time <br>
 
 **Model** <br>
