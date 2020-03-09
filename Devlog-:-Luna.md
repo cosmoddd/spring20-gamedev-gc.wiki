@@ -1,3 +1,12 @@
+# **DevLog06 Mar8**
+I think a recent game audio experience that I like is from playing Pokemon Sword. In Pokemon Sword, whenever you or your opponent's pokemon enter the Gaintamax mode, people in the gym will sing, or more like humming, a rhythm to cheer up. I guess what attracted me was that I didn’t expect to hear any vocal element in the soundtrack. And before I heard it, I didn’t think adding a human's voice would fit the music/sound design style of the Pokemon series. But it turned out that I really like that part of the soundtrack. Especially in the later phase of the game, when I get tired of the Gaintamax mode, that humming rhythm becomes the only thing that motivates me to do the Gaintamax. I think the reason I like it is that it really enforced the concept of “performance battle” by emphasizing the existence of the audiences, but I guess that’s something debatable (consider that the original theme of this game is about Pokemon and humans coexist, not humans use pokemons as props for performance). 
+
+I guess one of the main reasons for developers, especially indie developers, to put a pree-lease trailer is to collect feedbacks. I think that if there is a large amount of people pressuring me to add something. I will try to do that if it doesn’t change the main concept (ex. As for the Untitled Goose Game, I will add a dynamic soundtrack if they ask, but I won’t change the goose to a cat no matter how many people pressure me). To be honest, I don’t consider myself as someone who is good at accepting advice. So as long as the advice is achievable, instead of making any judgement immediately, I will first accomplish that and then make the judgement of which version is better.
+
+Midterm Progress: I might spend too much time on modeling and narrative since the starting of this project. I do not regret that but I need to focus more on the gameplay.
+
+
+
 # **DevLog05 Mar1**
 
 I found this thread on polycount that  seems really cool. The link is here: https://polycount.com/discussion/210424/ue4-japanese-alley-wip
