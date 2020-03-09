@@ -51,3 +51,10 @@ _That dwarf looks amazing.  Retopology falls outside of the scope of this class,
 So, I've spent my first two weeks trying to create a stable base system for the fighting game I want to make.  I'm pretty satisfied with the movement (although there's still plenty of jank when it comes to swapping positions in corners) as well as the hit detection system.  Both work consistently enough and are customizable enough so that I can really start to focus on bringing in sprites and models, probably the second most important thing in any fighting game IMO.  I already have the basic movement sprites for my character, and most of the important meshes for the one stage I have planned. I've really shot myself in the foot here with my decision to make 2D sprites, it takes FOREVER.  I plan on spending this whole week working on the way the game looks, and then the final week will be programming the AI.  To keep things simple, if by the end of this week I don't have all the character sprites drawn up, I'm just going to recolor the placeholder sprites I made and use that as the enemy.  Maybe size him up. Hopefully with one or two full days of working on sprites and textures I can bang this out.
 
 _Good strategy.  Let's see where you're at on Thursday._
+
+# Devlog Week 6
+## Reading
+* Favorite Recent Audio Experience
+* Pressured Feature
+I feel like the answer to this question really depends on what stage of development I'm in, how complex and unique the feature is, and how well I think it would fit the game.  In an ideal setting, I would get a good suggestion early in development, everyone's happy. However, in the worst case, a complex and strange addition towards the end of development, I can see the dilemma, I'd want to include a feature that players want, but I wouldn't want to compromise other aspects of the game for it.  In the case of _Untitled Goose Game_, I think it's a mix of these two. Its definitely a good idea, but it came closer to the end of development (I assume because the trailer had been released). Additionally, as a smaller studio, House House has an increased pressure to comply with the demands of their audience.
+##Midterm
