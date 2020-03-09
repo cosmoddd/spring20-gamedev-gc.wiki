@@ -138,11 +138,19 @@ I feel ok. A lot have been done, but there are a lot more left to be finished.
 
 **What is your favorite game audio experience of recent memory?**
 
+My favorite audio experience of the recent memory is the return of the obra dinn. As most games only use sound as a supporting element of the game to create immersion and set tune. The return of the obra dinn uses sound outside the frame to convey information. The game’s mechanic is based on its soundtrack. 
+
 **Why does it work for you?**
+
+Because I think sound in games is very underused. As people talk about sound in games, people talk about how it creates immersion or how the music scores are great. Not many games use sound as a tool to convey information, obra dinn is one of these games that use sound as a tool and it integrates it into its puzzle mechanic. I feel it is very innovative for games and people should learn from it. 
 
 **Would the game be the same without it?**
 
+No. The soundtrack of the return of the obra dinn serves important narrative purposes. The score track help set the emotional tune of the game. 
+
 **The devs for Goose Game were pressured into putting a dynamic soundtrack in their game from fans. How would you react if fans saw a pre-release trailer of your game and began pressuring you to put a feature in a game, whatever its importance.**
+
+It first will depend on if it is a nice feature to have. Then it will depend on the situation whether we have the time and budget. In this case, I think the devs for Goose Game made the right decision to add an interactive soundtrack. It ended up as one of the key features of the game. 
 
 **Mid-term status:**
 
