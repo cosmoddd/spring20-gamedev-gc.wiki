@@ -35,7 +35,8 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 **Jordan WebGL:** https://chrono-kid.itch.io/midterm-week-3<br>
 **Jordan Git:** https://github.com/theChronoKid/FoolOnTheHill<br>
 **Nate:** https://github.com/NwlSmith/IntermGameDev-Midterm<br>
-
+**Mike WebGL:** https://goblinrags.itch.io/heist-sandbox (password: sandbox)<br>
+**Mike Git:** https://github.com/GoblinRags/Heist
 
 
 # WEEK 5 - MIDTERM MILESTONE 2, due Monday March 2nd, 12pm
