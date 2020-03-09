@@ -34,6 +34,7 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 **Luna Git:**  https://github.com/LunaWoolf/IGDMidterm <br>
 **Jordan WebGL:** https://chrono-kid.itch.io/midterm-week-3<br>
 **Jordan Git:** https://github.com/theChronoKid/FoolOnTheHill
+**Nate:** https://github.com/NwlSmith/IntermGameDev-Midterm<br>
 
 
 
