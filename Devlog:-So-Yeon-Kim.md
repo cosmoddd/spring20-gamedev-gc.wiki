@@ -1,4 +1,5 @@
 Week 6: Game Audio and the Untitled Goose Game
+
 **What is your favorite game audio experience of recent memory?**
                    
 In my recent memory, my most favorite game audio experience was from the new Pokemon Series, especially from the gym battle scene. Since the new Pokemon series tried to describe a gym battle as a significant event that involves hundreds and thousands of people, the developers needed to display the massive enthusiasm of the audience. 
@@ -17,7 +18,8 @@ Even though I specifically mentioned one song in the game, the overall music and
 It is hard to ignore fans’ reactions and demands when it comes to game development. Although I (the developer) the developer creates the whole game, the game would lose one third -or almost half- of its importance if the developers do not listen to people’s ask. I would first try to find the middle ground of the people’s request and my original idea. Implementing the fans’ suggestions would eventually improve the game in a better way. (Yes, I acknowledge some fans are being way too nosy, but still doing the fans’ a favor will mostly save my game in the end.)
 
 
-**Mid-term status: **
+
+** Mid-term status: **
 
 After last Friday, when I finished building the primary system for treasure hunting, most of the nervous I had disappeared, and I somehow started to think I can make the game. I am feeling pretty satisfied now and willing to work on the details. 
 However, I still have a fear of some ‘game-able’ features in my game. Everything is too simple and basic, thus forming a boring mood. I am thinking of shifting the overall atmosphere of my game from aesthetic to realistic. I will accomplish by changing the items in my game.
