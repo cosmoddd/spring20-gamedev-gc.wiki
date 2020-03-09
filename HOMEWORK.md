@@ -31,6 +31,7 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 **Miles GitRepo:** https://github.com/mileslogan/afraid <br>
 **Finn WebGL:** https://finnjc.itch.io/dead-hardware <br>
 **Finn Git:**  https://github.com/FinnJCarney/Dead_Hardware <br>
+**Luna Git:**  https://github.com/LunaWoolf/IGDMidterm <br>
 
 
 
