@@ -19,7 +19,7 @@ It is hard to ignore fans’ reactions and demands when it comes to game develop
 
 
 
-** Mid-term status: **
+**Mid-term status**
 
 After last Friday, when I finished building the primary system for treasure hunting, most of the nervous I had disappeared, and I somehow started to think I can make the game. I am feeling pretty satisfied now and willing to work on the details. 
 However, I still have a fear of some ‘game-able’ features in my game. Everything is too simple and basic, thus forming a boring mood. I am thinking of shifting the overall atmosphere of my game from aesthetic to realistic. I will accomplish by changing the items in my game.
