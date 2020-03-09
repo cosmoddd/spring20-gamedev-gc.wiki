@@ -1,4 +1,38 @@
 # Devlog Week 5 (Polycount):
+### Question:
+
+* What is your favorite game audio experience of recent memory?  
+
+I have been doing a huge Skyrim playthrough with a huge number of mods, some affecting audio, but none affecting music. I play with no fast-travel so I spend a lot of time riding from one end of the map to another. I was listening to the Skyrim soundtrack recently while studying, and I kept noticing that I would spontaneously think of a specific location/time ingame when a song would play. I looked at my phone and saw the name of the track that was playing was "The Streets of Whiterun", which made me realize that one of the ways Bethesda differentiated the various regions, dungeons, and towns was by giving them their own music.
+
+* Why does it work for you?  
+ 
+The songs are all very similar, with the same beats and underlying melody, but each have a distinctive feel. Skyrim was coded to make the tracks seamlessly fade into eachother, so you don't tend to notice the songs transitioning when you leave The Reach and enter Falkreath, for example.
+
+* Would the game be the same without it?
+
+No. Although there are numerous problems with Skyrim's gameplay, the gameworld and environments have a distinctive feel that I find very compelling, if that makes sense. Transitioning the music with the transition in environment was masterfully done, and created strong audio-visual associations.
+
+                                                                       
+* The devs for Goose Game were pressured into putting a dynamic soundtrack in their game from fans. How would you react if fans saw a pre-release trailer of your game and began pressuring you to put a feature in a game, whatever its importance?
+
+As long as the fans aren't overstepping the boundary of acceptable conduct with the developer, I wouldn't have a problem with considering the implementation of a feature after getting feedback from a trailer.
+
+Mid-term status:
+* Where do you feel you're at with your mid-term?
+
+I think I am in a pretty good spot. I spent more time this week on ironing out bugs, adding models, and more periphery aspects than I initially thought I would this week.
+
+* What is the hardest thing you feel like is still on the horizon?
+
+Implementing the stencils and making the game more structured and less free form will be difficult, which I why I was avoiding it, but I am not worried about finishing.
+
+* Is the scope changing?  If so, can you articulate how at this moment?
+
+As is always the case, I struggle against my urge to add UI and menus, but I think I will be fine as long as I finish the stencil aspect first, and then worry about fluff.
+
+
+# Devlog Week 5 (Polycount):
 ### Question: 
 
 Thread: https://polycount.com/discussion/216716/ue4-ww1-environment<br>
