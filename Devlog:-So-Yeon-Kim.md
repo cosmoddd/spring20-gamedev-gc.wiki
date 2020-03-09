@@ -1,9 +1,9 @@
 Week 6: Game Audio and the Untitled Goose Game
-<br>  What is your favorite game audio experience of recent memory? <br> 
+**What is your favorite game audio experience of recent memory?**
                    
 In my recent memory, my most favorite game audio experience was from the new Pokemon Series, especially from the gym battle scene. Since the new Pokemon series tried to describe a gym battle as a significant event that involves hundreds and thousands of people, the developers needed to display the massive enthusiasm of the audience. 
 
-https://www.youtube.com/watch?v=hcV6xVukj60
+_https://www.youtube.com/watch?v=hcV6xVukj60_
 
 The song above (Pokemon Sword & Shield Gym battle Music) contains both excitement of the crowd and the tension between the Gym leader and the player (the gym battle challenger). When the music reaches its second half, the player can hear the sound that imitates the roaring, or the shouting voice of people (2:51~5:00). This voice created the feeling that the player is battling in front of people even though the game rarely shows it visually. The Gym scene would have lost its necessity -how Gym battle is famous in the pokemon world and why Gym exists- if this music were not used. 
 
@@ -11,13 +11,13 @@ Even though I specifically mentioned one song in the game, the overall music and
 
 
 
-<br> The devs for Goose Game were pressured into putting a dynamic soundtrack in their game from fans.  <br> 
-<br> How would you react if fans saw a pre-release trailer of your game and began pressuring you to put a feature in a game, whatever its importance? <br> 
+**The devs for Goose Game were pressured into putting a dynamic soundtrack in their game from fans.** 
+**How would you react if fans saw a pre-release trailer of your game and began pressuring you to put a feature in a game, whatever its importance?**
 
 It is hard to ignore fans’ reactions and demands when it comes to game development. Although I (the developer) the developer creates the whole game, the game would lose one third -or almost half- of its importance if the developers do not listen to people’s ask. I would first try to find the middle ground of the people’s request and my original idea. Implementing the fans’ suggestions would eventually improve the game in a better way. (Yes, I acknowledge some fans are being way too nosy, but still doing the fans’ a favor will mostly save my game in the end.)
 
 
-<br> Mid-term status:<br> 
+**Mid-term status: **
 
 After last Friday, when I finished building the primary system for treasure hunting, most of the nervous I had disappeared, and I somehow started to think I can make the game. I am feeling pretty satisfied now and willing to work on the details. 
 However, I still have a fear of some ‘game-able’ features in my game. Everything is too simple and basic, thus forming a boring mood. I am thinking of shifting the overall atmosphere of my game from aesthetic to realistic. I will accomplish by changing the items in my game.
