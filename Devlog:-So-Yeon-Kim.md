@@ -1,21 +1,28 @@
-_Note on devlog 5:  I think it's good to lead with your strength, but at a certain point you need to face your perceived uncertainties.  The coding of a system / playable verb in your midterm needs to happen sooner rather than later.  We are available to help you in this regard, but I'd suggest deciding exactly when to switch gears and soon - we'll be ready for the gear shift._
+Week 6: Game Audio and the Untitled Goose Game
+<br>  What is your favorite game audio experience of recent memory? <br> 
+                   
+In my recent memory, my most favorite game audio experience was from the new Pokemon Series, especially from the gym battle scene. Since the new Pokemon series tried to describe a gym battle as a significant event that involves hundreds and thousands of people, the developers needed to display the massive enthusiasm of the audience. 
 
-Week 5: ART
+https://www.youtube.com/watch?v=hcV6xVukj60
 
-https://polycount.com/discussion/217700/blood-temple-environment
+The song above (Pokemon Sword & Shield Gym battle Music) contains both excitement of the crowd and the tension between the Gym leader and the player (the gym battle challenger). When the music reaches its second half, the player can hear the sound that imitates the roaring, or the shouting voice of people (2:51~5:00). This voice created the feeling that the player is battling in front of people even though the game rarely shows it visually. The Gym scene would have lost its necessity -how Gym battle is famous in the pokemon world and why Gym exists- if this music were not used. 
 
-**What kind of 3D asset did they make? What techniques did they use to make it?**
-The writer of the thread created the ‘blood temple scene’ comprised of antique items and structures. The most impressive part of this process was how they used the baking and texturing techniques to keep the scene to be low-poly but have several details at the same time. The brick made with Fanny Vergne Method seemed realistic.
-
-**What kind of feedback are they getting? What was the most important feedback?**
-Unfortunately, there was not much feedback going on in this thread. However, I felt the feedback on color (by icegodofhungray) was useful to the work, as I also could point out why they mentioned it. By tweaking the saturation or choosing different colors, the scene became more frightening and contained a mysterious aura.
-
+Even though I specifically mentioned one song in the game, the overall music and audio in Pokemon was an excellent experience for me (I understand there will be a controversial opinion about this). By giving the sound to each Pokemon, I could see each Pokemon’s characteristic better. The music also helped me to focus on the game.
 
 
-**Write a 100-150 word devlog entry about your midterm project**
-Since the interaction between two spaces and time is the main component of my game, I focused on creating two scenes (NYC and my house) last week. However, as I continued to work on my project, I felt the strong uncertainty about the whole system: Do I need two scenes? What is the interaction going to be?
-To be honest with myself, I am nervous now about this project and not sure if I can put a ‘playable’ vibe into it. I felt left behind but will try to have confidence in my work.
-Thus from now on, I will mainly work on utilizing the scene I created and refining the story of it. The Coding part will follow the story-telling process.
+
+<br> The devs for Goose Game were pressured into putting a dynamic soundtrack in their game from fans.  <br> 
+<br> How would you react if fans saw a pre-release trailer of your game and began pressuring you to put a feature in a game, whatever its importance? <br> 
+
+It is hard to ignore fans’ reactions and demands when it comes to game development. Although I (the developer) the developer creates the whole game, the game would lose one third -or almost half- of its importance if the developers do not listen to people’s ask. I would first try to find the middle ground of the people’s request and my original idea. Implementing the fans’ suggestions would eventually improve the game in a better way. (Yes, I acknowledge some fans are being way too nosy, but still doing the fans’ a favor will mostly save my game in the end.)
+
+
+<br> Mid-term status:<br> 
+
+After last Friday, when I finished building the primary system for treasure hunting, most of the nervous I had disappeared, and I somehow started to think I can make the game. I am feeling pretty satisfied now and willing to work on the details. 
+However, I still have a fear of some ‘game-able’ features in my game. Everything is too simple and basic, thus forming a boring mood. I am thinking of shifting the overall atmosphere of my game from aesthetic to realistic. I will accomplish by changing the items in my game.
+
+
 
 ---------
 Week 1: The Door Problem
@@ -63,3 +70,27 @@ Week 4: Arbitrary Metric's Paratopic
  
 2. What are some techniques you would avoid?
    I highly regard their effort to the music, but I would not put all my time refining the music. It is not only because I am not close to the music, but just the fact that I want to contribute my time equally to every building feature of the game. 
+
+
+
+
+
+-----------
+_Note on devlog 5:  I think it's good to lead with your strength, but at a certain point you need to face your perceived uncertainties.  The coding of a system / playable verb in your midterm needs to happen sooner rather than later.  We are available to help you in this regard, but I'd suggest deciding exactly when to switch gears and soon - we'll be ready for the gear shift._
+
+Week 5: ART
+
+https://polycount.com/discussion/217700/blood-temple-environment
+
+**What kind of 3D asset did they make? What techniques did they use to make it?**
+The writer of the thread created the ‘blood temple scene’ comprised of antique items and structures. The most impressive part of this process was how they used the baking and texturing techniques to keep the scene to be low-poly but have several details at the same time. The brick made with Fanny Vergne Method seemed realistic.
+
+**What kind of feedback are they getting? What was the most important feedback?**
+Unfortunately, there was not much feedback going on in this thread. However, I felt the feedback on color (by icegodofhungray) was useful to the work, as I also could point out why they mentioned it. By tweaking the saturation or choosing different colors, the scene became more frightening and contained a mysterious aura.
+
+
+
+**Write a 100-150 word devlog entry about your midterm project**
+Since the interaction between two spaces and time is the main component of my game, I focused on creating two scenes (NYC and my house) last week. However, as I continued to work on my project, I felt the strong uncertainty about the whole system: Do I need two scenes? What is the interaction going to be?
+To be honest with myself, I am nervous now about this project and not sure if I can put a ‘playable’ vibe into it. I felt left behind but will try to have confidence in my work.
+Thus from now on, I will mainly work on utilizing the scene I created and refining the story of it. The Coding part will follow the story-telling process.
