@@ -29,8 +29,8 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 
 **Miles WebGL:** https://miles-logan.itch.io/midterm-week-three-thing (password: higreg)<br>
 **Miles GitRepo:** https://github.com/mileslogan/afraid <br>
-**Finn WEBGL:** https://finnjc.itch.io/dead-hardware <br>
-**Finn Git**  https://github.com/FinnJCarney/Dead_Hardware <br>
+**Finn WEebGL:** https://finnjc.itch.io/dead-hardware <br>
+**Finn Git:**  https://github.com/FinnJCarney/Dead_Hardware <br>
 
 
 
