@@ -26,6 +26,9 @@ your midterm should be "gameplay complete"
 
 ***
 add links to prototype WebGL player and your GitHub repo below here... TRY TO MAKE YOUR GAME RUN IN WEBGL. IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.
+
+**Miles WebGL:** https://miles-logan.itch.io/midterm-week-three-thing (password: higreg)<br>
+**Miles GitRepo:** https://github.com/mileslogan/afraid <br>
 ***
 
 
