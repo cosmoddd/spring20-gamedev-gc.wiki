@@ -5,6 +5,7 @@ I guess one of the main reasons for developers, especially indie developers, to 
 
 Midterm Progress: I might spend too much time on modeling and narrative since the starting of this project. I do not regret that but I need to focus more on the gameplay.
 
+_Yes.  Prioritize gameplay now!_
 
 
 # **DevLog05 Mar1**
