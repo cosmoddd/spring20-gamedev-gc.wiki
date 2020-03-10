@@ -37,6 +37,8 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 **Nate:** https://github.com/NwlSmith/IntermGameDev-Midterm<br>
 **Mike WebGL:** https://goblinrags.itch.io/heist-sandbox (password: sandbox)<br>
 **Mike Git:** https://github.com/GoblinRags/Heist
+**Claire WebGL:** https://hybridvm.itch.io/untitledtestyourluckgame<br> 
+**Claire Git:** https://github.com/hybridm02/121Midterm<br> 
 
 
 # WEEK 5 - MIDTERM MILESTONE 2, due Monday March 2nd, 12pm
