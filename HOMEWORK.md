@@ -40,7 +40,7 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 **Claire WebGL:** https://hybridvm.itch.io/untitledtestyourluckgame<br> 
 **Claire Git:** https://github.com/hybridm02/121Midterm<br> 
 **Robert WebGL:** https://robertchen.itch.io/midterm-dev-project<br>
-**Robert Git: **Linked below<br>
+**Robert Git:** Linked below<br>
 
 
 # WEEK 5 - MIDTERM MILESTONE 2, due Monday March 2nd, 12pm
