@@ -36,7 +36,7 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 **Jordan Git:** https://github.com/theChronoKid/FoolOnTheHill<br>
 **Nate:** https://github.com/NwlSmith/IntermGameDev-Midterm<br>
 **Mike WebGL:** https://goblinrags.itch.io/heist-sandbox (password: sandbox)<br>
-**Mike Git:** https://github.com/GoblinRags/Heist
+**Mike Git:** https://github.com/GoblinRags/Heist<br>
 **Claire WebGL:** https://hybridvm.itch.io/untitledtestyourluckgame<br> 
 **Claire Git:** https://github.com/hybridm02/121Midterm<br> 
 
