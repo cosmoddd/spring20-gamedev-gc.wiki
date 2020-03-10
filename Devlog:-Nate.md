@@ -5,6 +5,9 @@
 
 I have been doing a huge Skyrim playthrough with a huge number of mods, some affecting audio, but none affecting music. I play with no fast-travel so I spend a lot of time riding from one end of the map to another. I was listening to the Skyrim soundtrack recently while studying, and I kept noticing that I would spontaneously think of a specific location/time ingame when a song would play. I looked at my phone and saw the name of the track that was playing was "The Streets of Whiterun", which made me realize that one of the ways Bethesda differentiated the various regions, dungeons, and towns was by giving them their own music.
 
+_When the Skyrim soundtrack came out, Disc 4 was just ambiences.  Incredible, tbh.
+https://www.youtube.com/watch?v=DUfvMZuKU8c_
+
 * Why does it work for you?  
  
 The songs are all very similar, with the same beats and underlying melody, but each have a distinctive feel. Skyrim was coded to make the tracks seamlessly fade into eachother, so you don't tend to notice the songs transitioning when you leave The Reach and enter Falkreath, for example.
