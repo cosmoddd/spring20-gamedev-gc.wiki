@@ -24,7 +24,7 @@ It is hard to ignore fans’ reactions and demands when it comes to game develop
 After last Friday, when I finished building the primary system for treasure hunting, most of the nervous I had disappeared, and I somehow started to think I can make the game. I am feeling pretty satisfied now and willing to work on the details. 
 However, I still have a fear of some ‘game-able’ features in my game. Everything is too simple and basic, thus forming a boring mood. I am thinking of shifting the overall atmosphere of my game from aesthetic to realistic. I will accomplish by changing the items in my game.
 
-
+_No need to throw out what's working.. since much of the content isn't implemented yet, I'm curious to know what you were thinking before vs now._
 
 ---------
 Week 1: The Door Problem
