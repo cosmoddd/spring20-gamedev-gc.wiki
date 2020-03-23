@@ -42,7 +42,7 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 **Robert WebGL:** https://robertchen.itch.io/midterm-dev-project<br>
 **Robert Git:** Linked below<br>
 **So Yeon:** https://github.com/72Soyeon/2020IGDMidterm <br>
-
+**Isabella:** https://github.com/isablleachen/MidTermProject<br>
 
 
 # WEEK 5 - MIDTERM MILESTONE 2, due Monday March 2nd, 12pm
