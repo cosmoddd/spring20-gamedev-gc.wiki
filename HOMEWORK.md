@@ -1,4 +1,4 @@
-# WEEK 8 - 
+# WEEK 8 - Due Monday March 30 7PM
 
 ## Vlambeer Lab - https://github.com/cosmoddd/nyu_vlambeerLab
 
