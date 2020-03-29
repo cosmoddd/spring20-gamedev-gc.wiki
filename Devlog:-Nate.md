@@ -1,5 +1,24 @@
+# Devlog Week 8 (Dead Space):
+### Questions:
+
+1. How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?
+
+I respect his determination to get the scene done, and it's great that he developed this system of going through the layers of a problem, but at a certain point it's very important to know when to stop and save your effort for another project. He said himself that he needed to cut 2 features because of this one 40 second sequence and it's very important to choose your battles.
+
+2. Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.
+
+When I took CS courses at Johns Hopkins (where I transferred from) many of the courses focused on unit testing. Unit testing is essentially the practice of writing a second supplementary program to your primary program to test it. This is great because you have thorough tests and you know your code works, but I found that I always hated making them. We were graded on them so I always needed to spend a huge amount of time making sure they worked. The problem is that I spent twice as much time trying to get my testing software to work than I did with the code it was testing. I found that instead of testing for each place the code could go wrong, it made much more sense to just test small code blocks to make sure they worked and then move to the next one. I was using the "layers" approach without knowing it, and the school was teaching me to use the method that the Dead Space developers were running into trouble with. 
+
+3. Group work is next. What are you looking forward to in terms of working with a group for this next project?
+
+I'm looking forward to having other people who can handle areas like writing/art/sound/music/implementation while I focus on what I'm good at. I would also love it if I wasn't the only person taking on the coding.
+
+4. Anything about group work that generally gives you concern?
+
+People keeping up with git repositories, me putting in more effort than others.
+
 # Devlog Week 5 (Polycount):
-### Question:
+### Questions:
 
 * What is your favorite game audio experience of recent memory?  
 
