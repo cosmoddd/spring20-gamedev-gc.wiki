@@ -159,3 +159,15 @@ It first will depend on if it is a nice feature to have. Then it will depend on 
 **- What is the hardest thing you feel like is still on the horizon?**
 
 **- Is the scope changing?  If so, can you articulate how at this moment?**
+
+
+# Devlog 7
+
+
+**How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?**
+
+**Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.**
+
+**Group work is next. What are you looking forward to in terms of working with a group for this next project?**
+
+**Anything about group work that generally gives you concern?**
