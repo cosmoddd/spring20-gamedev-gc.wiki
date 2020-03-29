@@ -63,3 +63,12 @@ I would be extremely happy that they are pressuring me to put a feature in and w
 
 Midterm: I feel at a good place in my mid-term, most of the main scripts and features have been implemented and
 ready to be polished. Then arranging a level and enemies is next. The hardest thing next is the texturing of the scene as that will probably take up the most time. The scope has shrunk a bit in which there will be probably be one main level (instead of multiple) and an ending cutscene.
+
+Devlog 7: Dead Space
+
+I was extremely impressed with how Glen handled the various challenges. It takes a certain amount of grit and determination to be resolute with one's design philosophies in the face of challenges. I think a big part of it was how attached Glen was to the concept. It felt personal. In this case, it worked in favor of him as an emphasis on quality was found throughout all the design choices. Prioritizing sound from the very start was brilliant as the realization that sound was crucial for a horror game. His handling of the tentacle picking up the character was intriguing. It worked out but I will say this led to a positive outcome instead of potentially a disastrous outcome that could have pushed back production as they did have to cut 2 parts. Similarly his approach over quality over anything is risky and relies on a certain amount of fortune to go well. That level of confidence and resolution however is a great quality, one that I too hope to embody, but one to be careful of as it can lead to oversight. 
+
+For me, I too want to take similar development challenges in the sense that they are personal projects, similar to how attached Glen was to Dead Space. My intensity level of work is tied to how attached to the project I am working on. Overcoming difficult hurdles is so rewarding. 
+
+I most look forward to work on specific aspects of the project that I am more proficient at while working with people who are similarly proficient at other aspects of the project and combining those to create something together.
+I most concerned about source control as that was the most difficult thing to figure out when working on past group projects.
