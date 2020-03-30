@@ -23,7 +23,8 @@ Vlambeer Lab Homework:
 **Mike:** https://goblinrags.itch.io/flashing-lights <br>
 **Isabella:** https://isabellachen.itch.io/vlambeerlab <br>
 **Finn:** https://finnjc.itch.io/vlambeer-project <br>
-**Miles** https://miles-logan.itch.io/emotiongenerator <br>
+**Miles:** https://miles-logan.itch.io/emotiongenerator <br>
+**Nate:** https://nwlsmith.itch.io/vlambeer?secret=hscbOtiPS5ZZGR6jIR7WgcvqYoc<br>
 
 ***
 
