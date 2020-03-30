@@ -1,5 +1,15 @@
 :rat: You've reached Miles' devlog page. Please whisper all requests to The Rats. :rat:
 ***
+### Devlog #7: Horror Games and Horror Groups <br>
+I feel a little bit mixed about the when Glen Schoenfeld handled the challenges that came up surrounding the grabbing scene. I think the approach of looking at it one step at a time is very effective (although it can come back to bite you in the butt if what you designate as the last step clashes with the fundamental way the code was structured in the first steps). And I do think it takes someone to go slightly above the work and take that top down view, but the way he talks about it in the video, it seemed as though he never really got involved in specific problems. The video made it feel like he heard that it wasn’t working and was too complex to implement, and instead of asking what specific challenges were arising, he seemed to only say, try it again from scratch. I don’t fully believe this IS how it was for Dead Space, but I think it is important that while someone takes that perspective from above, its important not to get too high and mighty, and stay connected to the rest of the team, as while it is great that for dead space things worked out, you need to keep an eye on the fact that it might not.
+
+I’m not entirely sure exactly what design challenges  I want to be doing in my professional career, but I think I would like more to do number balancing challenges, such as with in game economies and combat abilities. I am fascinated by the balance of Overwatch, and how the newest hero has an ability that is incredibly strong because of how it combines with some of her other abilities, but if it was toned down, it could make her incredibly weak. So within all of her abilities, which one and what aspect do you tone down? How much? Do you buff other characters to be stronger against her? Do you have to nerf them in a different place to accommodate for those buffs? That is the kind of challenge that fascinates me.
+
+I am really looking forward to having some help in the areas I feel I am not super strong in. I am pretty terrible with art, so I feel like having someone who is more confident in their 3d modeling skills will help make a better final product. I think also being able to specialize in general saves everyone time that can be put into upping the quality of what they are working on.
+
+I’ve had some great groups for projects, but I’ve also had some very terrible ones that make the project feel even harder than if it was the same assignment but just to me. I think part of it is that I can get very strong on my own personal vision, which I will definitely back off on, and be open to other’s ideas, but I also am worried that sometimes I get put into a group of people who I feel do not feel as strongly about the project as I do, and take it much less seriously, meaning I feel a bit overburdened. I think I just really need to communicate with my group members, and have them communicate with me.
+
+***
 ### Devlog #6: Music to my Ears <br>
 
 **Music** <br>
