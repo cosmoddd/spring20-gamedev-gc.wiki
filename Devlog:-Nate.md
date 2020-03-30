@@ -11,7 +11,7 @@ When I took CS courses at Johns Hopkins (where I transferred from) many of the c
 
 3. Group work is next. What are you looking forward to in terms of working with a group for this next project?
 
-I'm looking forward to having other people who can handle areas like writing/art/sound/music/implementation while I focus on what I'm good at. I would also love it if I wasn't the only person taking on the coding.
+I'm looking forward to having other people who can handle areas like writing/art/sound/music/implementation while I focus on what I'm good at. While it's cool to be a jack of all trades, it's nice to just focus on my specialty. I would also love it if I wasn't the only person taking on the coding.
 
 4. Anything about group work that generally gives you concern?
 
