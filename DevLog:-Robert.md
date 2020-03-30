@@ -166,8 +166,20 @@ It first will depend on if it is a nice feature to have. Then it will depend on 
 
 **How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?**
 
+I think he handled it well. I like his opinion about how a little innovation can really change the game. The No hud and the dismemberment feature really defines the game and differs the game from other sci-fi horror 3rd person shooters. 
+For the tentacle scene, I have to respect their efforts and courage for making this. However, when I hear they have to animate the character shooting every gun on the ground. I feel like it is way too much work for 40 seconds. I think they can either spend time making more content and the rest of the game better or trying to make the character shoot on the ground multiple times in the game. 
+
+
 **Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.**
+
+I do not know what I am going to face in the future. I am interested in VR game development in unity and online multiplayer currently. These 2 are topics I would spend time trying to figure out if I have the chance. 
+
 
 **Group work is next. What are you looking forward to in terms of working with a group for this next project?**
 
+I am looking forward to making a project with more people, so the scope of the project can be less limited. 
+
+
 **Anything about group work that generally gives you concern?**
+
+Yes. Since we will all be working remotely, it is going to be hard to make sure everyone is contributing to the project. I want everyone in the team to contribute while I do not want to be the person that keeps telling everyone to do their work especially in the current situation that everyone is have a difficult time. Also, there will be some git merge errors that I will have to manually resolve eventually. I do not want to do that. I want to spend my time making the game. 
