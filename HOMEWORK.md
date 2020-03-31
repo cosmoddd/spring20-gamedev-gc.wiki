@@ -26,6 +26,7 @@ Vlambeer Lab Homework:
 **Miles:** https://miles-logan.itch.io/emotiongenerator <br>
 **Nate:** https://nwlsmith.itch.io/vlambeer?secret=hscbOtiPS5ZZGR6jIR7WgcvqYoc<br>
 **Andrew:** https://blankslate.itch.io/procgen<br>
+**Jordan:** https://gyiyg.itch.io/misaligned-neighborhood-generator<br>
 ***
 
 
