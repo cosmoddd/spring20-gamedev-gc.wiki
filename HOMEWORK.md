@@ -28,6 +28,7 @@ Vlambeer Lab Homework:
 **Andrew:** https://blankslate.itch.io/procgen<br>
 **Jordan:** https://gyiyg.itch.io/misaligned-neighborhood-generator<br>
 **Euris:** https://adinosaur.itch.io/awful-thing<br>
+**So Yeon Kim:** https://soyeonkim.itch.io/vlambeer<br>
 ***
 
 
