@@ -27,7 +27,9 @@ Vlambeer Lab Homework:
 **Nate:** https://nwlsmith.itch.io/vlambeer?secret=hscbOtiPS5ZZGR6jIR7WgcvqYoc<br>
 **Andrew:** https://blankslate.itch.io/procgen<br>
 **Jordan:** https://gyiyg.itch.io/misaligned-neighborhood-generator<br>
+**Euris:** https://adinosaur.itch.io/awful-thing<br>
 ***
+
 
 
 # WEEK 6 - MIDTERM MILESTONE 3, due Monday March 9th, 12pm
