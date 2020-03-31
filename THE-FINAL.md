@@ -2,7 +2,7 @@
 - **Clone!**  Copy *everything* as best as you can. The ideal project will be recognizable as a replica of the original game, with personal twists to make it yours, should you desire to do that.
 - **Everyone is going to have to make at least ONE 3d model and code at least ONE system**.  Individuals who aren't pulling their weight will have their grades docked accordingly.  No dumping all the 'hard work' on one person, and inversely, avoid taking on undue burdens out of stress or obligation.  **Share the load strategically and responsibly.**
 - **A Team Lead** will be determined by the group.  This person will serve as the 'director', point guard, GIT traffic cop, and generally make sure the project stays on track.  
-- Team lead's responsibilities end there.  I'm ultimately the executive producer.
+- Team lead's responsibilities may involve making hard calls in the heat of game dev battle, but I'll still make the hardest calls if need be.  **I'm the exec producer.**
 - **You cannot use any asset ripped from the game.** You must paint every texture, model every object, record every song, etc.
 - **You obviously cannot clone the entire game.** Part of this project is about scoping and planning. How much will you clone? What makes sense to do? 
 - Why are we doing this?
