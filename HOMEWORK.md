@@ -1,3 +1,14 @@
+# WEEK 9 - Due Monday April 6 7pm
+## Post the work you've been assigned this week by your team your individual repo branches.  Friendly Reminder: DON'T PUSH TO MASTER.  I'll be checking each branch. 
+### Reading & Devlog:
+"The Gaming Library That Helped a Neglected Neighborhood Find a New Identity" https://www.vice.com/en_us/article/7x57db/the-gaming-library-that-helped-a-neglected-neighborhood-find-a-new-identity
+
+> 1. Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?
+> 2. If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.
+> 3. How are you feeling about the way this Final work is coming together?  We're in a decidedly extraordinary situation, so feel free to riff here.
+ 
+ 
+__
 # WEEK 8 - Due Monday March 30 7PM
 
 ## Vlambeer Lab - https://github.com/cosmoddd/nyu_vlambeerLab
