@@ -72,3 +72,11 @@ For me, I too want to take similar development challenges in the sense that they
 
 I most look forward to work on specific aspects of the project that I am more proficient at while working with people who are similarly proficient at other aspects of the project and combining those to create something together.
 I most concerned about source control as that was the most difficult thing to figure out when working on past group projects.
+
+Devlog 8: Gaming Library
+
+It's funny how the library is a place where kids go to play video games. I remember when I was in elementary and middle school, I remember going to the public library to play video games. There would always be other kids playing on the computers as well. In high school, when I went to the library to study, I would still see other kids playing games. The library is quite a unique space to give younger kids the opportunity to play on a computer. Besides that, there were not many public gaming conventions or opportunities. For me, my opportunities began in school, where everyone got addicted to playing League of Legends, which was a great for playing with other people.
+
+If I was in charge of a community game dev scene, it would be filled with game jams and LAN parties, welcoming all ages. I would love to have the opportunity to host and do game jams. Playing games in a public space reminds me of the days playing games at the library.
+
+I feel pretty good about the final work. Keep talking and nobody explodes is a modular game which helps in scoping as once the base systems are created, we can take each puzzle one step at a time. We have decided to take an approach of do all of each module ourselves, meaning each module's sfx, model, and programming are done by one person. I feel a bit hesitant on this, particularly the programming part, as I feel my strengths are in the programming and a bit less on the modeling.
