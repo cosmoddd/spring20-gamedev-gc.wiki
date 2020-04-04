@@ -182,4 +182,15 @@ I am looking forward to making a project with more people, so the scope of the p
 
 **Anything about group work that generally gives you concern?**
 
-Yes. Since we will all be working remotely, it is going to be hard to make sure everyone is contributing to the project. I want everyone in the team to contribute while I do not want to be the person that keeps telling everyone to do their work especially in the current situation that everyone is have a difficult time. Also, there will be some git merge errors that I will have to manually resolve eventually. I do not want to do that. I want to spend my time making the game. 
+Yes. Since we will all be working remotely, it is going to be hard to make sure everyone is contributing to the project. I want everyone in the team to contribute while I do not want to be the person that keeps telling everyone to do their work especially in the current situation that everyone is having a difficult time. Also, there will be some git merge errors that I will have to manually resolve eventually. I do not want to do that. I want to spend my time making the game. 
+
+# Devlog 8
+
+**Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?**
+
+
+**If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.**
+
+
+**How are you feeling about the way this Final work is coming together? We're in a decidedly extraordinary situation, so feel free to riff here.**
+
