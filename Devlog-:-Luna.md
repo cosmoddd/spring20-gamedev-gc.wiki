@@ -1,3 +1,15 @@
+
+# **DevLog07 Apr06**
+
+There are some public gaming conventions exist in the community where I'm from. I'm from China and e-sport was really popular in China recently. Sadly that I'm not into e-sport so I'm not familiar with those conventions that relate to it. I don't think that I really belong in any gaming community other than the nyu game center. I'm always a quiet player that only enjoys play games myself or with a few friends.
+
+If I'm in charge of a game club, I would like to have a gaming club with all club members devote to (silly) party multiplayer game. I don't want the group that I'm in charge of to be too serious about something, I prefer a friendly relaxing atmosphere more than anything else for a game club. I will hold online/off-line meetings weekly, which is important cause I don't think a club like that will be strong without a regular weekly meeting.
+For a game dev community, I couldn't think about anything else other than holding up game jam from time to time. In general, since I never join any gaming community, it's hard for me to imagine how should I lead one.
+
+I'm currently feeling good about this final project. Maybe because the game is well-divided into different modules so it's easy for us to divide the work. I think we can make something really cool in the end. 
+
+
+
 # **DevLog06 Mar30**
 
 I really appreciate Glen’s attitude as a boss when he says that "I realized the problem wasn't the team, it was really how I was giving their assignment." To be honest, I’m not a fan of group assignments. I actually have several really great group projects experiences, but I still prefer to work alone more. But listening to Glen talks about how he manages the group and using layering management to break down the problem, I realize that I never work in a group where the groups have a leader that directly tell me what do to, and I start to wonder how would that feel like. Besides, I like layering management he talks about. I think it will help the developer (whether it’s a team or an individual) to be able to focus on one small thing at each time and forget about the scary large problem temporally. So I think that’s something worth trying.
