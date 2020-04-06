@@ -1,3 +1,19 @@
+# Devlog Week 9 (Community):
+### Questions:
+
+1. Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?
+
+Yes - Pax East is held in Boston every year, although to be honest I've never gone. There are several indie game developer groups - some general indie game development groups (Boston Indies), some for Unity users (Boston Unity Group), Unreal users (Boston Unreal Engine Meetup), VR devs (Boston VR) etc, and I've been to some of those. Those are game *development* groups, not playing groups - which I don't tend to be super involved in - but they're great communities. Very helpful and supportive.
+
+2. If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.
+
+I think inclusivity and accessibility would need to be the first priority to make sure it's open to everyone of all ages, genders, backgrounds etc. Although this isn't unique to gamers, there is a large portion of the gaming community that has very little exposure to face-to-face interaction with diversity. They can form a lot of their world-view from their experiences in and around games, so it is important that people are constantly learning and feeling safe.
+
+3. How are you feeling about the way this Final work is coming together? We're in a decidedly extraordinary situation, so feel free to riff here. 
+
+I think it's going fine. I spent my time trying to get the primary function and visuals of the portals to work because that was going to be the most difficult thing to program, so now we can focus on the rest of the game for the rest of the development period. I have plenty of time to work on my coding and I love doing it so I'm not too worried. I need to stop myself from cringing sometimes when I see my teammate's unfinished, uncommented code but this is the first week and there's plenty of time to work on that stuff.
+
+
 # Devlog Week 8 (Dead Space):
 ### Questions:
 
