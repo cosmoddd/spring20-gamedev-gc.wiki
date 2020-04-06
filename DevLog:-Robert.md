@@ -188,9 +188,21 @@ Yes. Since we will all be working remotely, it is going to be hard to make sure 
 
 **Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?**
 
+I am sure public gaming opportunities exist in New York and Shanghai. I do not know much about these. 
+Here are some of my own gaming community.
+I went to a boarding school. Everyone in the boys’ dorm plays games. We used to play a lot of league of legends together. We still do. So there is a league of legends community existing for me. 
+There is a board game group chat where I can sign up to play board games with other people. I found out about this by trying to look for people to play board games with me in Shanghai. 
+I also played LARP. So in the big city of China. LARP is a popular way to hang out with a group of 7-8 friends among young people. In this way, I had some opportunities to play LARP with friends.
+
 
 **If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.**
 
+I would like to have a board game group based upon NYU or just the game center. I do not call it a club because the board games club exists in NYU. They are not ideal for people to play board games. People joined these clubs so they can hangout with people and have that on their resume. Event is held on a fixed date at a fixed location. People going to these events do not know what they are going to play. They are playing games like exploding kitten and uno. 
+It is going to be a platform. It can be a google spreadsheet where the owner of a board game can put up the name of the game, the time of events, the location of the events, the number of players needed and some expectations for player level. The goal of the platforms is to find people to play board games. It emphasizes playing board games instead of socializing with other people. Any students can sign up for the open events. There will be no president or any type of leaders for this platform. There will be moderators who can ban students who keep signing for events but not show up or exhibit bad behaviors during events. 
+
 
 **How are you feeling about the way this Final work is coming together? We're in a decidedly extraordinary situation, so feel free to riff here.**
+
+The final is going fine. A short hike is not a game that has a very complicated system compared to other games with some kind of game state tracking and narrative system. The most complicated system is the main character. I am very confident of Finn’s character controller. He basically has done all basic control except climbing. It is a great start for the game. I am working on the terrain. The terrain tool is very easy to figure out. But I am spending time to get the aesthetic of the terrain right. 
+
 
