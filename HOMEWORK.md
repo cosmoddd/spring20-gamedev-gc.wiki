@@ -1,3 +1,19 @@
+# WEEK 10 - Due Monday April 13 7pm
+## Once again, post the work you've been assigned this week by your team to your individual repo branches.  Friendly Reminder: DON'T PUSH TO MASTER.  I'll be checking each branch. 
+### Reading & Devlog:
+
+1) Considering the state of affairs, how are you feeling about your project right now, a week into it?
+2) What are you working on this week? is there anything you are working on that you don't know how to do yet?
+
+**[Read this article on Microprose's Ill-Fated Darklands](https://www.filfre.net/2019/03/darklands/)**  
+
+SPOILER - Darklands was hugely influential to titles like Baldur's Gate, Pillars of Eternity, Mount & Blade, and a ton of story-generator RPGs that have come out in the recent past. Darklands was from the same publisher (Microprose) that gave us Civilization (1 & 2) and Sid Meier's Pirates!  They shared a lot of the same team and management.
+
+3) Where did Darklands fall apart at the development level?  
+4) If you were in charge of Darklands' development team, what would you cut from its design?   What would you keep?  And why?
+
+__
+
 # WEEK 9 - Due Monday April 6 7pm
 ## Post the work you've been assigned this week by your team your individual repo branches.  Friendly Reminder: DON'T PUSH TO MASTER.  I'll be checking each branch. 
 ### Reading & Devlog:
