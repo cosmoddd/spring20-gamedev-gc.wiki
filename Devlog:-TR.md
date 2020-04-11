@@ -1,4 +1,4 @@
-#Gaming Library Devlog
+# Gaming Library Devlog
 
 The main opportunities for public video gaming in my community were all fighting game related, which I was all for because that's one of my main passions. At my first high school, some friends and I organized Smash Club, since it was right after Smash Bros 4 had come out. We would meet all the time, and that was actually the only time I could play the game since I didn't have a Wii-U. Outside of school there were a bunch of weekly tournaments at several different places all over the county and the surrounding areas, so my friends would travel around a lot to attend. Since I was already coming with a group that I knew really well, I didn't make any super close friends at these events, but they were still fun and welcoming, and I made some nice acquaintances.<br>
 Outside of video games, there were two local card stores near my home (both of them have now moved locations and are farther away) that hosted various Magic: The Gathering events that I would sometimes attend, but I didn't really get into Magic very much until I came to college and met more people who played.<br>
