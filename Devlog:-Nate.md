@@ -1,3 +1,32 @@
+# Devlog Week 10 (Darklands):
+### Questions:
+
+1. Considering the state of affairs, how are you feeling about your project right now, a week into it?
+
+Things have been going pretty well. I've had a lot of time to do research and develop my systems which is really nice. I've focused solely on the portals and making them work and look good, and I've gotten to the point with my focus that I know more or less what I need to do to make them function as they did in the original portal. The problem is I'm not entirely certain the specifics of 'how', and I need to determine which are worth implementing. Picking and choosing is going to be in the game is going to be interesting. 
+
+2. What are you working on this week? Is there anything you are working on that you don't know how to do yet?
+
+I've been working on the functionality and visuals of the portals in code, and I think I can put in one more solid week before I should probably say "okay, they're as done as they're going to be" and work on other stuff. As for what I don't know how to do: Recursive portals. I want you to be able to see into other portals from the PoV of a portal. I've seen some other people do it but I'm not sure if I can. The necessary knowledge of shaders might just be too much for me.
+
+3. Where did Darklands fall apart at the development level?
+
+"All told, it was one heck of a proposition for a company that had never made a CRPG before. Had Stealey been interested enough in CRPGs to realize just how unique the idea was, he might have realized as well how doubtful its commercial prospects were in a market that seemed to have little appetite for any CRPG that didn’t hew more or less slavishly to the Dungeons & Dragons archetype. But Stealey didn’t realize, and so Darklands got the green light in mid-1990. What followed was a tortuous odyssey; it became the most protracted and expensive development project MicroProse had ever funded."
+
+While I think independence, risk-taking, and creativity are essential to making any good game, when you are the head of a studio and people rely upon you to keep the business going so they don't starve, you need to be sure that you aren't wasting so much of their time and money on a project that you haven't put in the time to research if it is viable.
+
+This project sounds an awful lot like Kingdom Come: Deliverance (which I am currently playing). With that game, however, the developers were able to use Kickstarter to crowdfund $1.1 million prior to development, which is not something Microprose could have done at the time.
+
+4. If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
+
+From its design *process*, I would have cut the part about the entire process being improvised - what were they thinking? No design document ?!?!?! D:
+
+Another cut: if your text-based town traversal is taking cues from Colossal Cave Adventure (a game where getting lost is the point) you're making a mistake. Provide directions, make it optional for side-activities, provide an easy way out, or wait until 3d graphics get good enough for you to do it mount-and-blade style.
+
+I also don't like generative narratives... It's funny that I'm enjoying Kingdom Come so much right now when its great great grandfather sounds like a nightmare.
+
+I appreciate uniqueness and attempting new idea. Without games like Darklands, the world of games would be horribly bland. Sometimes games need to be sacrificed on the alter of innovation due to their own flaws so that their innovations can live on.
+
 # Devlog Week 9 (Community):
 ### Questions:
 
