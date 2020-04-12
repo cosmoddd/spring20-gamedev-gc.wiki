@@ -80,3 +80,8 @@ It's funny how the library is a place where kids go to play video games. I remem
 If I was in charge of a community game dev scene, it would be filled with game jams and LAN parties, welcoming all ages. I would love to have the opportunity to host and do game jams. Playing games in a public space reminds me of the days playing games at the library.
 
 I feel pretty good about the final work. Keep talking and nobody explodes is a modular game which helps in scoping as once the base systems are created, we can take each puzzle one step at a time. We have decided to take an approach of do all of each module ourselves, meaning each module's sfx, model, and programming are done by one person. I feel a bit hesitant on this, particularly the programming part, as I feel my strengths are in the programming and a bit less on the modeling.
+
+Devlog 9: Darklands
+
+The finals project is going smoothly. I feel that we are on track to finishing the project even knowing that there will likely be unforeseen obstacles to solve to complete the project. Currently I'm working on procedural generation of the external objects to spawn onto the bomb (batteries, indicators, serial#, etc..). It took some debugging to figure out why some trigger functions weren't working as there are somewhat confusing (OnTriggerEnter requires a rigidbody which is super funky).
+
