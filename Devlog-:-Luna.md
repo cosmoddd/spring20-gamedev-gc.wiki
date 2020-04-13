@@ -1,4 +1,4 @@
-# **DevLog08 Apr13**
+# **DevLog09 Apr13**
 
 After working on the project for a week, I'm feeling okay with it. I currently working on the model of the two module that I in charge of and try to make the raycast and the animation works on the model. 
 
@@ -7,7 +7,7 @@ Talking about the article, I think Darklands fall apart at the beginning. In the
 I'm not a fan of CRPG but reading the introduction of this game at the beginning of the article made me really want to play it. I like the idea of adding the real-time combat. Standing on a player's point of view, I want to see that in this game (without bugs). But if I'm in charge of the development group, I will consider to cut it out to make the scope of the project seems more reasonable. One thing I will do is that I will add a large amount of QA testings in the late stage of the development and I will spend times on debugging as early as possible. I will cut a lot of dialogues and vignettes that is unnecessary. I understand the narrative is important, but without a properly functional gameplay, player may never reach those flavored dialogues. Last but not least, one thing I have to say is that, although I think those are the right things to do,  maybe I will just end up making another ordinary CRPG with what I plan to do with Darklands. What makes it fell apart also makes it worth to be looked back at. After all, it's kind of cool to make something that is full with bold ideas, even it's no working. 
 
 
-# **DevLog07 Apr06**
+# **DevLog08 Apr06**
 
 There are some public gaming conventions exist in the community where I'm from. I'm from China and e-sport was really popular in China recently. Sadly that I'm not into e-sport so I'm not familiar with those conventions that relate to it. I don't think that I really belong in any gaming community other than the nyu game center. I'm always a quiet player that only enjoys play games myself or with a few friends.
 
@@ -18,7 +18,7 @@ I'm currently feeling good about this final project. Maybe because the game is w
 
 
 
-# **DevLog06 Mar30**
+# **DevLog07 Mar30**
 
 I really appreciate Glen’s attitude as a boss when he says that "I realized the problem wasn't the team, it was really how I was giving their assignment." To be honest, I’m not a fan of group assignments. I actually have several really great group projects experiences, but I still prefer to work alone more. But listening to Glen talks about how he manages the group and using layering management to break down the problem, I realize that I never work in a group where the groups have a leader that directly tell me what do to, and I start to wonder how would that feel like. Besides, I like layering management he talks about. I think it will help the developer (whether it’s a team or an individual) to be able to focus on one small thing at each time and forget about the scary large problem temporally. So I think that’s something worth trying.
 
