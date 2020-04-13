@@ -206,3 +206,13 @@ It is going to be a platform. It can be a google spreadsheet where the owner of 
 The final is going fine. A short hike is not a game that has a very complicated system compared to other games with some kind of game state tracking and narrative system. The most complicated system is the main character. I am very confident of Finn’s character controller. He basically has done all basic control except climbing. It is a great start for the game. I am working on the terrain. The terrain tool is very easy to figure out. But I am spending time to get the aesthetic of the terrain right. 
 
 
+1. Considering the state of affairs, how are you feeling about your project right now, a week into it?
+Yes, I felt confident about our progress. Going to the second week of development, more and more of our progress will be based on each other’s systems and assets. I hope we can maintain the good progress we have currently. 
+2. What are you working on this week? is there anything you are working on that you don't know how to do yet?
+I am working on adding more particle effects(the footstep, and the trail when gliding), figuring out the toon shader for the characters and in-game objects, and the triplanar shader to automatically map the terrain. 
+ 
+3. Where did Darklands fall apart at the development level?
+I believed it fell apart as they chose to make a story generator RPG with the fact they have little experience with developing a CRPG. Also, a lot of modern story generator RPG releases with a lot of  bugs, but the developers of these games are able to send patches and players can download the patches using the internet. The developers of Darklands also send out a lot of patches after release, but not many players can access the new patches since they do not have the internet. In the end, even the game was updated to a playable status. It remained a broken game for most players. 
+ 
+4.  If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
+Darklands’ developer team should already have dealt with content cutting. I believe every system they have with the game is there not because it adds more content. It is because if they remove the system, the game can no longer function. I will keep everything so the game won't break. If I am in charge of the development team, I will persuade them to make a small CRPG, since they had no experience working on CRPG before. 
