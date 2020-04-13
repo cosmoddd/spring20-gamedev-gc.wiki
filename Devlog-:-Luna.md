@@ -1,3 +1,11 @@
+# **DevLog08 Apr13**
+
+After working on the project for a week, I'm feeling okay with it. I currently working on the model of the two module that I in charge of and try to make the raycast and the animation works on the model. 
+
+Talking about the article, I think Darklands fall apart at the beginning. In the article, it says that Arnold Hendrick consider himself as a terrible leader back then. It mentioned that for a long time, the head programmer thought he was doing a different genre game and had to change the code later to match what the group really want. The article mentioned that the biggest problem with the game is the large amount of bugs in it. And the group had to patch on the risky code base that made the process of debugging even harder. The code base is risky because things was misunderstood at the the very beginning. That should not happened on a game with such a big development group. 
+
+I'm not a fan of CRPG but reading the introduction of this game at the beginning of the article made me really want to play it. I like the idea of adding the real-time combat. Standing on a player's point of view, I want to see that in this game (without bugs). But if I'm in charge of the development group, I will consider to cut it out to make the scope of the project seems more reasonable. One thing I will do is that I will add a large amount of QA testings in the late stage of the development and I will spend times on debugging as early as possible. I will cut a lot of dialogues and vignettes that is unnecessary. I understand the narrative is important, but without a properly functional gameplay, player may never reach those flavored dialogues. Last but not least, one thing I have to say is that, although I think those are the right things to do,  maybe I will just end up making another ordinary CRPG with what I plan to do with Darklands. What makes it fell apart also makes it worth to be looked back at. After all, it's kind of cool to make something that is full with bold ideas, even it's no working. 
+
 
 # **DevLog07 Apr06**
 
