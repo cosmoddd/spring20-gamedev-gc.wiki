@@ -4,6 +4,8 @@ The main opportunities for public video gaming in my community were all fighting
 Outside of video games, there were two local card stores near my home (both of them have now moved locations and are farther away) that hosted various Magic: The Gathering events that I would sometimes attend, but I didn't really get into Magic very much until I came to college and met more people who played.<br>
 I think I'd much sooner run a gaming club than any sort of public game dev scene, because the former is so much less of a commitment for the other members, and I wouldn't want to scare any of them away by asking them to do anything too labor/time intensive. I think I'd just want to get people together who like a certain kind of game, and then expose them to specific games from that genre or family that they might not have heard of before, then afterward if any of them want to stick around, we could have a nice round-table design discussion about the game we all just played.<br>
 The final seems to be going pretty well right now, despite my situation. I've been able to do a lot of modeling and I think I've designed a nice first draft of our puzzle! I haven't done very much audio stuff because that's supposed to come later, but I'm extremely excited about that.
+<br>
+_**Awesome - keep up the great work!**_
 
 <br>
 
