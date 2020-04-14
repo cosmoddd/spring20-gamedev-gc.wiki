@@ -10,7 +10,7 @@
 	- art education involves copying / studying masterpieces
 	- reverse-engineering is very common in the game industry
 
-### FINAL DUE DATE: TBD
+### FINAL DUE DATE: MONDAY MAY 11TH 7PM
 
 ### PART A: setup group collaboration systems (in-class)
 1. make a group channel in Slack, invite everyone + me and Rachel
