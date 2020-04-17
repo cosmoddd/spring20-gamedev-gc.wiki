@@ -1,3 +1,14 @@
+# WEEK 11 - Due Monday April 20 7pm
+## PLAYABLE PROTOTYPES! 🗡️ 
+### Reading & Devlog:
+
+## INDIE GAME DEV: DEATH LOOPS
+https://www.derekyu.com/makegames/deathloops.html  
+
+> 1) Upon reflection, have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?  
+> 2) Assuming the financials were relatively stable, would you rather commit to working on a long-term project (Cuphead, The Witness)?  Or working on smaller, tighter release schedules, a la, the early Marios?  No wrong answers, just riff!
+
+
 # WEEK 10 - Due Monday April 13 7pm
 ## Once again, post the work you've been assigned this week by your team to your individual repo branches.  Friendly Reminder: DON'T PUSH TO MASTER.  I'll be checking each branch. 
 ### Reading & Devlog:
