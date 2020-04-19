@@ -1,3 +1,16 @@
+# Devlog Week 11 (Death Loops):
+### Questions:
+
+1. Upon reflection, have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?
+
+Yes, definitely. I always have the bad habit of trying to reinvent the wheel. Unity is such a powerful tool because it supports so many different tools that let you do things quickly (ie, building levels, making UI, pathfinding, movement etc.). It is hard to judge which tools it is worth it to pick up, learn, and figure out how to apply to my projects than it is to just make something new on my own, that I already know how to use. An example of this is animations. For simple movement, scaling, or rotation animations I would always make a coroutine that Lerped or Slerped or SmoothStepped my objects. I would try to make the code replicatable so I could use it for many different objects but after a while this turns out to be a lot of code. In INK, all of my menus, scene transitions, and fixed camera movements used Lerps to fade in and out, when in reality it would have made a lot more sense to use Animations from the beginning. I ran into problems with conflicting coroutines, so in an effort to simplify things, I ended up converting everything to animations the week before the project was due, and the animations were faster and smoother, but it still took time. I should have used the unfamiliar tool to begin with, and I lost time because I didn't. On the other hand, recently with Shader Graph I've been running into difficulties. Shader Graph is quickly catching up to the shader tool I'm most comfortable with (Amplify), so it makes the most sense to learn it and use it (also I was required to). But I spent such a long time trying to figure out how to make it do what I wanted that I lost a lot of time.
+
+The stuff in the reading about saving polish until the end of a project is really good point. I always over-polish while I'm working and it leads me to spend too much time on certain things without knowing when is a good time to stop and move on.
+
+2. Assuming the financials were relatively stable, would you rather commit to working on a long-term project (Cuphead, The Witness)? Or working on smaller, tighter release schedules, a la, the early Marios? No wrong answers, just riff!
+
+I find that with long-term projects it is easy to get lost in the massive amount of interconnected code that piles up over time. I've never been able to work on a project that was longer than 1 month, so I really don't know if I prefer long-term stuff, but I think it would be super interesting to spend a long time taking the time to plan out a really deep project. If I am spending that much time on a project, I would want to make sure I would be happy working on it for that time, so spending a long time designing would be interesting.
+
 # Devlog Week 10 (Darklands):
 ### Questions:
 
