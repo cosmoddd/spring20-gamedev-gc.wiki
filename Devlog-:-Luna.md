@@ -1,3 +1,10 @@
+# **DevLog10 Week 11 Apr20**
+
+I think I had almost felled into both of the death-loops that are mentioned in the article. For the loop of restarting, I remember when I made the midterm project for this class, there are so many times that I want to delete everything and just make all over again (Quote from my own design brief  “I know I can do it better for 100 percent next time” ).  But I didn’t since I didn’t have time for it. For the loop of polishing, that just sounds really like something I would do if I have endless time on a project. I had fallen into this loop so many times on things other than game design.  Luckily until now, all game projects I did had a clear deadline that forbid me from keep polishing. So as I said, I almost fell, but unavoidable deadlines saved me every time.
+
+If the financial situation is stable, I will definitely want to commit to working on a long-term project rather than a short-term one. First and the most important reason, I want to know how it feels like to devote to a single game for 3 or 5 years (or even longer) since I never did. Also, I know that my ideas & passions on things I like don’t change much for a long time, so I don’t worry about getting tried of a project after working a long time on it. 
+
+
 # **DevLog09 Week 10 Apr13**
 
 After working on the project for a week, I'm feeling okay with it. I currently working on the model of the two module that I in charge of and try to make the raycast and the animation works on the model. 
