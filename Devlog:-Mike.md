@@ -89,3 +89,16 @@ Darklands failed at the development level by going for a improvised/freelance ap
 
 And so, if I had my say, I would have just cut the project once it was clear it was doomed the fail (of course this is hindsight bias). If the project had to go on, I would scrap all the world building and procedural/character generation, quest chain. Then begin with the combat/fighting system as it was one of the first games that had a real-time combat system where you could pause and make commands. Make it complex but not overly complicated, something understandable and try to find the 'fun' in this system before considering adding the world and quest elements. 
 
+Devlog 10: Death Loops
+
+I think this question of long term or short term project hinges on the assumption that I am already financially stable. If this is the case, I feel this often then pushes people to do more long-term (or experimental/personal) projects (as money is not as big of a deal). But I feel that does make things tricky, because money is a big factor in game development for me at least. I see money in most cases as a good benchmark (not always) for good a game can be (if your goal is to create a well designed/fun game. A "bad" game can make a lot of money (but is less likely), but in general I personally feel a "fun" game will more often than not make money. 
+
+Going on a bit of a tangent there, but I think even if money is not a factor, I would still lean towards smaller, tighter release. I feel this allows for more throws at the dart board for something to land compared to taking time to throw only a few. I feel this compounded by the fact that many games get released extremely early on steam and go through the early release process. For me personally, I just want to try and make a lot of interesting or compelling games instead of a perfect masterpiece. I'm probably also largely influenced by my childhood upbringing of playing browser/Flash games that
+were not masterpieces but were small projects that really explored an interesting concept.
+
+I feel creating a lot of small projects would improve my designs skills faster and increase the chances that one of the projects will stick and do well and maybe then I will spend more time to improve it. I also feel that allows me
+to explore more unconventional ideas and be more okay with failure and acknowledging that many of these small projects will be failures, but that's kind of how creativity works, most ideas will probably suck, but the only way to find something good is exploring each idea to a certain point. I think this is where Derek's articles come, which is to
+"look beyond this game" and "My advice is to abandon the goal of making an objectively great game. Instead, focus on making the best game you can at the time and find joy in your personal growth"
+
+I feel some of Game Center projects I have definitely fallen in the trap of focusing on polish instead of actually improving on the core of the game. It's much easier to spend time feeling good about improving the polish compared to the nitty-gritty challenge of improving the design of a game.
+
