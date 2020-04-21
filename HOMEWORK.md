@@ -4,6 +4,7 @@ Post them here...
 
 **Portal:** https://nwlsmith.itch.io/portal-15<br>
 **A Short Hike:** https://robertchen.itch.io/a-short-hikewip<br>
+**Keep Talking and Nobody Explodes:** https://goblinrags.itch.io/keep-talking-and-nobody-explodes-prototype (Password: talking)<br>
   
 ### Reading & Devlog:
 
