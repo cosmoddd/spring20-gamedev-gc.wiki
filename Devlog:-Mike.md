@@ -115,3 +115,12 @@ There are of course counter-examples, Return of the Obra Dinn comes to mind as a
 
 I feel some of Game Center projects I have definitely fallen in the trap of focusing on polish instead of actually improving on the core of the game. It's much easier to spend time feeling good about improving the polish compared to the nitty-gritty challenge of improving the design of a game.
 
+
+Devlog 11: Super Mario Bros 3
+
+1.  The most surprising and funniest inspiration had to have been the inspiration between the Boos which were inspired by Takashi Tezuka's wife. No one would have imagined the behavior of the Boos was inspired by such, but after learning about where the inspiration came from, I can see the connection.
+
+2. I think the market got much more difficult. Having an established/pre-existing audience and name brand is that much more important. At the same time, it got easier in the sense that any person with a good idea and good design has a chance (albeit small) to create something successful. This is due to the proliferation of game engine software-Unity, Gamemaker,etc. However this then leads to much more competition and over saturation of the market. In the end, I think that's a good thing, more people given the tools to make games leads to more competition, dev communities, more unique ideas, and better games.
+
+3. I enjoyed Nintendo's marketing, there was a clear and smart intent behind some of their decisions. Notably, they knew that Super Mario Bros 2 was a difficult game compared to the first one, and so they marketed the game as a game that was for the best/good Mario Bros players. I feel marketing today has changed significantly for big name brands. I feel a big change has been the integration by bigger game studios of Twitch/Youtube to their marketing. Keys are given out to big streamers/youtubers, and streams are hosted on the release/patches/tournaments of big games. A prime example is Valorant, which exploded in popularity as a big event was hosted for the beta release.
+
