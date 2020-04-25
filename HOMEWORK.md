@@ -1,3 +1,13 @@
+# WEEK 12 - Due Monday April 27 7pm
+**Last devlog homework of the class!**  Due Monday  Apr. 27th at 7Pm  https://www.youtube.com/watch?v=MxT6IwUtLSU
+VIDEO: The Story of Super Mario  Bros. 3.  Watch as much of this as you want (first half relevant to the class, back half just a crazy pop culture time capsule).
+I recommend playback speed 1.5x to save time), but be sure to answer the questions below:
+> 1) Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you? 
+  
+> 2) There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...).  You think the winds of the market are any easier today?  Or more difficult? 
+  
+> 3) (BONUS) What do you think of Nintendo's marketing during this era?  How's it different from marketing games of today?
+
 # WEEK 11 - Due Monday April 20 7pm
 ## PLAYABLE PROTOTYPES! 🗡️ 
 Post them here...
