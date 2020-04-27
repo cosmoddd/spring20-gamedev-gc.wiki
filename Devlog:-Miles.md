@@ -1,5 +1,10 @@
 :rat: You've reached Miles' devlog page. Please whisper all requests to The Rats. :rat:
 ***
+### Devlog #11: Mario 3: Electric Beagalee <br>
+Probably the inspiration that was the most surprising to me was the fact that Disneyworld was the inspiration for the world map with distinct areas. That's always felt like such a staple of gaming that hearing that it was derived from Disneyworld is surprising, but it does make sense.
+
+I think the market today is easier for Nintendo, but harder for most people. In that era, Nintendo was in direct competition with Sega and other console makers, and their staple IPs had only just started, if they even existed yet. In the modern games market, Nintendo has kind of separated themselves from the PC market, Microsoft, and Sony. Their IPs are so famous that I'm sure if they announced there was a new Mario game, and showed nothing from it (no promotional art, no gameplay footage, etc.), preorders would still do well as there are so many loyal fans. For a developer starting a new IP, or making a sequel to a one off game, the market is much more rough now than it was back then. There are so many games being released all the time. If the game is for PC, your marketing better be good, because otherwise it will get lost among the other games in Steam's new games tab. If the game is on a console, you need to try and get some promotion from the console brand's media channels, such as posting your trailer on their youtube channel or tweeting about your game. That's how I see it anyway.
+***
 ### Devlog #10: DEATH Lööps <br>
 I haven't really found myself falling into any death loops so far at the game center, really because there is a deadline that I need to submit something by. I tend to get very perfectionist about things, especially things I am making by myself and I can easily see myself falling into the polishing loop if the deadlines did not exist. For example, I would have probably spend FOREVER cleaning up my midterm, making the movement feel just right, tuning the music volume, the lighting, the NPC sprites, if I had no deadline to meet.
 
