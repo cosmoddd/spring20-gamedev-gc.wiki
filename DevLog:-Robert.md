@@ -237,10 +237,10 @@ I prefer smaller titles. Cuphead, The witness and stardew valley all sounds pain
 
 # Devlog 11
 
-**1. Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?  **
+**1. Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?**
 
 I think since more games nowadays evolve from games made previously. So there are usually more iterations than inspiration during the process of game making K believe. The one inspiration I really like recently is the developers of Disco Elysium are inspired by the ideology conflict in eastern Europe to make a game have mechanics and narrative about ideologies. 
 
-**2. There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...).  You think the winds of the market are any easier today?  Or more difficult?  **
+**2. There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...).  You think the winds of the market are any easier today?  Or more difficult?**
 
 I think marketing is definitely easier today even with more and more competitions. I think the technology is advanced enough for people to develop games for different platforms easily. The market is also growing as more and more people are willing to play and pay for games. The internet also helps with the advertising of the game, as you can advertise more toward your target audience. 
