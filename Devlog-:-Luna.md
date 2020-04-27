@@ -1,3 +1,13 @@
+# **DevLog11 Week 12 Apr27**
+I think people can get inspiration from all kinds of places. In the documentary, it mentions that some the enemy, like the little ghost and the chain dog, was inspired by people in the real-life and story happened around them, which I can connect to. I guess most of my inspirations are from peoples around me. I remembered putting my friends and their stories in high school in a game made in freshmen year. I’m also easily inspired by social events: My midterm project was partially inspired by the real-life story of one of my favorite Chinese writers, who wrote out her experience of being sexually assaulted by her teacher when she was 10 and proceed suicided of she published the story in 2017. Compare to traditional stories, old tales of works, I guess I get more inspirations from real social events happened nowadays.
+
+I think the market force is still here nowadays. I don’t consider that as a bad thing, we all grow through competitions. The technically limit is also still there, but that it may be too early for me to talk about since that limit is way above me now. I think it definitely easier for people us an indie developer to enter the market nowadays. But for those at the top, it always going to difficult.
+
+I don’t know much about Nintendo’s marketing history. But attract people by publishing old successful titles on a new console sounds like Nintendo Switch’s marketing strategy for me. So maybe it didn’t change much.
+
+* Can’t believe this one is the last DevLog… time goes fast...
+
+
 # **DevLog10 Week 11 Apr20**
 
 I think I had almost felled into both of the death-loops that are mentioned in the article. For the loop of restarting, I remember when I made the midterm project for this class, there are so many times that I want to delete everything and just make all over again (Quote from my own design brief  “I know I can do it better for 100 percent next time” ).  But I didn’t since I didn’t have time for it. For the loop of polishing, that just sounds really like something I would do if I have endless time on a project. I had fallen into this loop so many times on things other than game design.  Luckily until now, all game projects I did had a clear deadline that forbid me from keep polishing. So as I said, I almost fell, but unavoidable deadlines saved me every time.
