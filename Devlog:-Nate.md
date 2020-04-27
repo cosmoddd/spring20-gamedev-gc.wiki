@@ -1,6 +1,17 @@
 # Devlog Week 12 (Mario):
 ### Questions:
 
+1. Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?
+
+The Disney one was interesting. Mario is the Mickey Mouse of video games, so seeking inspiration from Disney makes sense.
+
+2. There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...).  You think the winds of the market are any easier today?  Or more difficult? 
+
+The winds of the market I think are definitely more difficult. On the one hand, games back then were extremely hard to program (assembly makes my eyes bleed), but that meant that there was less competition. These days, the market for game consumers is definitely bigger, but now game development is so accessible to everyone that the competition is astronomically higher. Especially on platforms like Steam, it's very difficult to be seen. It's not easy to be an indie dev :/. On the bright side, game dev work is easier now that we don't need to write code in assembly.
+
+3. (BONUS) What do you think of Nintendo's marketing during this era?  How's it different from marketing games of today?
+
+The Wizard... just... wow... I love the blatant product placement "Oh my gosh! he has a Power Glove™!" Movies these days are definitely a great way of selling merchandise, but they usually don't just outright say the name of the product.
 
 
 # Devlog Week 11 (Death Loops):
