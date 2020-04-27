@@ -93,7 +93,6 @@ _The good thing is, while its tempting to leave the heavy feature lifting to peo
 4. I don’t fundamentally disagree with the concept of eschewing a core plot in favor of representing as robust a simulation of a fictional world as possible, but having a more linear progression might’ve reigned in the production and created a clearer focus and goal for the team to strive for (and to appeal more to the sensibilities of the time). If the world is the most important aspect of the game, a guided tour might’ve been more effective in communicating that place than a series of randomly generated quests.
 
 **Devlog 10: Death Loops & Dev Cycles**
-Death Loops
 
 1. The projects I’ve had at the Game Center haven’t allowed me the luxury of restarting or spending a significant amount of time on polish, so I’m generally more concerned with producing something vaguely evocative of my original concept when it comes to class assignments. Death loops have been very present in my personal work, however. I never seem to trust myself to stick with an idea in its current form, so they’ve been written and rewritten and set aside as I decide it’ll be better to truly commit once I become “more experienced,” whatever vague requirements that entails. Of course, the truth is that I’ll never reach that mythical caliber without dedicating myself to a concept and seeing it through to the end, and I’ve been learning to overcome my apprehension. It’s helpful to realize that my ideas aren’t above me, I’ve just gotta do my best with what I know and learn along the way.
 
