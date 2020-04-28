@@ -38,3 +38,12 @@ In this thread Annaberu posted her work on winter survivor and Michael Scott. Th
 
 
 
+#  **Week 12 Super Mario Bro 3**
+1.Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?
+I was surprised about the similarity between Disney land and the main map of Mario 3. I never notice that but it sounds reasonable. 
+
+2.There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...). You think the winds of the market are any easier today? Or more difficult?
+I think there are definitely more choices and better technology for the game designers to create games, but the winds of the market are never easier. As technology developed, the requirement of players also became higher. It is not that hard to clone Mario 3 today with current engine and technology, but it is very difficult to create a game today that has the same popularity as Mario 3 back in the 80s.
+
+
+
