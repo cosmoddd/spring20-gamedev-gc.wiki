@@ -24,7 +24,7 @@ To be honest, my mind is not that strong to work on a long-term project unless i
 
 **<Week 10: Darklands>**
 
-*I skipped the first two questions as it is now week 12. However, thanks to my teammates' support, I feel pretty okay about the current process.*
+*I skipped the first two questions as it is week 11~12 now. However, thanks to my teammates' support, I feel pretty okay about the current process.*
 
 1.Where did Darklands fall apart at the development level?
 
