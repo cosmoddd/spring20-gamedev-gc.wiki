@@ -1,4 +1,4 @@
-<Week 12: The Story of Super Mario Bro 3>
+**<Week 12: The Story of Super Mario Bro 3>**
 
 1. Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?
 
@@ -11,7 +11,7 @@ In my opinion, it is hard to compare the difficulties of separate eras since the
 
 -------------------------------------------
 
-<Week 11: Death-loops> 
+**<Week 11: Death-loops>**
 1. Upon reflection, have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?
 
 It is (kinda) uncertain to say that I've experienced the death-loops for most of the game makings at Game Center because even I am not sure about it, but if I have to say, yes, most of my games make me involved with it.
@@ -22,9 +22,9 @@ To be honest, my mind is not that strong to work on a long-term project unless i
 
 ------------------------------------------
 
-<Week 10: Darklands>
+**<Week 10: Darklands>**
 
-**I skipped the first two questions as it is now week 12. However, thanks to my teammates' support, I feel pretty okay about the current process. 
+*I skipped the first two questions as it is now week 12. However, thanks to my teammates' support, I feel pretty okay about the current process.*
 
 1.Where did Darklands fall apart at the development level?
 
