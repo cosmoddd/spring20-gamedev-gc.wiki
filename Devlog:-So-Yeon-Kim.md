@@ -1,4 +1,4 @@
-Week 12 (The Story of Super Mario Bro 3)
+<Week 12: The Story of Super Mario Bro 3>
 
 1. Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?
 
