@@ -22,6 +22,18 @@ To be honest, my mind is not that strong to work on a long-term project unless i
 
 ------------------------------------------
 
+<Week 10: Darklands>
+**I skipped the first two questions as it is now week 12. However, thanks to my teammates' support, I feel pretty okay about the current process. 
+
+1.Where did Darklands fall apart at the development level?
+
+The game started to fall apart when the miscommunication happened -- or from the beginning. As the article mentioned, the team's understanding of the game was different from person to person. And these unmatching ideas caused the non-unified result of game features even though they should be linked 'together.'
+
+2. If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
+
+Big dreams are significant. However, finding ways to accomplish those is more critical. As developers, we sometimes need to negotiate our ambition with reality. Without this process, the game cannot have a solid castle but just a massive infrastructure covered with nothing. We need to figure out how to realize our imagination inside the game in a 'possible' method. Cutting off the extra part of the vision and plans are thus needed to finish the game with good quality. 
+
+-----------------------------------
 
 Week 1: The Door Problem
 
