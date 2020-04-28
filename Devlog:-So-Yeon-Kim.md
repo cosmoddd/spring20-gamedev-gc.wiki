@@ -36,7 +36,7 @@ Big dreams are significant. However, finding ways to accomplish those is more cr
 
 -----------------------------------
 
-<Week 9: Game Community>
+**<Week 9: Game Community>**
  
 Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?
 It is pretty easy to find a game community here in Korea, especially if you are looking for the pc game community. Games are a huge trend among teenagers. Most of the (male) students play online FPS or PVP, such as Overwatch or League. Some of them even play those to avoid being called ‘nerd’ (I am not lying).  For evidence, the ‘PC-Bang’ industry in Korea is pretty developed. You can see PC-Bangs wherever you go and can access them to play a game.
