@@ -1,3 +1,18 @@
+Week 12 (The Story of Super Mario Bro 3)
+
+1. Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?
+
+I am not sure if it should be regarded as an inspiration, but I enjoyed the interview of the animal crossing developer. He mentioned that the fundamental ideas came from his personal need for a game that contains a relaxed-mood and could be playable by any age. It is impressive that he broke out of the game notions (of action) and made a game that asks the user only to relax.
+
+2. There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...). You think the winds of the market are any easier today? Or more difficult?
+
+In my opinion, it is hard to compare the difficulties of separate eras since they eventually tend to share a similar phenomenon. The game companies have always tried to develop a new technique that can catch the public’s eyes to win among the fierce market competition, or they attempt to overcome the existing limitations to give another level of satisfaction to the field and users. Thus I guess the wind still blows the same, but just in a different form. 
+
+
+-------------------------------------------
+
+
+
 Week 8 (Dead Space & Final Project)
 
  
