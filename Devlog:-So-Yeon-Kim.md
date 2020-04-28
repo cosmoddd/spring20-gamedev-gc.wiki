@@ -11,6 +11,17 @@ In my opinion, it is hard to compare the difficulties of separate eras since the
 
 -------------------------------------------
 
+<Week 11: Death-loops> 
+1. Upon reflection, have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?
+
+It is (kinda) uncertain to say that I've experienced the death-loops for most of the game makings at Game Center because even I am not sure about it, but if I have to say, yes, most of my games make me involved with it.
+
+2. Assuming the financials were relatively stable, would you rather commit to working on a long-term project (Cuphead, The Witness)? Or working on smaller, tighter release schedules, a la, the early Marios? No wrong answers, just riff!
+
+To be honest, my mind is not that strong to work on a long-term project unless it is a team-based work. (Even though I know that I need to overcome this,) I personally feel huge nervousness whenever I make something, but there seems to be no return. And as the project moves on without any earnings, I soon lose interest in creating the plan. Creating a smaller project is a better choice for me, not only because of that. I like to make a short story or puzzles that need no details as much as the long games do. 
+
+------------------------------------------
+
 
 Week 1: The Door Problem
 
