@@ -12,32 +12,6 @@ In my opinion, it is hard to compare the difficulties of separate eras since the
 -------------------------------------------
 
 
-
-Week 8 (Dead Space & Final Project)
-
- 
-1. How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?
-
-As one comment ("13:02 … I'm sure at least 90% of the people in this comment section can point to a boss they've had that had no concept of this sentence") in this video points out, I was impressed by his insight for a group-based work. Not limited to a game, in every project the first step is crucial. It is the same even when you do not know what to start with. Making 'something' will open a new gate to create other imaginations. His words come to my mind since I wasted a lot of time just staring at the monitor, thinking I have nothing that I can do. If I tried anything I could at that point, I guess my work could have much-polished quality.
-Also, besides the topic, I liked how he put the importance on the sound design for the game. It reminded me of your lecture about the importance of sound and somehow motivated me to consider better sound work in my next project.
-
-
-2. Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.
-
-(I know it is kind of off to talk about the group project when I have to talk about the dev challenge, but…) I always preferred to work by myself unless I was forced to. Matching the opinion with other people felt like a hardship for me. However, if I work under a boss like Glen, I think I would enjoy the group project.
-
-
-3. Group work is next. What are you looking forward to in terms of working with a group for this next project?
-
-To be honest with myself, I never tried group work to make a digital game. I guess this project will be a chance for me to learn how to communicate with group members. Especially that we are in a situation where we cannot 'physically' meet, this chance will definitely teach me a shortcut to solve a problem and seek an agreement among people with different ideas.
-
-
-4. Anything about group work that generally gives you concern?
-
-My concern is the exact same as what I look forward to and expect to achieve from the process. As I never tried to work with other people, I am concerned about how I am going to communicate with them. Also, I can sense the lack of (coding) ability compared to other people, which might not let me help the team as much as I wish. 
-
-
----------
 Week 1: The Door Problem
 
 I also experienced some tricky situations whenever people asked me what game design(er) exactly is. For me, game design has always been everything. We start from the blank, create the story for it, decorate it with various designs, input selections, animate objects, and give life to our imagination ...we just create the entire world.
@@ -137,3 +111,31 @@ After last Friday, when I finished building the primary system for treasure hunt
 However, I still have a fear of some ‘game-able’ features in my game. Everything is too simple and basic, thus forming a boring mood. I am thinking of shifting the overall atmosphere of my game from aesthetic to realistic. I will accomplish by changing the items in my game.
 
 _No need to throw out what's working.. since much of the content isn't implemented yet, I'm curious to know what you were thinking before vs now._
+
+---------------------------
+
+Week 8 (Dead Space & Final Project)
+
+ 
+1. How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?
+
+As one comment ("13:02 … I'm sure at least 90% of the people in this comment section can point to a boss they've had that had no concept of this sentence") in this video points out, I was impressed by his insight for a group-based work. Not limited to a game, in every project the first step is crucial. It is the same even when you do not know what to start with. Making 'something' will open a new gate to create other imaginations. His words come to my mind since I wasted a lot of time just staring at the monitor, thinking I have nothing that I can do. If I tried anything I could at that point, I guess my work could have much-polished quality.
+Also, besides the topic, I liked how he put the importance on the sound design for the game. It reminded me of your lecture about the importance of sound and somehow motivated me to consider better sound work in my next project.
+
+
+2. Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.
+
+(I know it is kind of off to talk about the group project when I have to talk about the dev challenge, but…) I always preferred to work by myself unless I was forced to. Matching the opinion with other people felt like a hardship for me. However, if I work under a boss like Glen, I think I would enjoy the group project.
+
+
+3. Group work is next. What are you looking forward to in terms of working with a group for this next project?
+
+To be honest with myself, I never tried group work to make a digital game. I guess this project will be a chance for me to learn how to communicate with group members. Especially that we are in a situation where we cannot 'physically' meet, this chance will definitely teach me a shortcut to solve a problem and seek an agreement among people with different ideas.
+
+
+4. Anything about group work that generally gives you concern?
+
+My concern is the exact same as what I look forward to and expect to achieve from the process. As I never tried to work with other people, I am concerned about how I am going to communicate with them. Also, I can sense the lack of (coding) ability compared to other people, which might not let me help the team as much as I wish. 
+
+
+---------
