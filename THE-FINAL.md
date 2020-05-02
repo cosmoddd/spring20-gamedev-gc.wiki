@@ -1,3 +1,4 @@
+MONDAY 5/4  9PM
 ## FINAL PROJECT: clone part of a famous 3D game
 - **Clone!**  Copy *everything* as best as you can. The ideal project will be recognizable as a replica of the original game, with personal twists to make it yours, should you desire to do that.
 - **Everyone is going to have to make at least ONE 3d model and code at least ONE system**.  Individuals who aren't pulling their weight will have their grades docked accordingly.  No dumping all the 'hard work' on one person, and inversely, avoid taking on undue burdens out of stress or obligation.  **Share the load strategically and responsibly.**
@@ -24,7 +25,7 @@
      - how should you scope this project?
 3. discuss: the scope of your project (which levels to clone? which mechanics to clone? what systems? what is doable in the next 5 weeks?)
 
-## PART C FINAL PROJECT DELIVERABLES, DUE DATE: ???
+## PART C FINAL PROJECT DELIVERABLES, DUE DATE: MONDAY 5/4  9PM
 
 ### 1. itch.io page (1 per group)
 - webgl build or standalone download
