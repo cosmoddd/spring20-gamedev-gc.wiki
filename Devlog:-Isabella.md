@@ -80,6 +80,10 @@ Personally speaking, I'm more interested in long-term game projects. I understan
 
 **Devlog 12: The Story of Super Mario Bros. 3**
 
-**·Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?**
+**1. Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?**
 
-Just saying as an aside, "The Story of Super Mario Bros. 3" is a quite fun video to watch! I really enjoyed learning about early Nintendo team's development story and those hidden Easter eggs of Super Mario Bros. 3. One fun fact that I'm impressed by is Miyamoto's generous action of taking his whole dev team for an US trip. The video mentioned the various fancy worlds in Mario Bros. 3 was highly inspired by Disneyland's divisions of theme parks, which is really surprising. 
+Just saying as an aside, "The Story of Super Mario Bros. 3" is a quite fun video to watch! I really enjoyed learning about early Nintendo team's development story and those hidden Easter eggs of Super Mario Bros. 3. One fun fact that I'm impressed by is Miyamoto's generous action of taking his whole dev team for an US trip. The video mentioned the various fancy worlds in Mario Bros. 3 was highly inspired by Disneyland's divisions of theme parks, which is really surprising.
+
+**2. There were a lot of wild market forces working for and against the game. You think the winds of the market are any easier today? Or more difficult?** 
+
+I have to admit that I don't have much understandings of the game market competition, but I believe the winds of the markets are becoming more and more difficult these days, because now there're countless good game manufacturers and indie workshops exist. 
