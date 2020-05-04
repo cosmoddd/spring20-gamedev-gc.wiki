@@ -81,4 +81,5 @@ Personally speaking, I'm more interested in long-term game projects. I understan
 **Devlog 12: The Story of Super Mario Bros. 3**
 
 **Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?**
+
 Just saying as an aside, "The Story of Super Mario Bros. 3" is a quite fun video to watch! I really enjoyed learning about early Nintendo team's development story and those hidden Easter eggs of Super Mario Bros. 3. One fun fact that I'm impressed by is Miyamoto's generous action of taking his whole dev team for an US trip. The video mentioned the various fancy worlds in Mario Bros. 3 was highly inspired by Disneyland's divisions of theme parks, which is really surprising. 
