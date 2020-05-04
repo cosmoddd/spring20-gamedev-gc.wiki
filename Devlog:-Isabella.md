@@ -75,3 +75,10 @@ Derek mentioned two types of “deathloop” in this interesting article: the Lo
 However, I found “the loop of polishing” appeared a lot in my previous projects. Sometimes I feel my game’s mechanics or world setting is not good enough, so I continuously adding new stuffs until I found there’s too much work to accomplish before deadline. Using my mid-term as an example, when I finished the basic game, I thought the world was a bit plain. Also, the lack of UI system made the whole game seems has low completeness. Such perfectionism ideas kept arising in my mind, so I kept adding stuff until deadline approached. It’s not a bad thing to do polishment, but my neglect on the game’s most basic system caused several technical bugs at test stage, which is not ideal. 
 
 Personally speaking, I'm more interested in long-term game projects. I understand there might be more risks of "deathloop" in long-term projects, but my intention is to get some working experience on solving such kind of issues. 
+
+**2020/4/26**
+
+**Devlog 12: The Story of Super Mario Bros. 3**
+
+**Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?**
+Just saying as an aside, "The Story of Super Mario Bros. 3" is a quite fun video to watch! I really enjoyed learning about early Nintendo team's development story and those hidden Easter eggs of Super Mario Bros. 3. One fun fact that I'm impressed by is Miyamoto's generous action of taking his whole dev team for an US trip. The video mentioned the various fancy worlds in Mario Bros. 3 was highly inspired by Disneyland's divisions of theme parks, which is really surprising. 
