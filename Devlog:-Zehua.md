@@ -37,11 +37,20 @@ https://polycount.com/discussion/217251/journey-to-a-character-artist-daily-upda
 In this thread Annaberu posted her work on winter survivor and Michael Scott. They are both realistic human figure models. Annaberu already have her models with quite a lot of details, like the basic shapes are already down. She thinks she still has to work on the likeness, but she decided to add on the skin texture first because that makes the model looks better. Captainumbrella pointed out that Annaberu’ve started on tertiary details way too early. She believes Annaberu should work on basic forms more and get the likeness down first. She suggests Annaberu find more reference pictures of Michael Scott from more angels. Annaberu searched for more reference later to fix the face and said she didn’t expect to have that many flaws.
 
 
+#  **Week 8 Dead Space**
+
+1. How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?
+I think the idea of breaking the problem into layers brilliant. It’s not only a smart way to solve difficult problems but also a smart way to do everything. Order and layers are helpful for people to view and do things in a logical way. Logic may not be able to get everything correct but it will always provide an explanation to things, which can leas up towards the way that are correct for ourselves.
+2. Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.
+I’m personally not that interested in horror games. However, in terms of challenges, I don’t think there is a difference between them. There is no challenge that is more interesting for me than the other. The difference between challenges is just whether I can solve it or not. I prefer the challenges that I’m able to solve.
+
+
+
 #  **Week 11 Death Loop**
 
-Upon reflection, have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?
+1. Upon reflection, have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?
 My current skill level doesn’t really allow me to fall into any of these kinds of death loop so I think I didn’t really have similar problems. I do have experience of drawing a lot of sketches for final projects’ character sprites, or not being able to decide the map that we are going to use for the game. But all these uncertainties didn’t last so long that they can be called death-loop. I think I’m not a perfectionist. 
-Assuming the financials were relatively stable, would you rather commit to working on a long-term project (Cuphead, The Witness)? Or working on smaller, tighter release schedules, a la, the early Marios? No wrong answers, just riff!
+2. Assuming the financials were relatively stable, would you rather commit to working on a long-term project (Cuphead, The Witness)? Or working on smaller, tighter release schedules, a la, the early Marios? No wrong answers, just riff!
 I think I would prefer to work on smaller projects. A long-term project will make me feel trapped unless that is something I’m super passionate about. However, I don’t think I’ve ever met anything in my life that I can invest this much passion into it yet.
 
 
