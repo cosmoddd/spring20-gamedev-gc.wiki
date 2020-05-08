@@ -40,8 +40,11 @@ In this thread Annaberu posted her work on winter survivor and Michael Scott. Th
 #  **Week 8 Dead Space**
 
 1. How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?
+
 I think the idea of breaking the problem into layers brilliant. It’s not only a smart way to solve difficult problems but also a smart way to do everything. Order and layers are helpful for people to view and do things in a logical way. Logic may not be able to get everything correct but it will always provide an explanation to things, which can leas up towards the way that are correct for ourselves.
+
 2. Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.
+
 I’m personally not that interested in horror games. However, in terms of challenges, I don’t think there is a difference between them. There is no challenge that is more interesting for me than the other. The difference between challenges is just whether I can solve it or not. I prefer the challenges that I’m able to solve.
 
 
@@ -49,17 +52,22 @@ I’m personally not that interested in horror games. However, in terms of chall
 #  **Week 11 Death Loop**
 
 1. Upon reflection, have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?
+
 My current skill level doesn’t really allow me to fall into any of these kinds of death loop so I think I didn’t really have similar problems. I do have experience of drawing a lot of sketches for final projects’ character sprites, or not being able to decide the map that we are going to use for the game. But all these uncertainties didn’t last so long that they can be called death-loop. I think I’m not a perfectionist. 
+
 2. Assuming the financials were relatively stable, would you rather commit to working on a long-term project (Cuphead, The Witness)? Or working on smaller, tighter release schedules, a la, the early Marios? No wrong answers, just riff!
+
 I think I would prefer to work on smaller projects. A long-term project will make me feel trapped unless that is something I’m super passionate about. However, I don’t think I’ve ever met anything in my life that I can invest this much passion into it yet.
 
 
 
 #  **Week 12 Super Mario Bro 3**
 1.Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?
+
 I was surprised about the similarity between Disney land and the main map of Mario 3. I never notice that but it sounds reasonable. 
 
 2.There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...). You think the winds of the market are any easier today? Or more difficult?
+
 I think there are definitely more choices and better technology for the game designers to create games, but the winds of the market are never easier. As technology developed, the requirement of players also became higher. It is not that hard to clone Mario 3 today with current engine and technology, but it is very difficult to create a game today that has the same popularity as Mario 3 back in the 80s.
 
 
