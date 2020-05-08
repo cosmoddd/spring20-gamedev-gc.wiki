@@ -37,6 +37,14 @@ https://polycount.com/discussion/217251/journey-to-a-character-artist-daily-upda
 In this thread Annaberu posted her work on winter survivor and Michael Scott. They are both realistic human figure models. Annaberu already have her models with quite a lot of details, like the basic shapes are already down. She thinks she still has to work on the likeness, but she decided to add on the skin texture first because that makes the model looks better. Captainumbrella pointed out that Annaberu’ve started on tertiary details way too early. She believes Annaberu should work on basic forms more and get the likeness down first. She suggests Annaberu find more reference pictures of Michael Scott from more angels. Annaberu searched for more reference later to fix the face and said she didn’t expect to have that many flaws.
 
 
+#  **Week 11 Death Loop**
+
+Upon reflection, have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?
+My current skill level doesn’t really allow me to fall into any of these kinds of death loop so I think I didn’t really have similar problems. I do have experience of drawing a lot of sketches for final projects’ character sprites, or not being able to decide the map that we are going to use for the game. But all these uncertainties didn’t last so long that they can be called death-loop. I think I’m not a perfectionist. 
+Assuming the financials were relatively stable, would you rather commit to working on a long-term project (Cuphead, The Witness)? Or working on smaller, tighter release schedules, a la, the early Marios? No wrong answers, just riff!
+I think I would prefer to work on smaller projects. A long-term project will make me feel trapped unless that is something I’m super passionate about. However, I don’t think I’ve ever met anything in my life that I can invest this much passion into it yet.
+
+
 
 #  **Week 12 Super Mario Bro 3**
 1.Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?
