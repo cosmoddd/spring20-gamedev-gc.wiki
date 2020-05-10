@@ -37,6 +37,19 @@ https://polycount.com/discussion/217251/journey-to-a-character-artist-daily-upda
 In this thread Annaberu posted her work on winter survivor and Michael Scott. They are both realistic human figure models. Annaberu already have her models with quite a lot of details, like the basic shapes are already down. She thinks she still has to work on the likeness, but she decided to add on the skin texture first because that makes the model looks better. Captainumbrella pointed out that Annaberu’ve started on tertiary details way too early. She believes Annaberu should work on basic forms more and get the likeness down first. She suggests Annaberu find more reference pictures of Michael Scott from more angels. Annaberu searched for more reference later to fix the face and said she didn’t expect to have that many flaws.
 
 
+
+#  **Week 7 Untitled Goose Game**
+
+1. What is your favorite game audio experience of recent memory? Why does it work for you? Would the game be the same without it?
+
+My recent favorite game audio experience is from Animal Crossing the New Horizon. I think Animal Crossing is one of the best examples of games that seem simple but full of details. The sound design in it is exquisite, from the white noise that’s always in the background to the item selecting effect that is panned according to the cursor’s position. The game will still work without the sound, but the experience will not be as good as now.
+
+2. The devs for Goose Game were pressured into putting a dynamic soundtrack in their game from fans.  How would you react if fans saw a pre-release trailer of your game and began pressuring you to put a feature in a game, whatever its importance?
+
+I think it’s always a good idea to hear what the fans are wanting. Because they are the people who are going to pay for the game. However, the designer should not just accept all then request. Designers now their game way better than the fans who just watched a trailer. The designer should be the one who makes the decision.
+
+
+
 #  **Week 8 Dead Space**
 
 1. How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?
