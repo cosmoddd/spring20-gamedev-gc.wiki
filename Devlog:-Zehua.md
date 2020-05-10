@@ -62,6 +62,19 @@ I’m personally not that interested in horror games. However, in terms of chall
 
 
 
+#  **Week 9 The Gaming Library**
+
+1. Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?
+
+I don’t think I never really experience any public gaming opportunities until I came to NYU’s game design major. Actually, unlike a lot of my classmates, I’m the kind of person who almost doesn’t have any gaming experience until college. When I was in China I was always in the kind of schools that very academically strict, which doesn’t allow students to play video games, so I also don’t have a “gaming community”. 
+
+2. If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.
+
+I think Marvila's Library program is already a dream scenario. A good gaming club should have positive effects on the community just like the Marvila's Library program.
+
+
+
+
 #  **Week 11 Death Loop**
 
 1. Upon reflection, have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?
